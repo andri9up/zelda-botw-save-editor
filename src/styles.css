@@ -698,6 +698,41 @@ input[type='checkbox'] {
   background: var(--surface-2);
 }
 
+/* Item pictures (public/items) sit in a slot like the game's pouch grid. */
+.item-icon {
+  flex: none;
+  display: inline-grid;
+  place-items: center;
+  border-radius: var(--radius-s);
+  background: var(--bg-deep);
+  border: 1px solid var(--line);
+  object-fit: contain;
+}
+
+.item-icon-fallback {
+  color: var(--text-3);
+}
+
+.item-head {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--s3);
+  min-width: 0;
+}
+
+.item-stats {
+  color: var(--text-2);
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.item-desc {
+  color: var(--text-3);
+  font-size: 13px;
+  line-height: 1.4;
+  max-width: 68ch;
+}
+
 .empty {
   text-align: center;
   padding: var(--s7) var(--s4);

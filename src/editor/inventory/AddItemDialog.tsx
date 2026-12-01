@@ -1,6 +1,9 @@
 import { useId, useMemo, useState } from 'react'
 import { Modal, Notice, NumberField } from '../../ui/controls'
 import { Icon } from '../../ui/Icon'
+import { ItemIcon } from '../../ui/ItemIcon'
+import { StatLine } from '../../ui/StatLine'
+import { catalogStats, setPieces } from '../../lib/data/itemStats'
 import { countByType, newPouchItem, readPouch, type PouchItem } from '../../lib/save/inventory'
 import { POUCH_CAPS, POUCH_LABELS, itemsForType, resolveItem, type CatalogItem, type PouchType } from '../../lib/data/items'
 import type { GameData } from '../../lib/save/gamedata'
@@ -111,7 +114,7 @@ export function AddItemDialog({ type, gd, edit, onClose }: { type: PouchType; gd
           {status}
         </p>
         {status && <p className="small muted" aria-hidden="true">{status}</p>}
-        <div className="list" style={{ maxHeight: 420, overflowY: 'auto' }}>
+        <div className="list" style={{ maxHeight: 'min(520px, 55vh)', overflowY: 'auto' }}>
           {shown.length === 0 && <div className="empty">No {label.toLowerCase()} match “{query}”. Try a shorter word.</div>}
           {shown.map((c) => {
             const have = stackCounts.get(c.actor)
@@ -121,19 +124,30 @@ export function AddItemDialog({ type, gd, edit, onClose }: { type: PouchType; gd
               else if (have === undefined && full) reason = `${label} are full`
             } else if (isUnique(c, type) && heldBases.has(c.actor)) reason = 'Already in your inventory'
             else if (full) reason = `${label} are full`
+            const stats = catalogStats(c)
+            const pieces = setPieces(c)
             return (
-              <div key={c.actor} className="list-row">
-                <div style={{ flex: 1, minWidth: 0 }}>
-                  <div>{c.name}</div>
-                  <div className="row" style={{ gap: 'var(--s2)' }}>
-                    {c.dlc && <span className="badge">{DLC_NAME[c.dlc]}</span>}
-                    {have !== undefined && c.stackable && <span className="faint small">You have {have}</span>}
-                    {reason && <span className="faint small">{reason}</span>}
+              <div key={c.actor} className="list-row" style={{ alignItems: 'flex-start' }}>
+                <div className="item-head" style={{ flex: 1 }}>
+                  <ItemIcon actor={c.actor} size={48} />
+                  <div className="stack-s" style={{ gap: 2, minWidth: 0 }}>
+                    <div style={{ fontWeight: 600 }}>{c.name}</div>
+                    <StatLine parts={stats} />
+                    {c.desc && <p className="item-desc" style={{ margin: 0 }}>{c.desc}</p>}
+                    {pieces.length > 0 && <div className="item-desc">Same set: {pieces.join(', ')}</div>}
+                    {(c.dlc || (have !== undefined && c.stackable) || reason) && (
+                      <div className="row" style={{ gap: 'var(--s2)' }}>
+                        {c.dlc && <span className="badge">{DLC_NAME[c.dlc]}</span>}
+                        {have !== undefined && c.stackable && <span className="faint small">You have {have}</span>}
+                        {reason && <span className="faint small">{reason}</span>}
+                      </div>
+                    )}
                   </div>
                 </div>
                 <button
                   type="button"
                   className="btn btn-s"
+                  style={{ flex: 'none', marginTop: 'var(--s1)' }}
                   disabled={!!reason}
                   aria-label={c.stackable ? `Add ${count} ${c.name}` : `Add ${c.name}`}
                   onClick={() => add(c)}

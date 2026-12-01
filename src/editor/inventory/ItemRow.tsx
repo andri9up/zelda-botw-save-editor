@@ -11,6 +11,9 @@ import {
   type PouchItem,
 } from '../../lib/save/inventory'
 import { resolveItem } from '../../lib/data/items'
+import { rowStats } from '../../lib/data/itemStats'
+import { ItemIcon } from '../../ui/ItemIcon'
+import { StatLine } from '../../ui/StatLine'
 import {
   DurationField,
   MASTER_SWORD,
@@ -38,6 +41,7 @@ export const ItemRow = memo(function ItemRow({ item, index, edit, onRemove }: Ro
   const r = resolveItem(item.actor)
   const name = r.base?.name ?? r.name
   const displayName = r.name
+  const stats = rowStats(item)
   const change = (label: string, fn: (it: PouchItem) => void) => editItem(edit, label, index, item.actor, fn)
 
   let controls: React.ReactNode = null
@@ -68,15 +72,19 @@ export const ItemRow = memo(function ItemRow({ item, index, edit, onRemove }: Ro
 
   return (
     <div className="list-row" role="group" aria-labelledby={nameId} style={{ alignItems: 'flex-start', flexWrap: 'wrap' }}>
-      <div style={{ flex: '1 1 200px', minWidth: 0, paddingTop: 'var(--s2)' }}>
-        <div id={nameId} style={{ fontWeight: 600, overflowWrap: 'anywhere' }}>
-          {displayName}
-        </div>
-        <div className="row" style={{ gap: 'var(--s2)', marginTop: 'var(--s1)' }}>
-          {item.equipped && <span className="badge">{item.type === 'key' ? 'Active' : 'Equipped'}</span>}
-          {!r.known && <span className="badge badge-warn">Unknown item</span>}
-          {r.catalog?.dlc && <span className="badge">DLC {r.catalog.dlc}</span>}
-          {!r.known && <span className="faint small">Not in the item list. Left as it is.</span>}
+      <div className="item-head" style={{ flex: '1 1 240px', paddingTop: 'var(--s1)' }}>
+        <ItemIcon actor={item.actor} size={40} />
+        <div style={{ minWidth: 0 }}>
+          <div id={nameId} style={{ fontWeight: 600, overflowWrap: 'anywhere' }}>
+            {displayName}
+          </div>
+          <StatLine parts={stats} />
+          <div className="row" style={{ gap: 'var(--s2)', marginTop: 'var(--s1)' }}>
+            {item.equipped && <span className="badge">{item.type === 'key' ? 'Active' : 'Equipped'}</span>}
+            {!r.known && <span className="badge badge-warn">Unknown item</span>}
+            {r.catalog?.dlc && <span className="badge">DLC {r.catalog.dlc}</span>}
+            {!r.known && <span className="faint small">Not in the item list. Left as it is.</span>}
+          </div>
         </div>
       </div>
       {controls && (

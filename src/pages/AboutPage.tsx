@@ -35,7 +35,7 @@ export function AboutPage() {
             <a href="https://github.com/leoetlino/botw" target="_blank" rel="noreferrer">
               leoetlino/botw
             </a>{' '}
-            — game data reference (flags, items, map markers, text)
+            — game data reference (flags, items, item stats and descriptions, map markers, text)
           </li>
           <li>
             <a href="https://github.com/zeldaret/botw" target="_blank" rel="noreferrer">
@@ -59,7 +59,7 @@ export function AboutPage() {
             <a href="https://github.com/marcrobledo/savegame-editors" target="_blank" rel="noreferrer">
               Marc Robledo's savegame editors
             </a>{' '}
-            (MIT) — version table and cross-checks
+            (MIT) — version table, cross-checks, and the item icons (via Marc Robledo's savegame-editors sprite sheets)
           </li>
           <li>
             <a href="https://zeldamods.org/wiki/Save_Files" target="_blank" rel="noreferrer">
@@ -68,7 +68,10 @@ export function AboutPage() {
             — save file documentation
           </li>
         </ul>
-        <p className="faint small">No Nintendo artwork is included. Save thumbnails you see come from your own save files.</p>
+        <p className="faint small">
+          Item icons are Nintendo's artwork from the game, via Marc Robledo's savegame-editors. They are not covered by this project's MIT
+          license. Save thumbnails you see come from your own save files.
+        </p>
       </section>
 
       <section className="card stack">

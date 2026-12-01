@@ -7,7 +7,8 @@ Agreed with the project owner on 2026-11-29. This is the source of truth for wha
 - Free static website hosted on GitHub Pages. Public repo, MIT license.
 - React + TypeScript + Vite. Save parser written in TypeScript. Auto-deploy with GitHub Actions on push to `main`.
 - Runs fully in the browser. Nothing is uploaded, no analytics.
-- English UI. Dark theme inspired by the Sheikah Slate (deep blue + cyan glow). Own icons; **no Nintendo art bundled**. Save thumbnails (`caption.jpg`) come from the player's own files.
+- English UI. Dark theme inspired by the Sheikah Slate (deep blue + cyan glow). Own UI icons. Save thumbnails (`caption.jpg`) come from the player's own files.
+  - **Revised 2026-12-01 (owner decision):** the game's real item icons are bundled in `public/items/` (one small WebP per item, sliced from Marc Robledo's savegame-editors sprite sheets by `scripts/build-icons.mjs`). Credited on the About page and in the README; excluded from the MIT grant in `LICENSE`. Before this revision the rule was "no Nintendo art bundled".
 - "Not affiliated with Nintendo" disclaimer. Community data sources credited on an About page.
 - Desktop browsers only.
 
@@ -41,6 +42,8 @@ Agreed with the project owner on 2026-11-29. This is the source of truth for wha
 ## Editor
 
 Rupees, Mons, hearts, stamina, weapons / bows / shields (durability + bonus modifiers), arrows, materials, food, armor + upgrade level, inventory slot counts, horses, Korok seed count, key items / runes, DLC items (Master Trials + Champions' Ballad).
+
+Added 2026-12-01: item pictures, and beginner stats next to every item (attack, durability, guard, defense per upgrade tier, armor effect, hearts restored, cooking effect). The Add item dialog also shows the in-game description, sell price and the other pieces of an armor set.
 
 ## 100% tools
 

@@ -599,6 +599,32 @@ Excluded:
 
 Fixture coverage (VERIFIED): all 173 distinct actors found in the pouches of all 8 fixture files are in the catalog. Upgraded armor tiers are resolved through `upgrades`. The only initial miss was `Weapon_Bow_071` (in the editor-made bank file), now included with `unobtainable`.
 
+#### Stats and descriptions (added 2026-12-01)
+
+`scripts/build-item-stats.mjs` adds these fields to the existing entries from the same game data (leoetlino/botw @ `f50b984`). It only adds fields. It checks that all 681 entries, their order and every earlier key/value are unchanged against `git show HEAD:src/data/items.json`, and refuses to write otherwise. Running it twice gives the same file.
+
+| Field | Source | Meaning |
+|---|---|---|
+| `desc` | `Msg_USen` ActorType `<actor>_Desc` | English description. Only text nodes are kept, control nodes are dropped and newlines collapsed. 676 items (none for `Item_Cook_C_17`, Camera, Master Cycle Zero, Album, Compendium) |
+| `sellPrice` | `Item.SellingPrice` | Rupees per item. Left out when the actor has the `CannotSell` tag or the price is 0. Armor shows the base tier's price |
+| `element` | `Rod.MagicName` (Fire/Ice/ThunderRod*) or the weapon's `ChemicalUser` file (`metal_fire`, `IceMagicWeapon`, `electric_sword` shapes) | `fire` / `ice` / `electric`. Wooden weapons also have a burnable shape named `fire`; that does not count |
+| `multishot` | `Bow.LeadShotNum` when `Bow.IsLeadShot` | Arrows fired in a spread (Lynel bows, Great Eagle, Forest Dweller's: 3). Falcon / Boko / Lizal bows have a count but `IsLeadShot: false`; the count only applies to enemies |
+| `rapidFire` | `Bow.RapidFireNum` when `Bow.IsRapidFire` | Arrows fired side by side (Duplex Bow: 2) |
+| `zoom` | `Bow.IsLongRange` | Golden Bow, Phrenic Bow |
+| `defenseByTier` | `Armor.DefenceAddLevel` of the base actor and each `upgrades` actor | e.g. Hylian Hood `[3, 5, 8, 12, 20]`. `defenseByTier[0] === defense` |
+| `effect` | `ArmorEffect.EffectType`, named via `StaticMsg/SpecialStatus.msyt` | Names as the game shows them (`Cold Resistance`, `Swim Speed Up`, `Guardian Resist Up`…). Compound types (`SwimSpeedAndResistAncient`) list every part that has a status name. `ResistHotAndWakeWind` (Island Lobster Shirt) and `ClimbSpeedAndBeamPowerUp` (Ravio's Hood) have a second part with no status name; only the first part is listed. Every upgrade tier has its base's EffectType. Unknown types make the script fail |
+| `hp` | `CureItem.HitPointRecover` | Hearts restored when eaten, in quarter hearts (Apple 2 = ½ heart), the same unit as cooked food's `recover` |
+| `cookEffect` | `CureItem.EffectType`, named via `StaticMsg/CookEffect.msyt` `<key>_Name` | Dish prefix: `Hearty`, `Mighty`, `Chilly` (heat resistance), `Spicy` (cold resistance), `Electro`, `Hasty`, `Sneaky`, `Tough`, `Fireproof`, `Energizing`, `Enduring` |
+| `cookPotency` | `CureItem.EffectLevel` | Potency of one ingredient. For Hearty it is the extra hearts in quarter hearts (Hearty Durian 16 = +4 hearts) |
+
+Not derived: **armor set bonuses**. `SeriesArmor.EnableCompBonus` is set per tier actor (true from ★2 on most upgradable sets, and on the base actor of some non-upgradable sets), but which bonus a series grants lives in game code, not in the data. The UI lists the other pieces with the same `armorSet` instead, only when the series has at most one piece per body slot (`Ancient` also holds the four Divine Beast helms).
+
+#### Item icons
+
+`scripts/build-icons.mjs` slices Marc Robledo's savegame-editors sprite sheets (`zelda-botw/assets/*.png`, commit `ecc3d03`, 64×64 cells, 16 per row) into `public/items/<actor>.webp` and writes the sorted list of actors with a picture to `src/data/item-icons.json`. The cell lists in `zelda-botw.icons.js` are parsed as data, never executed. The actor-to-cell rules are a port of `BOTW_Icons._getItemIcon` without dye cells, plus a fix for Bozai's Snow Boots (`Armor_140_Lower` → cell `141`; Marc's code compares the wrong capture group). Armor tiers use the base piece's picture.
+
+Coverage: 662 of 681 catalog items (662 of 667 pouch items): every weapon, bow, arrow, shield, armor base, material and food. No picture: the 11 rune entries (including amiibo and Master Cycle Zero), Album, Hyrule Compendium, Sheikah Slate (`Obj_SheikPadLv2`), Spirit Orb and the four Divine Beast emblems. The UI shows a neutral glyph for these. Ceremonial Trident and Lightscale Trident share one picture, as they do in the game.
+
 ---
 
 ## 5. `caption.sav`, slots, timestamps

@@ -32,6 +32,29 @@ export interface CatalogItem {
   horseGear?: boolean
   questOnly?: boolean
   unobtainable?: boolean
+  // Added by scripts/build-item-stats.mjs from the game data (save-format.md 4.9).
+  /** In-game English description, plain text. */
+  desc?: string
+  /** Rupees a shop pays for one. Absent when the item cannot be sold. */
+  sellPrice?: number
+  /** Elemental weapons and rods. */
+  element?: 'fire' | 'ice' | 'electric'
+  /** Bows that fire a spread of this many arrows (Lynel bows, Great Eagle Bow…). */
+  multishot?: number
+  /** Bows that fire this many arrows side by side (Duplex Bow). */
+  rapidFire?: number
+  /** Bows with a zoom scope (Golden Bow, Phrenic Bow). */
+  zoom?: boolean
+  /** Armor: defense at ★0, ★1… (base piece then each `upgrades` tier). */
+  defenseByTier?: number[]
+  /** Armor effect names as the game shows them, e.g. ["Cold Resistance"]. */
+  effect?: string[]
+  /** Hearts restored when eaten, in quarter hearts. */
+  hp?: number
+  /** Cooking effect the game shows as the dish prefix, e.g. "Hearty", "Mighty". */
+  cookEffect?: string
+  /** Effect potency of one ingredient. For Hearty it is the extra hearts in quarter hearts. */
+  cookPotency?: number
 }
 
 /** Pouch order the game enforces (decomp PauseMenuDataMgr): one list grouped by type. */

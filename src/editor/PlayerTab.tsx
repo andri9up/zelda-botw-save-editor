@@ -2,6 +2,7 @@ import { useId, useMemo } from 'react'
 import type { TabProps } from './types'
 import { NumberField, Notice } from '../ui/controls'
 import { Icon, type IconName } from '../ui/Icon'
+import { ItemIcon } from '../ui/ItemIcon'
 import { LIMITS, RUNES, readPlayer, setMaxHearts, setMons, setRupees, setSlots, setStamina } from '../lib/save/player'
 import { countByType, readPouch } from '../lib/save/inventory'
 import { formatPlayTime, locationName } from '../lib/save/slot'
@@ -298,14 +299,17 @@ function ChampionsSection({ pouchItems }: { pouchItems: { actor: string; equippe
           const item = dlc ?? pouchItems.find((i) => i.actor === `Obj_HeroSoul_${c.id}`)
           return (
             <li key={c.id} className="list-row row-between">
-              <span className="stack-s" style={{ gap: 0 }}>
-                <span>
-                  {c.name}
-                  {dlc ? ' +' : ''}
-                </span>
-                <span className="small faint">
-                  {c.beast}
-                  {dlc ? ' · upgraded (DLC 2)' : ''}
+              <span className="item-head" style={{ alignItems: 'center' }}>
+                <ItemIcon actor={dlc ? `Obj_DLC_HeroSoul_${c.id}` : `Obj_HeroSoul_${c.id}`} size={36} />
+                <span className="stack-s" style={{ gap: 0 }}>
+                  <span>
+                    {c.name}
+                    {dlc ? ' +' : ''}
+                  </span>
+                  <span className="small faint">
+                    {c.beast}
+                    {dlc ? ' · upgraded (DLC 2)' : ''}
+                  </span>
                 </span>
               </span>
               {!item ? (

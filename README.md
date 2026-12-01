@@ -11,6 +11,7 @@ A free save editor and 100% completion helper for **The Legend of Zelda: Breath 
 - **Finds the right save.** Open your save folder and every slot is listed newest first, with the real save time ("12 minutes ago"), autosave or manual, the place, the picture, play time, hearts and progress.
 - **Knows where your saves are.** A first-visit guide shows the exact folder for nxnative, MacNativeGames, Ryujinx (macOS / Windows / Linux), the yuzu family, and real Switch dumps (JKSV / Checkpoint). Each path has a Copy button.
 - **Edits** rupees, Mons, hearts, stamina, inventory slots, runes, the whole inventory (weapon durability and bonuses, armor upgrades and dye, materials, food and arrows), and horses.
+- **Shows what each item does.** Items have their in-game picture, and stats such as attack, durability, defense per upgrade level, armor effects, hearts restored and cooking effects, plus the in-game description when you add items.
 - **Tracks 100%:** all 900 Koroks, 120 shrines, 187 locations, 15 towers, Hinox / Talus / Molduga, side, shrine and main quests, memories, Divine Beasts and the Hyrule Compendium. It lists what is missing, by region and nearest to where you saved.
 - **Stamps your in-game map.** Pick a category and a region and the editor places map stamps on the things you haven't found yet, then you go find them yourself. Your own stamps and pins are never touched. Once you've found the stamped places, one click removes those stamps and adds the next ones.
 - **Mark as done** (optional cheat) for Koroks, shrines, locations, bosses and Compendium entries. It replays the same changes the game makes, such as adding the Korok Seed and the Spirit Orb.
@@ -47,7 +48,9 @@ npm run build      # static site in dist/
 
 ## Credits
 
-Game facts come from community research: [leoetlino/botw](https://github.com/leoetlino/botw), [zeldaret/botw](https://github.com/zeldaret/botw), [zeldamods radar / objmap](https://github.com/zeldamods/radar), [MrCheeze/botw-tools](https://github.com/MrCheeze/botw-tools), [Marc Robledo's savegame editors](https://github.com/marcrobledo/savegame-editors) and the [ZeldaMods wiki](https://zeldamods.org/wiki/Save_Files). 
+Game facts come from community research: [leoetlino/botw](https://github.com/leoetlino/botw), [zeldaret/botw](https://github.com/zeldaret/botw), [zeldamods radar / objmap](https://github.com/zeldamods/radar), [MrCheeze/botw-tools](https://github.com/MrCheeze/botw-tools), [Marc Robledo's savegame editors](https://github.com/marcrobledo/savegame-editors) and the [ZeldaMods wiki](https://zeldamods.org/wiki/Save_Files).
+
+Item icons via [Marc Robledo's savegame-editors](https://github.com/marcrobledo/savegame-editors) (sprite sheets in `zelda-botw/assets`); the artwork is Nintendo's. Item stats and descriptions come from leoetlino/botw. Both are rebuilt with `node scripts/build-icons.mjs` and `node scripts/build-item-stats.mjs` (outputs are committed; the build does not run them).
 
 ## Legal
 

@@ -1,5 +1,6 @@
 /**
- * Small hand-drawn icon set (own artwork, no Nintendo assets). 24px grid, 1.75 stroke, currentColor.
+ * Small hand-drawn UI icon set (own artwork). 24px grid, 1.75 stroke, currentColor.
+ * Item pictures are separate: see ItemIcon.tsx (Nintendo artwork in public/items).
  */
 const PATHS: Record<string, string> = {
   folder: 'M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z',

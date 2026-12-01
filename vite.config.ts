@@ -6,8 +6,8 @@ import react from '@vitejs/plugin-react'
 export default defineConfig({
   base: process.env.VITE_BASE ?? '/zelda-botw-save-editor/',
   plugins: [react()],
-  // The editor chunk holds ~1 MB of game-data JSON (100 KB gzipped); that is expected.
-  build: { chunkSizeWarningLimit: 700 },
+  // The editor chunk holds the game-data tables and item descriptions (~150 KB gzipped); expected.
+  build: { chunkSizeWarningLimit: 800 },
   test: {
     globals: true,
     environment: 'node',
