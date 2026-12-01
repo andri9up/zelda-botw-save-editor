@@ -1,0 +1,5216 @@
+[
+ {
+  "actor": "Weapon_Lsword_001",
+  "name": "Traveler's Claymore",
+  "category": "weapon",
+  "durability": 20,
+  "attack": 10,
+  "weaponType": "twoHanded"
+ },
+ {
+  "actor": "Weapon_Lsword_002",
+  "name": "Soldier's Claymore",
+  "category": "weapon",
+  "durability": 25,
+  "attack": 20,
+  "weaponType": "twoHanded"
+ },
+ {
+  "actor": "Weapon_Lsword_003",
+  "name": "Knight's Claymore",
+  "category": "weapon",
+  "durability": 30,
+  "attack": 38,
+  "weaponType": "twoHanded"
+ },
+ {
+  "actor": "Weapon_Lsword_004",
+  "name": "Boko Bat",
+  "category": "weapon",
+  "durability": 8,
+  "attack": 6,
+  "weaponType": "twoHanded"
+ },
+ {
+  "actor": "Weapon_Lsword_005",
+  "name": "Spiked Boko Bat",
+  "category": "weapon",
+  "durability": 12,
+  "attack": 18,
+  "weaponType": "twoHanded"
+ },
+ {
+  "actor": "Weapon_Lsword_006",
+  "name": "Dragonbone Boko Bat",
+  "category": "weapon",
+  "durability": 16,
+  "attack": 36,
+  "weaponType": "twoHanded"
+ },
+ {
+  "actor": "Weapon_Lsword_010",
+  "name": "Moblin Club",
+  "category": "weapon",
+  "durability": 12,
+  "attack": 9,
+  "weaponType": "twoHanded"
+ },
+ {
+  "actor": "Weapon_Lsword_011",
+  "name": "Spiked Moblin Club",
+  "category": "weapon",
+  "durability": 18,
+  "attack": 27,
+  "weaponType": "twoHanded"
+ },
+ {
+  "actor": "Weapon_Lsword_012",
+  "name": "Dragonbone Moblin Club",
+  "category": "weapon",
+  "durability": 24,
+  "attack": 45,
+  "weaponType": "twoHanded"
+ },
+ {
+  "actor": "Weapon_Lsword_013",
+  "name": "Ancient Battle Axe",
+  "category": "weapon",
+  "durability": 15,
+  "attack": 30,
+  "weaponType": "twoHanded"
+ },
+ {
+  "actor": "Weapon_Lsword_014",
+  "name": "Ancient Battle Axe+",
+  "category": "weapon",
+  "durability": 20,
+  "attack": 45,
+  "weaponType": "twoHanded"
+ },
+ {
+  "actor": "Weapon_Lsword_015",
+  "name": "Ancient Battle Axe++",
+  "category": "weapon",
+  "durability": 25,
+  "attack": 60,
+  "weaponType": "twoHanded"
+ },
+ {
+  "actor": "Weapon_Lsword_016",
+  "name": "Lynel Crusher",
+  "category": "weapon",
+  "durability": 20,
+  "attack": 36,
+  "weaponType": "twoHanded"
+ },
+ {
+  "actor": "Weapon_Lsword_017",
+  "name": "Mighty Lynel Crusher",
+  "category": "weapon",
+  "durability": 25,
+  "attack": 54,
+  "weaponType": "twoHanded"
+ },
+ {
+  "actor": "Weapon_Lsword_018",
+  "name": "Savage Lynel Crusher",
+  "category": "weapon",
+  "durability": 35,
+  "attack": 78,
+  "weaponType": "twoHanded"
+ },
+ {
+  "actor": "Weapon_Lsword_019",
+  "name": "Moblin Arm",
+  "category": "weapon",
+  "durability": 5,
+  "attack": 15,
+  "weaponType": "twoHanded"
+ },
+ {
+  "actor": "Weapon_Lsword_020",
+  "name": "Rusty Claymore",
+  "category": "weapon",
+  "durability": 10,
+  "attack": 12,
+  "weaponType": "twoHanded"
+ },
+ {
+  "actor": "Weapon_Lsword_023",
+  "name": "Ancient Bladesaw",
+  "category": "weapon",
+  "durability": 50,
+  "attack": 55,
+  "weaponType": "twoHanded"
+ },
+ {
+  "actor": "Weapon_Lsword_024",
+  "name": "Royal Claymore",
+  "category": "weapon",
+  "durability": 40,
+  "attack": 52,
+  "weaponType": "twoHanded"
+ },
+ {
+  "actor": "Weapon_Lsword_027",
+  "name": "Silver Longsword",
+  "category": "weapon",
+  "durability": 30,
+  "attack": 22,
+  "weaponType": "twoHanded"
+ },
+ {
+  "actor": "Weapon_Lsword_029",
+  "name": "Golden Claymore",
+  "category": "weapon",
+  "durability": 30,
+  "attack": 28,
+  "weaponType": "twoHanded"
+ },
+ {
+  "actor": "Weapon_Lsword_030",
+  "name": "Double Axe",
+  "category": "weapon",
+  "durability": 52,
+  "attack": 18,
+  "weaponType": "twoHanded"
+ },
+ {
+  "actor": "Weapon_Lsword_031",
+  "name": "Iron Sledgehammer",
+  "category": "weapon",
+  "durability": 40,
+  "attack": 12,
+  "weaponType": "twoHanded"
+ },
+ {
+  "actor": "Weapon_Lsword_032",
+  "name": "Woodcutter's Axe",
+  "category": "weapon",
+  "durability": 47,
+  "attack": 3,
+  "weaponType": "twoHanded"
+ },
+ {
+  "actor": "Weapon_Lsword_033",
+  "name": "Great Flameblade",
+  "category": "weapon",
+  "durability": 50,
+  "attack": 34,
+  "weaponType": "twoHanded"
+ },
+ {
+  "actor": "Weapon_Lsword_034",
+  "name": "Great Frostblade",
+  "category": "weapon",
+  "durability": 40,
+  "attack": 30,
+  "weaponType": "twoHanded"
+ },
+ {
+  "actor": "Weapon_Lsword_035",
+  "name": "Great Thunderblade",
+  "category": "weapon",
+  "durability": 50,
+  "attack": 32,
+  "weaponType": "twoHanded"
+ },
+ {
+  "actor": "Weapon_Lsword_036",
+  "name": "Cobble Crusher",
+  "category": "weapon",
+  "durability": 30,
+  "attack": 15,
+  "weaponType": "twoHanded"
+ },
+ {
+  "actor": "Weapon_Lsword_037",
+  "name": "Stone Smasher",
+  "category": "weapon",
+  "durability": 40,
+  "attack": 42,
+  "weaponType": "twoHanded"
+ },
+ {
+  "actor": "Weapon_Lsword_038",
+  "name": "Boat Oar",
+  "category": "weapon",
+  "durability": 8,
+  "attack": 14,
+  "weaponType": "twoHanded"
+ },
+ {
+  "actor": "Weapon_Lsword_041",
+  "name": "Eightfold Longblade",
+  "category": "weapon",
+  "durability": 25,
+  "attack": 32,
+  "weaponType": "twoHanded"
+ },
+ {
+  "actor": "Weapon_Lsword_045",
+  "name": "Farming Hoe",
+  "category": "weapon",
+  "durability": 6,
+  "attack": 16,
+  "weaponType": "twoHanded"
+ },
+ {
+  "actor": "Weapon_Lsword_047",
+  "name": "Royal Guard's Claymore",
+  "category": "weapon",
+  "durability": 15,
+  "attack": 72,
+  "weaponType": "twoHanded"
+ },
+ {
+  "actor": "Weapon_Lsword_051",
+  "name": "Giant Boomerang",
+  "category": "weapon",
+  "durability": 40,
+  "attack": 25,
+  "weaponType": "twoHanded"
+ },
+ {
+  "actor": "Weapon_Lsword_054",
+  "name": "Boulder Breaker",
+  "category": "weapon",
+  "durability": 60,
+  "attack": 60,
+  "weaponType": "twoHanded"
+ },
+ {
+  "actor": "Weapon_Lsword_055",
+  "name": "Edge of Duality",
+  "category": "weapon",
+  "durability": 35,
+  "attack": 50,
+  "weaponType": "twoHanded"
+ },
+ {
+  "actor": "Weapon_Lsword_056",
+  "name": "Korok Leaf",
+  "category": "weapon",
+  "durability": 25,
+  "attack": 1,
+  "weaponType": "twoHanded"
+ },
+ {
+  "actor": "Weapon_Lsword_057",
+  "name": "Sword of the Six Sages",
+  "category": "weapon",
+  "durability": 50,
+  "attack": 48,
+  "weaponType": "twoHanded"
+ },
+ {
+  "actor": "Weapon_Lsword_059",
+  "name": "Biggoron's Sword",
+  "category": "weapon",
+  "durability": 60,
+  "attack": 50,
+  "weaponType": "twoHanded"
+ },
+ {
+  "actor": "Weapon_Lsword_060",
+  "name": "Fierce Deity Sword",
+  "category": "weapon",
+  "durability": 35,
+  "attack": 60,
+  "weaponType": "twoHanded"
+ },
+ {
+  "actor": "Weapon_Lsword_074",
+  "name": "Windcleaver",
+  "category": "weapon",
+  "durability": 25,
+  "attack": 40,
+  "weaponType": "twoHanded"
+ },
+ {
+  "actor": "Weapon_Spear_001",
+  "name": "Traveler's Spear",
+  "category": "weapon",
+  "durability": 30,
+  "attack": 3,
+  "weaponType": "spear"
+ },
+ {
+  "actor": "Weapon_Spear_002",
+  "name": "Soldier's Spear",
+  "category": "weapon",
+  "durability": 35,
+  "attack": 7,
+  "weaponType": "spear"
+ },
+ {
+  "actor": "Weapon_Spear_003",
+  "name": "Knight's Halberd",
+  "category": "weapon",
+  "durability": 40,
+  "attack": 13,
+  "weaponType": "spear"
+ },
+ {
+  "actor": "Weapon_Spear_004",
+  "name": "Boko Spear",
+  "category": "weapon",
+  "durability": 12,
+  "attack": 2,
+  "weaponType": "spear"
+ },
+ {
+  "actor": "Weapon_Spear_005",
+  "name": "Spiked Boko Spear",
+  "category": "weapon",
+  "durability": 15,
+  "attack": 6,
+  "weaponType": "spear"
+ },
+ {
+  "actor": "Weapon_Spear_006",
+  "name": "Dragonbone Boko Spear",
+  "category": "weapon",
+  "durability": 20,
+  "attack": 12,
+  "weaponType": "spear"
+ },
+ {
+  "actor": "Weapon_Spear_007",
+  "name": "Lizal Spear",
+  "category": "weapon",
+  "durability": 18,
+  "attack": 7,
+  "weaponType": "spear"
+ },
+ {
+  "actor": "Weapon_Spear_008",
+  "name": "Enhanced Lizal Spear",
+  "category": "weapon",
+  "durability": 22,
+  "attack": 12,
+  "weaponType": "spear"
+ },
+ {
+  "actor": "Weapon_Spear_009",
+  "name": "Forked Lizal Spear",
+  "category": "weapon",
+  "durability": 28,
+  "attack": 18,
+  "weaponType": "spear"
+ },
+ {
+  "actor": "Weapon_Spear_010",
+  "name": "Moblin Spear",
+  "category": "weapon",
+  "durability": 15,
+  "attack": 4,
+  "weaponType": "spear"
+ },
+ {
+  "actor": "Weapon_Spear_011",
+  "name": "Spiked Moblin Spear",
+  "category": "weapon",
+  "durability": 20,
+  "attack": 9,
+  "weaponType": "spear"
+ },
+ {
+  "actor": "Weapon_Spear_012",
+  "name": "Dragonbone Moblin Spear",
+  "category": "weapon",
+  "durability": 25,
+  "attack": 15,
+  "weaponType": "spear"
+ },
+ {
+  "actor": "Weapon_Spear_013",
+  "name": "Guardian Spear",
+  "category": "weapon",
+  "durability": 20,
+  "attack": 10,
+  "weaponType": "spear"
+ },
+ {
+  "actor": "Weapon_Spear_014",
+  "name": "Guardian Spear+",
+  "category": "weapon",
+  "durability": 25,
+  "attack": 15,
+  "weaponType": "spear"
+ },
+ {
+  "actor": "Weapon_Spear_015",
+  "name": "Guardian Spear++",
+  "category": "weapon",
+  "durability": 35,
+  "attack": 20,
+  "weaponType": "spear"
+ },
+ {
+  "actor": "Weapon_Spear_016",
+  "name": "Lynel Spear",
+  "category": "weapon",
+  "durability": 25,
+  "attack": 14,
+  "weaponType": "spear"
+ },
+ {
+  "actor": "Weapon_Spear_017",
+  "name": "Mighty Lynel Spear",
+  "category": "weapon",
+  "durability": 35,
+  "attack": 20,
+  "weaponType": "spear"
+ },
+ {
+  "actor": "Weapon_Spear_018",
+  "name": "Savage Lynel Spear",
+  "category": "weapon",
+  "durability": 45,
+  "attack": 30,
+  "weaponType": "spear"
+ },
+ {
+  "actor": "Weapon_Spear_021",
+  "name": "Rusty Halberd",
+  "category": "weapon",
+  "durability": 15,
+  "attack": 5,
+  "weaponType": "spear"
+ },
+ {
+  "actor": "Weapon_Spear_022",
+  "name": "Farmer's Pitchfork",
+  "category": "weapon",
+  "durability": 12,
+  "attack": 7,
+  "weaponType": "spear"
+ },
+ {
+  "actor": "Weapon_Spear_023",
+  "name": "Ancient Spear",
+  "category": "weapon",
+  "durability": 50,
+  "attack": 30,
+  "weaponType": "spear"
+ },
+ {
+  "actor": "Weapon_Spear_024",
+  "name": "Royal Halberd",
+  "category": "weapon",
+  "durability": 50,
+  "attack": 26,
+  "weaponType": "spear"
+ },
+ {
+  "actor": "Weapon_Spear_025",
+  "name": "Forest Dweller's Spear",
+  "category": "weapon",
+  "durability": 35,
+  "attack": 11,
+  "weaponType": "spear"
+ },
+ {
+  "actor": "Weapon_Spear_027",
+  "name": "Zora Spear",
+  "category": "weapon",
+  "durability": 40,
+  "attack": 9,
+  "weaponType": "spear"
+ },
+ {
+  "actor": "Weapon_Spear_028",
+  "name": "Silverscale Spear",
+  "category": "weapon",
+  "durability": 40,
+  "attack": 12,
+  "weaponType": "spear"
+ },
+ {
+  "actor": "Weapon_Spear_029",
+  "name": "Gerudo Spear",
+  "category": "weapon",
+  "durability": 35,
+  "attack": 16,
+  "weaponType": "spear"
+ },
+ {
+  "actor": "Weapon_Spear_030",
+  "name": "Throwing Spear",
+  "category": "weapon",
+  "durability": 20,
+  "attack": 6,
+  "weaponType": "spear"
+ },
+ {
+  "actor": "Weapon_Spear_031",
+  "name": "Drillshaft",
+  "category": "weapon",
+  "durability": 50,
+  "attack": 14,
+  "weaponType": "spear"
+ },
+ {
+  "actor": "Weapon_Spear_032",
+  "name": "Feathered Spear",
+  "category": "weapon",
+  "durability": 35,
+  "attack": 10,
+  "weaponType": "spear"
+ },
+ {
+  "actor": "Weapon_Spear_033",
+  "name": "Flamespear",
+  "category": "weapon",
+  "durability": 50,
+  "attack": 24,
+  "weaponType": "spear"
+ },
+ {
+  "actor": "Weapon_Spear_034",
+  "name": "Frostspear",
+  "category": "weapon",
+  "durability": 40,
+  "attack": 20,
+  "weaponType": "spear"
+ },
+ {
+  "actor": "Weapon_Spear_035",
+  "name": "Thunderspear",
+  "category": "weapon",
+  "durability": 50,
+  "attack": 22,
+  "weaponType": "spear"
+ },
+ {
+  "actor": "Weapon_Spear_036",
+  "name": "Wooden Mop",
+  "category": "weapon",
+  "durability": 8,
+  "attack": 5,
+  "weaponType": "spear"
+ },
+ {
+  "actor": "Weapon_Spear_037",
+  "name": "Serpentine Spear",
+  "category": "weapon",
+  "durability": 35,
+  "attack": 12,
+  "weaponType": "spear"
+ },
+ {
+  "actor": "Weapon_Spear_038",
+  "name": "Fishing Harpoon",
+  "category": "weapon",
+  "durability": 12,
+  "attack": 8,
+  "weaponType": "spear"
+ },
+ {
+  "actor": "Weapon_Spear_047",
+  "name": "Royal Guard's Spear",
+  "category": "weapon",
+  "durability": 15,
+  "attack": 32,
+  "weaponType": "spear"
+ },
+ {
+  "actor": "Weapon_Spear_049",
+  "name": "Ceremonial Trident",
+  "category": "weapon",
+  "durability": 40,
+  "attack": 14,
+  "weaponType": "spear"
+ },
+ {
+  "actor": "Weapon_Spear_050",
+  "name": "Lightscale Trident",
+  "category": "weapon",
+  "durability": 70,
+  "attack": 22,
+  "weaponType": "spear"
+ },
+ {
+  "actor": "Weapon_Sword_001",
+  "name": "Traveler's Sword",
+  "category": "weapon",
+  "durability": 20,
+  "attack": 5,
+  "weaponType": "oneHanded"
+ },
+ {
+  "actor": "Weapon_Sword_002",
+  "name": "Soldier's Broadsword",
+  "category": "weapon",
+  "durability": 23,
+  "attack": 14,
+  "weaponType": "oneHanded"
+ },
+ {
+  "actor": "Weapon_Sword_003",
+  "name": "Knight's Broadsword",
+  "category": "weapon",
+  "durability": 27,
+  "attack": 26,
+  "weaponType": "oneHanded"
+ },
+ {
+  "actor": "Weapon_Sword_004",
+  "name": "Boko Club",
+  "category": "weapon",
+  "durability": 12,
+  "attack": 4,
+  "weaponType": "oneHanded"
+ },
+ {
+  "actor": "Weapon_Sword_005",
+  "name": "Spiked Boko Club",
+  "category": "weapon",
+  "durability": 14,
+  "attack": 12,
+  "weaponType": "oneHanded"
+ },
+ {
+  "actor": "Weapon_Sword_006",
+  "name": "Dragonbone Boko Club",
+  "category": "weapon",
+  "durability": 18,
+  "attack": 24,
+  "weaponType": "oneHanded"
+ },
+ {
+  "actor": "Weapon_Sword_007",
+  "name": "Lizal Boomerang",
+  "category": "weapon",
+  "durability": 17,
+  "attack": 14,
+  "weaponType": "oneHanded"
+ },
+ {
+  "actor": "Weapon_Sword_008",
+  "name": "Lizal Forked Boomerang",
+  "category": "weapon",
+  "durability": 23,
+  "attack": 24,
+  "weaponType": "oneHanded"
+ },
+ {
+  "actor": "Weapon_Sword_009",
+  "name": "Lizal Tri-Boomerang",
+  "category": "weapon",
+  "durability": 27,
+  "attack": 36,
+  "weaponType": "oneHanded"
+ },
+ {
+  "actor": "Weapon_Sword_013",
+  "name": "Guardian Sword",
+  "category": "weapon",
+  "durability": 17,
+  "attack": 20,
+  "weaponType": "oneHanded"
+ },
+ {
+  "actor": "Weapon_Sword_014",
+  "name": "Guardian Sword+",
+  "category": "weapon",
+  "durability": 26,
+  "attack": 30,
+  "weaponType": "oneHanded"
+ },
+ {
+  "actor": "Weapon_Sword_015",
+  "name": "Guardian Sword++",
+  "category": "weapon",
+  "durability": 32,
+  "attack": 40,
+  "weaponType": "oneHanded"
+ },
+ {
+  "actor": "Weapon_Sword_016",
+  "name": "Lynel Sword",
+  "category": "weapon",
+  "durability": 26,
+  "attack": 24,
+  "weaponType": "oneHanded"
+ },
+ {
+  "actor": "Weapon_Sword_017",
+  "name": "Mighty Lynel Sword",
+  "category": "weapon",
+  "durability": 32,
+  "attack": 36,
+  "weaponType": "oneHanded"
+ },
+ {
+  "actor": "Weapon_Sword_018",
+  "name": "Savage Lynel Sword",
+  "category": "weapon",
+  "durability": 41,
+  "attack": 58,
+  "weaponType": "oneHanded"
+ },
+ {
+  "actor": "Weapon_Sword_019",
+  "name": "Bokoblin Arm",
+  "category": "weapon",
+  "durability": 5,
+  "attack": 5,
+  "weaponType": "oneHanded"
+ },
+ {
+  "actor": "Weapon_Sword_020",
+  "name": "Lizalfos Arm",
+  "category": "weapon",
+  "durability": 8,
+  "attack": 12,
+  "weaponType": "oneHanded"
+ },
+ {
+  "actor": "Weapon_Sword_021",
+  "name": "Rusty Broadsword",
+  "category": "weapon",
+  "durability": 8,
+  "attack": 6,
+  "weaponType": "oneHanded"
+ },
+ {
+  "actor": "Weapon_Sword_022",
+  "name": "Soup Ladle",
+  "category": "weapon",
+  "durability": 5,
+  "attack": 4,
+  "weaponType": "oneHanded"
+ },
+ {
+  "actor": "Weapon_Sword_023",
+  "name": "Ancient Short Sword",
+  "category": "weapon",
+  "durability": 54,
+  "attack": 40,
+  "weaponType": "oneHanded"
+ },
+ {
+  "actor": "Weapon_Sword_024",
+  "name": "Royal Broadsword",
+  "category": "weapon",
+  "durability": 36,
+  "attack": 36,
+  "weaponType": "oneHanded"
+ },
+ {
+  "actor": "Weapon_Sword_025",
+  "name": "Forest Dweller's Sword",
+  "category": "weapon",
+  "durability": 27,
+  "attack": 22,
+  "weaponType": "oneHanded"
+ },
+ {
+  "actor": "Weapon_Sword_027",
+  "name": "Zora Sword",
+  "category": "weapon",
+  "durability": 27,
+  "attack": 15,
+  "weaponType": "oneHanded"
+ },
+ {
+  "actor": "Weapon_Sword_029",
+  "name": "Gerudo Scimitar",
+  "category": "weapon",
+  "durability": 23,
+  "attack": 16,
+  "weaponType": "oneHanded"
+ },
+ {
+  "actor": "Weapon_Sword_030",
+  "name": "Moonlight Scimitar",
+  "category": "weapon",
+  "durability": 32,
+  "attack": 25,
+  "weaponType": "oneHanded"
+ },
+ {
+  "actor": "Weapon_Sword_031",
+  "name": "Feathered Edge",
+  "category": "weapon",
+  "durability": 27,
+  "attack": 15,
+  "weaponType": "oneHanded"
+ },
+ {
+  "actor": "Weapon_Sword_033",
+  "name": "Flameblade",
+  "category": "weapon",
+  "durability": 36,
+  "attack": 24,
+  "weaponType": "oneHanded"
+ },
+ {
+  "actor": "Weapon_Sword_034",
+  "name": "Frostblade",
+  "category": "weapon",
+  "durability": 30,
+  "attack": 20,
+  "weaponType": "oneHanded"
+ },
+ {
+  "actor": "Weapon_Sword_035",
+  "name": "Thunderblade",
+  "category": "weapon",
+  "durability": 36,
+  "attack": 22,
+  "weaponType": "oneHanded"
+ },
+ {
+  "actor": "Weapon_Sword_040",
+  "name": "Spring-Loaded Hammer",
+  "category": "weapon",
+  "durability": 80,
+  "attack": 1,
+  "weaponType": "oneHanded"
+ },
+ {
+  "actor": "Weapon_Sword_041",
+  "name": "Eightfold Blade",
+  "category": "weapon",
+  "durability": 26,
+  "attack": 15,
+  "weaponType": "oneHanded"
+ },
+ {
+  "actor": "Weapon_Sword_043",
+  "name": "Torch",
+  "category": "weapon",
+  "durability": 8,
+  "attack": 2,
+  "weaponType": "oneHanded"
+ },
+ {
+  "actor": "Weapon_Sword_044",
+  "name": "Tree Branch",
+  "category": "weapon",
+  "durability": 4,
+  "attack": 2,
+  "weaponType": "oneHanded"
+ },
+ {
+  "actor": "Weapon_Sword_047",
+  "name": "Royal Guard's Sword",
+  "category": "weapon",
+  "durability": 14,
+  "attack": 48,
+  "weaponType": "oneHanded"
+ },
+ {
+  "actor": "Weapon_Sword_048",
+  "name": "Meteor Rod",
+  "category": "weapon",
+  "durability": 32,
+  "attack": 10,
+  "weaponType": "oneHanded"
+ },
+ {
+  "actor": "Weapon_Sword_049",
+  "name": "Blizzard Rod",
+  "category": "weapon",
+  "durability": 32,
+  "attack": 10,
+  "weaponType": "oneHanded"
+ },
+ {
+  "actor": "Weapon_Sword_050",
+  "name": "Thunderstorm Rod",
+  "category": "weapon",
+  "durability": 32,
+  "attack": 10,
+  "weaponType": "oneHanded"
+ },
+ {
+  "actor": "Weapon_Sword_051",
+  "name": "Boomerang",
+  "category": "weapon",
+  "durability": 18,
+  "attack": 8,
+  "weaponType": "oneHanded"
+ },
+ {
+  "actor": "Weapon_Sword_052",
+  "name": "Scimitar of the Seven",
+  "category": "weapon",
+  "durability": 60,
+  "attack": 32,
+  "weaponType": "oneHanded"
+ },
+ {
+  "actor": "Weapon_Sword_053",
+  "name": "Vicious Sickle",
+  "category": "weapon",
+  "durability": 14,
+  "attack": 16,
+  "weaponType": "oneHanded"
+ },
+ {
+  "actor": "Weapon_Sword_057",
+  "name": "Goddess Sword",
+  "category": "weapon",
+  "durability": 45,
+  "attack": 28,
+  "weaponType": "oneHanded"
+ },
+ {
+  "actor": "Weapon_Sword_058",
+  "name": "Sword",
+  "category": "weapon",
+  "durability": 27,
+  "attack": 22,
+  "weaponType": "oneHanded"
+ },
+ {
+  "actor": "Weapon_Sword_059",
+  "name": "Sea-Breeze Boomerang",
+  "category": "weapon",
+  "durability": 20,
+  "attack": 20,
+  "weaponType": "oneHanded"
+ },
+ {
+  "actor": "Weapon_Sword_060",
+  "name": "Fire Rod",
+  "category": "weapon",
+  "durability": 14,
+  "attack": 5,
+  "weaponType": "oneHanded"
+ },
+ {
+  "actor": "Weapon_Sword_061",
+  "name": "Ice Rod",
+  "category": "weapon",
+  "durability": 14,
+  "attack": 5,
+  "weaponType": "oneHanded"
+ },
+ {
+  "actor": "Weapon_Sword_062",
+  "name": "Lightning Rod",
+  "category": "weapon",
+  "durability": 14,
+  "attack": 5,
+  "weaponType": "oneHanded"
+ },
+ {
+  "actor": "Weapon_Sword_070",
+  "name": "Master Sword",
+  "category": "weapon",
+  "durability": 40,
+  "attack": 30,
+  "weaponType": "oneHanded"
+ },
+ {
+  "actor": "Weapon_Sword_073",
+  "name": "Demon Carver",
+  "category": "weapon",
+  "durability": 25,
+  "attack": 40,
+  "weaponType": "oneHanded"
+ },
+ {
+  "actor": "Weapon_Sword_502",
+  "name": "One-Hit Obliterator",
+  "category": "weapon",
+  "durability": 40,
+  "attack": 1,
+  "weaponType": "oneHanded",
+  "dlc": 2,
+  "questOnly": true
+ },
+ {
+  "actor": "Weapon_Bow_001",
+  "name": "Traveler's Bow",
+  "category": "bow",
+  "durability": 22,
+  "attack": 5,
+  "weaponType": "bow"
+ },
+ {
+  "actor": "Weapon_Bow_002",
+  "name": "Soldier's Bow",
+  "category": "bow",
+  "durability": 36,
+  "attack": 14,
+  "weaponType": "bow"
+ },
+ {
+  "actor": "Weapon_Bow_003",
+  "name": "Spiked Boko Bow",
+  "category": "bow",
+  "durability": 20,
+  "attack": 12,
+  "weaponType": "bow"
+ },
+ {
+  "actor": "Weapon_Bow_004",
+  "name": "Boko Bow",
+  "category": "bow",
+  "durability": 16,
+  "attack": 4,
+  "weaponType": "bow"
+ },
+ {
+  "actor": "Weapon_Bow_006",
+  "name": "Lizal Bow",
+  "category": "bow",
+  "durability": 25,
+  "attack": 14,
+  "weaponType": "bow"
+ },
+ {
+  "actor": "Weapon_Bow_009",
+  "name": "Lynel Bow",
+  "category": "bow",
+  "durability": 30,
+  "attack": 10,
+  "weaponType": "bow"
+ },
+ {
+  "actor": "Weapon_Bow_011",
+  "name": "Strengthened Lizal Bow",
+  "category": "bow",
+  "durability": 35,
+  "attack": 25,
+  "weaponType": "bow"
+ },
+ {
+  "actor": "Weapon_Bow_013",
+  "name": "Forest Dweller's Bow",
+  "category": "bow",
+  "durability": 35,
+  "attack": 15,
+  "weaponType": "bow"
+ },
+ {
+  "actor": "Weapon_Bow_014",
+  "name": "Silver Bow",
+  "category": "bow",
+  "durability": 40,
+  "attack": 15,
+  "weaponType": "bow"
+ },
+ {
+  "actor": "Weapon_Bow_015",
+  "name": "Golden Bow",
+  "category": "bow",
+  "durability": 60,
+  "attack": 14,
+  "weaponType": "bow"
+ },
+ {
+  "actor": "Weapon_Bow_016",
+  "name": "Swallow Bow",
+  "category": "bow",
+  "durability": 30,
+  "attack": 9,
+  "weaponType": "bow"
+ },
+ {
+  "actor": "Weapon_Bow_017",
+  "name": "Falcon Bow",
+  "category": "bow",
+  "durability": 50,
+  "attack": 20,
+  "weaponType": "bow"
+ },
+ {
+  "actor": "Weapon_Bow_023",
+  "name": "Ancient Bow",
+  "category": "bow",
+  "durability": 120,
+  "attack": 44,
+  "weaponType": "bow"
+ },
+ {
+  "actor": "Weapon_Bow_026",
+  "name": "Mighty Lynel Bow",
+  "category": "bow",
+  "durability": 35,
+  "attack": 20,
+  "weaponType": "bow"
+ },
+ {
+  "actor": "Weapon_Bow_027",
+  "name": "Dragon Bone Boko Bow",
+  "category": "bow",
+  "durability": 30,
+  "attack": 24,
+  "weaponType": "bow"
+ },
+ {
+  "actor": "Weapon_Bow_028",
+  "name": "Great Eagle Bow",
+  "category": "bow",
+  "durability": 60,
+  "attack": 28,
+  "weaponType": "bow"
+ },
+ {
+  "actor": "Weapon_Bow_029",
+  "name": "Phrenic Bow",
+  "category": "bow",
+  "durability": 45,
+  "attack": 10,
+  "weaponType": "bow"
+ },
+ {
+  "actor": "Weapon_Bow_030",
+  "name": "Steel Lizal Bow",
+  "category": "bow",
+  "durability": 50,
+  "attack": 36,
+  "weaponType": "bow"
+ },
+ {
+  "actor": "Weapon_Bow_032",
+  "name": "Savage Lynel Bow",
+  "category": "bow",
+  "durability": 45,
+  "attack": 32,
+  "weaponType": "bow"
+ },
+ {
+  "actor": "Weapon_Bow_033",
+  "name": "Royal Guard's Bow",
+  "category": "bow",
+  "durability": 20,
+  "attack": 50,
+  "weaponType": "bow"
+ },
+ {
+  "actor": "Weapon_Bow_035",
+  "name": "Knight's Bow",
+  "category": "bow",
+  "durability": 48,
+  "attack": 26,
+  "weaponType": "bow"
+ },
+ {
+  "actor": "Weapon_Bow_036",
+  "name": "Royal Bow",
+  "category": "bow",
+  "durability": 60,
+  "attack": 38,
+  "weaponType": "bow"
+ },
+ {
+  "actor": "Weapon_Bow_038",
+  "name": "Wooden Bow",
+  "category": "bow",
+  "durability": 20,
+  "attack": 4,
+  "weaponType": "bow"
+ },
+ {
+  "actor": "Weapon_Bow_040",
+  "name": "Duplex Bow",
+  "category": "bow",
+  "durability": 18,
+  "attack": 14,
+  "weaponType": "bow"
+ },
+ {
+  "actor": "Weapon_Bow_071",
+  "name": "Bow of Light",
+  "category": "bow",
+  "durability": 100,
+  "attack": 100,
+  "weaponType": "bow",
+  "unobtainable": true
+ },
+ {
+  "actor": "Weapon_Bow_072",
+  "name": "Twilight Bow",
+  "category": "bow",
+  "durability": 100,
+  "attack": 30,
+  "weaponType": "bow"
+ },
+ {
+  "actor": "AncientArrow",
+  "name": "Ancient Arrow",
+  "category": "arrow",
+  "stackable": true
+ },
+ {
+  "actor": "BombArrow_A",
+  "name": "Bomb Arrow",
+  "category": "arrow",
+  "stackable": true
+ },
+ {
+  "actor": "ElectricArrow",
+  "name": "Shock Arrow",
+  "category": "arrow",
+  "stackable": true
+ },
+ {
+  "actor": "FireArrow",
+  "name": "Fire Arrow",
+  "category": "arrow",
+  "stackable": true
+ },
+ {
+  "actor": "IceArrow",
+  "name": "Ice Arrow",
+  "category": "arrow",
+  "stackable": true
+ },
+ {
+  "actor": "NormalArrow",
+  "name": "Arrow",
+  "category": "arrow",
+  "stackable": true
+ },
+ {
+  "actor": "Weapon_Shield_001",
+  "name": "Wooden Shield",
+  "category": "shield",
+  "durability": 12,
+  "guard": 2,
+  "weaponType": "shield"
+ },
+ {
+  "actor": "Weapon_Shield_002",
+  "name": "Soldier's Shield",
+  "category": "shield",
+  "durability": 16,
+  "guard": 16,
+  "weaponType": "shield"
+ },
+ {
+  "actor": "Weapon_Shield_003",
+  "name": "Knight's Shield",
+  "category": "shield",
+  "durability": 23,
+  "guard": 40,
+  "weaponType": "shield"
+ },
+ {
+  "actor": "Weapon_Shield_004",
+  "name": "Boko Shield",
+  "category": "shield",
+  "durability": 5,
+  "guard": 3,
+  "weaponType": "shield"
+ },
+ {
+  "actor": "Weapon_Shield_005",
+  "name": "Spiked Boko Shield",
+  "category": "shield",
+  "durability": 7,
+  "guard": 10,
+  "weaponType": "shield"
+ },
+ {
+  "actor": "Weapon_Shield_006",
+  "name": "Dragonbone Boko Shield",
+  "category": "shield",
+  "durability": 8,
+  "guard": 25,
+  "weaponType": "shield"
+ },
+ {
+  "actor": "Weapon_Shield_007",
+  "name": "Lizal Shield",
+  "category": "shield",
+  "durability": 8,
+  "guard": 15,
+  "weaponType": "shield"
+ },
+ {
+  "actor": "Weapon_Shield_008",
+  "name": "Reinforced Lizal Shield",
+  "category": "shield",
+  "durability": 12,
+  "guard": 22,
+  "weaponType": "shield"
+ },
+ {
+  "actor": "Weapon_Shield_009",
+  "name": "Steel Lizal Shield",
+  "category": "shield",
+  "durability": 15,
+  "guard": 35,
+  "weaponType": "shield"
+ },
+ {
+  "actor": "Weapon_Shield_013",
+  "name": "Guardian Shield",
+  "category": "shield",
+  "durability": 10,
+  "guard": 18,
+  "weaponType": "shield"
+ },
+ {
+  "actor": "Weapon_Shield_014",
+  "name": "Guardian Shield+",
+  "category": "shield",
+  "durability": 13,
+  "guard": 30,
+  "weaponType": "shield"
+ },
+ {
+  "actor": "Weapon_Shield_015",
+  "name": "Guardian Shield++",
+  "category": "shield",
+  "durability": 20,
+  "guard": 42,
+  "weaponType": "shield"
+ },
+ {
+  "actor": "Weapon_Shield_016",
+  "name": "Lynel Shield",
+  "category": "shield",
+  "durability": 12,
+  "guard": 30,
+  "weaponType": "shield"
+ },
+ {
+  "actor": "Weapon_Shield_017",
+  "name": "Mighty Lynel Shield",
+  "category": "shield",
+  "durability": 15,
+  "guard": 44,
+  "weaponType": "shield"
+ },
+ {
+  "actor": "Weapon_Shield_018",
+  "name": "Savage Lynel Shield",
+  "category": "shield",
+  "durability": 20,
+  "guard": 62,
+  "weaponType": "shield"
+ },
+ {
+  "actor": "Weapon_Shield_021",
+  "name": "Rusty Shield",
+  "category": "shield",
+  "durability": 16,
+  "guard": 3,
+  "weaponType": "shield"
+ },
+ {
+  "actor": "Weapon_Shield_022",
+  "name": "Royal Shield",
+  "category": "shield",
+  "durability": 29,
+  "guard": 55,
+  "weaponType": "shield"
+ },
+ {
+  "actor": "Weapon_Shield_023",
+  "name": "Forest Dweller's Shield",
+  "category": "shield",
+  "durability": 18,
+  "guard": 30,
+  "weaponType": "shield"
+ },
+ {
+  "actor": "Weapon_Shield_025",
+  "name": "Silver Shield",
+  "category": "shield",
+  "durability": 20,
+  "guard": 18,
+  "weaponType": "shield"
+ },
+ {
+  "actor": "Weapon_Shield_026",
+  "name": "Gerudo Shield",
+  "category": "shield",
+  "durability": 20,
+  "guard": 20,
+  "weaponType": "shield"
+ },
+ {
+  "actor": "Weapon_Shield_030",
+  "name": "Hylian Shield",
+  "category": "shield",
+  "durability": 800,
+  "guard": 90,
+  "weaponType": "shield"
+ },
+ {
+  "actor": "Weapon_Shield_031",
+  "name": "Hunter's Shield",
+  "category": "shield",
+  "durability": 10,
+  "guard": 3,
+  "weaponType": "shield"
+ },
+ {
+  "actor": "Weapon_Shield_032",
+  "name": "Fisherman's Shield",
+  "category": "shield",
+  "durability": 10,
+  "guard": 3,
+  "weaponType": "shield"
+ },
+ {
+  "actor": "Weapon_Shield_033",
+  "name": "Royal Guard's Shield",
+  "category": "shield",
+  "durability": 14,
+  "guard": 70,
+  "weaponType": "shield"
+ },
+ {
+  "actor": "Weapon_Shield_034",
+  "name": "Emblazoned Shield",
+  "category": "shield",
+  "durability": 12,
+  "guard": 3,
+  "weaponType": "shield"
+ },
+ {
+  "actor": "Weapon_Shield_035",
+  "name": "Traveler's Shield",
+  "category": "shield",
+  "durability": 12,
+  "guard": 4,
+  "weaponType": "shield"
+ },
+ {
+  "actor": "Weapon_Shield_036",
+  "name": "Radiant Shield",
+  "category": "shield",
+  "durability": 26,
+  "guard": 35,
+  "weaponType": "shield"
+ },
+ {
+  "actor": "Weapon_Shield_037",
+  "name": "Daybreaker",
+  "category": "shield",
+  "durability": 60,
+  "guard": 48,
+  "weaponType": "shield"
+ },
+ {
+  "actor": "Weapon_Shield_038",
+  "name": "Ancient Shield",
+  "category": "shield",
+  "durability": 32,
+  "guard": 70,
+  "weaponType": "shield"
+ },
+ {
+  "actor": "Weapon_Shield_040",
+  "name": "Pot Lid",
+  "category": "shield",
+  "durability": 10,
+  "guard": 1,
+  "weaponType": "shield"
+ },
+ {
+  "actor": "Weapon_Shield_041",
+  "name": "Shield of the Mind's Eye",
+  "category": "shield",
+  "durability": 16,
+  "guard": 16,
+  "weaponType": "shield"
+ },
+ {
+  "actor": "Weapon_Shield_042",
+  "name": "Kite Shield",
+  "category": "shield",
+  "durability": 16,
+  "guard": 14,
+  "weaponType": "shield"
+ },
+ {
+  "actor": "Weapon_Shield_057",
+  "name": "Hero's Shield",
+  "category": "shield",
+  "durability": 90,
+  "guard": 65,
+  "weaponType": "shield"
+ },
+ {
+  "actor": "Armor_001_Head",
+  "name": "Hylian Hood",
+  "category": "armor",
+  "slot": "head",
+  "armorSet": "Hylia",
+  "upgradable": true,
+  "upgrades": [
+   "Armor_002_Head",
+   "Armor_003_Head",
+   "Armor_004_Head",
+   "Armor_015_Head"
+  ],
+  "defense": 3,
+  "dyeable": true
+ },
+ {
+  "actor": "Armor_001_Lower",
+  "name": "Hylian Trousers",
+  "category": "armor",
+  "slot": "lower",
+  "armorSet": "Hylia",
+  "upgradable": true,
+  "upgrades": [
+   "Armor_002_Lower",
+   "Armor_003_Lower",
+   "Armor_004_Lower",
+   "Armor_015_Lower"
+  ],
+  "defense": 3,
+  "dyeable": true
+ },
+ {
+  "actor": "Armor_001_Upper",
+  "name": "Hylian Tunic",
+  "category": "armor",
+  "slot": "upper",
+  "armorSet": "Hylia",
+  "upgradable": true,
+  "upgrades": [
+   "Armor_002_Upper",
+   "Armor_003_Upper",
+   "Armor_004_Upper",
+   "Armor_015_Upper"
+  ],
+  "defense": 3,
+  "dyeable": true
+ },
+ {
+  "actor": "Armor_005_Head",
+  "name": "Cap of the Wild",
+  "category": "armor",
+  "slot": "head",
+  "armorSet": "Korok",
+  "upgradable": true,
+  "upgrades": [
+   "Armor_035_Head",
+   "Armor_039_Head",
+   "Armor_060_Head",
+   "Armor_061_Head"
+  ],
+  "defense": 4,
+  "dyeable": true
+ },
+ {
+  "actor": "Armor_005_Lower",
+  "name": "Trousers of the Wild",
+  "category": "armor",
+  "slot": "lower",
+  "armorSet": "Korok",
+  "upgradable": true,
+  "upgrades": [
+   "Armor_035_Lower",
+   "Armor_039_Lower",
+   "Armor_060_Lower",
+   "Armor_061_Lower"
+  ],
+  "defense": 4,
+  "dyeable": true
+ },
+ {
+  "actor": "Armor_005_Upper",
+  "name": "Tunic of the Wild",
+  "category": "armor",
+  "slot": "upper",
+  "armorSet": "Korok",
+  "upgradable": true,
+  "upgrades": [
+   "Armor_035_Upper",
+   "Armor_039_Upper",
+   "Armor_060_Upper",
+   "Armor_061_Upper"
+  ],
+  "defense": 4,
+  "dyeable": true
+ },
+ {
+  "actor": "Armor_006_Head",
+  "name": "Zora Helm",
+  "category": "armor",
+  "slot": "head",
+  "armorSet": "Zora",
+  "upgradable": true,
+  "upgrades": [
+   "Armor_007_Head",
+   "Armor_062_Head",
+   "Armor_063_Head",
+   "Armor_064_Head"
+  ],
+  "defense": 3,
+  "dyeable": true
+ },
+ {
+  "actor": "Armor_006_Lower",
+  "name": "Zora Greaves",
+  "category": "armor",
+  "slot": "lower",
+  "armorSet": "Zora",
+  "upgradable": true,
+  "upgrades": [
+   "Armor_007_Lower",
+   "Armor_062_Lower",
+   "Armor_063_Lower",
+   "Armor_064_Lower"
+  ],
+  "defense": 3,
+  "dyeable": true
+ },
+ {
+  "actor": "Armor_006_Upper",
+  "name": "Zora Armor",
+  "category": "armor",
+  "slot": "upper",
+  "armorSet": "Zora",
+  "upgradable": true,
+  "upgrades": [
+   "Armor_007_Upper",
+   "Armor_062_Upper",
+   "Armor_063_Upper",
+   "Armor_064_Upper"
+  ],
+  "defense": 3,
+  "dyeable": true
+ },
+ {
+  "actor": "Armor_008_Head",
+  "name": "Desert Voe Headband",
+  "category": "armor",
+  "slot": "head",
+  "armorSet": "Gerudo",
+  "upgradable": true,
+  "upgrades": [
+   "Armor_040_Head",
+   "Armor_065_Head",
+   "Armor_066_Head",
+   "Armor_067_Head"
+  ],
+  "defense": 3,
+  "dyeable": true
+ },
+ {
+  "actor": "Armor_008_Lower",
+  "name": "Desert Voe Trousers",
+  "category": "armor",
+  "slot": "lower",
+  "armorSet": "Gerudo",
+  "upgradable": true,
+  "upgrades": [
+   "Armor_040_Lower",
+   "Armor_065_Lower",
+   "Armor_066_Lower",
+   "Armor_067_Lower"
+  ],
+  "defense": 3,
+  "dyeable": true
+ },
+ {
+  "actor": "Armor_008_Upper",
+  "name": "Desert Voe Spaulder",
+  "category": "armor",
+  "slot": "upper",
+  "armorSet": "Gerudo",
+  "upgradable": true,
+  "upgrades": [
+   "Armor_040_Upper",
+   "Armor_065_Upper",
+   "Armor_066_Upper",
+   "Armor_067_Upper"
+  ],
+  "defense": 3,
+  "dyeable": true
+ },
+ {
+  "actor": "Armor_009_Head",
+  "name": "Snowquill Headdress",
+  "category": "armor",
+  "slot": "head",
+  "armorSet": "Rito",
+  "upgradable": true,
+  "upgrades": [
+   "Armor_036_Head",
+   "Armor_071_Head",
+   "Armor_072_Head",
+   "Armor_073_Head"
+  ],
+  "defense": 3,
+  "dyeable": true
+ },
+ {
+  "actor": "Armor_009_Lower",
+  "name": "Snowquill Trousers",
+  "category": "armor",
+  "slot": "lower",
+  "armorSet": "Rito",
+  "upgradable": true,
+  "upgrades": [
+   "Armor_036_Lower",
+   "Armor_071_Lower",
+   "Armor_072_Lower",
+   "Armor_073_Lower"
+  ],
+  "defense": 3,
+  "dyeable": true
+ },
+ {
+  "actor": "Armor_009_Upper",
+  "name": "Snowquill Tunic",
+  "category": "armor",
+  "slot": "upper",
+  "armorSet": "Rito",
+  "upgradable": true,
+  "upgrades": [
+   "Armor_036_Upper",
+   "Armor_071_Upper",
+   "Armor_072_Upper",
+   "Armor_073_Upper"
+  ],
+  "defense": 3,
+  "dyeable": true
+ },
+ {
+  "actor": "Armor_011_Head",
+  "name": "Flamebreaker Helm",
+  "category": "armor",
+  "slot": "head",
+  "armorSet": "Goron",
+  "upgradable": true,
+  "upgrades": [
+   "Armor_037_Head",
+   "Armor_074_Head",
+   "Armor_075_Head",
+   "Armor_076_Head"
+  ],
+  "defense": 3,
+  "dyeable": true
+ },
+ {
+  "actor": "Armor_011_Lower",
+  "name": "Flamebreaker Boots",
+  "category": "armor",
+  "slot": "lower",
+  "armorSet": "Goron",
+  "upgradable": true,
+  "upgrades": [
+   "Armor_037_Lower",
+   "Armor_074_Lower",
+   "Armor_075_Lower",
+   "Armor_076_Lower"
+  ],
+  "defense": 3,
+  "dyeable": true
+ },
+ {
+  "actor": "Armor_011_Upper",
+  "name": "Flamebreaker Armor",
+  "category": "armor",
+  "slot": "upper",
+  "armorSet": "Goron",
+  "upgradable": true,
+  "upgrades": [
+   "Armor_037_Upper",
+   "Armor_074_Upper",
+   "Armor_075_Upper",
+   "Armor_076_Upper"
+  ],
+  "defense": 3,
+  "dyeable": true
+ },
+ {
+  "actor": "Armor_012_Head",
+  "name": "Stealth Mask",
+  "category": "armor",
+  "slot": "head",
+  "armorSet": "Sheikah",
+  "upgradable": true,
+  "upgrades": [
+   "Armor_042_Head",
+   "Armor_077_Head",
+   "Armor_078_Head",
+   "Armor_079_Head"
+  ],
+  "defense": 2,
+  "dyeable": true
+ },
+ {
+  "actor": "Armor_012_Lower",
+  "name": "Stealth Tights",
+  "category": "armor",
+  "slot": "lower",
+  "armorSet": "Sheikah",
+  "upgradable": true,
+  "upgrades": [
+   "Armor_042_Lower",
+   "Armor_077_Lower",
+   "Armor_078_Lower",
+   "Armor_079_Lower"
+  ],
+  "defense": 2,
+  "dyeable": true
+ },
+ {
+  "actor": "Armor_012_Upper",
+  "name": "Stealth Chest Guard",
+  "category": "armor",
+  "slot": "upper",
+  "armorSet": "Sheikah",
+  "upgradable": true,
+  "upgrades": [
+   "Armor_042_Upper",
+   "Armor_077_Upper",
+   "Armor_078_Upper",
+   "Armor_079_Upper"
+  ],
+  "defense": 2,
+  "dyeable": true
+ },
+ {
+  "actor": "Armor_014_Head",
+  "name": "Climber's Bandanna",
+  "category": "armor",
+  "slot": "head",
+  "armorSet": "Climb",
+  "upgradable": true,
+  "upgrades": [
+   "Armor_083_Head",
+   "Armor_084_Head",
+   "Armor_085_Head",
+   "Armor_086_Head"
+  ],
+  "defense": 3,
+  "dyeable": true
+ },
+ {
+  "actor": "Armor_014_Lower",
+  "name": "Climbing Boots",
+  "category": "armor",
+  "slot": "lower",
+  "armorSet": "Climb",
+  "upgradable": true,
+  "upgrades": [
+   "Armor_083_Lower",
+   "Armor_084_Lower",
+   "Armor_085_Lower",
+   "Armor_086_Lower"
+  ],
+  "defense": 3,
+  "dyeable": true
+ },
+ {
+  "actor": "Armor_014_Upper",
+  "name": "Climbing Gear",
+  "category": "armor",
+  "slot": "upper",
+  "armorSet": "Climb",
+  "upgradable": true,
+  "upgrades": [
+   "Armor_083_Upper",
+   "Armor_084_Upper",
+   "Armor_085_Upper",
+   "Armor_086_Upper"
+  ],
+  "defense": 3,
+  "dyeable": true
+ },
+ {
+  "actor": "Armor_017_Head",
+  "name": "Radiant Mask",
+  "category": "armor",
+  "slot": "head",
+  "armorSet": "Stalfos",
+  "upgradable": true,
+  "upgrades": [
+   "Armor_087_Head",
+   "Armor_088_Head",
+   "Armor_089_Head",
+   "Armor_090_Head"
+  ],
+  "defense": 3,
+  "dyeable": true
+ },
+ {
+  "actor": "Armor_017_Lower",
+  "name": "Radiant Tights",
+  "category": "armor",
+  "slot": "lower",
+  "armorSet": "Stalfos",
+  "upgradable": true,
+  "upgrades": [
+   "Armor_087_Lower",
+   "Armor_088_Lower",
+   "Armor_089_Lower",
+   "Armor_090_Lower"
+  ],
+  "defense": 3,
+  "dyeable": true
+ },
+ {
+  "actor": "Armor_017_Upper",
+  "name": "Radiant Shirt",
+  "category": "armor",
+  "slot": "upper",
+  "armorSet": "Stalfos",
+  "upgradable": true,
+  "upgrades": [
+   "Armor_087_Upper",
+   "Armor_088_Upper",
+   "Armor_089_Upper",
+   "Armor_090_Upper"
+  ],
+  "defense": 3,
+  "dyeable": true
+ },
+ {
+  "actor": "Armor_020_Head",
+  "name": "Soldier's Helm",
+  "category": "armor",
+  "slot": "head",
+  "armorSet": "HyliaArmor",
+  "upgradable": true,
+  "upgrades": [
+   "Armor_095_Head",
+   "Armor_096_Head",
+   "Armor_097_Head",
+   "Armor_098_Head"
+  ],
+  "defense": 4,
+  "dyeable": true
+ },
+ {
+  "actor": "Armor_020_Lower",
+  "name": "Soldier's Greaves",
+  "category": "armor",
+  "slot": "lower",
+  "armorSet": "HyliaArmor",
+  "upgradable": true,
+  "upgrades": [
+   "Armor_095_Lower",
+   "Armor_096_Lower",
+   "Armor_097_Lower",
+   "Armor_098_Lower"
+  ],
+  "defense": 4,
+  "dyeable": true
+ },
+ {
+  "actor": "Armor_020_Upper",
+  "name": "Soldier's Armor",
+  "category": "armor",
+  "slot": "upper",
+  "armorSet": "HyliaArmor",
+  "upgradable": true,
+  "upgrades": [
+   "Armor_095_Upper",
+   "Armor_096_Upper",
+   "Armor_097_Upper",
+   "Armor_098_Upper"
+  ],
+  "defense": 4,
+  "dyeable": true
+ },
+ {
+  "actor": "Armor_021_Head",
+  "name": "Ancient Helm",
+  "category": "armor",
+  "slot": "head",
+  "armorSet": "Ancient",
+  "upgradable": true,
+  "upgrades": [
+   "Armor_099_Head",
+   "Armor_100_Head",
+   "Armor_101_Head",
+   "Armor_102_Head"
+  ],
+  "defense": 4,
+  "dyeable": true
+ },
+ {
+  "actor": "Armor_021_Lower",
+  "name": "Ancient Greaves",
+  "category": "armor",
+  "slot": "lower",
+  "armorSet": "Ancient",
+  "upgradable": true,
+  "upgrades": [
+   "Armor_099_Lower",
+   "Armor_100_Lower",
+   "Armor_101_Lower",
+   "Armor_102_Lower"
+  ],
+  "defense": 4,
+  "dyeable": true
+ },
+ {
+  "actor": "Armor_021_Upper",
+  "name": "Ancient Cuirass",
+  "category": "armor",
+  "slot": "upper",
+  "armorSet": "Ancient",
+  "upgradable": true,
+  "upgrades": [
+   "Armor_099_Upper",
+   "Armor_100_Upper",
+   "Armor_101_Upper",
+   "Armor_102_Upper"
+  ],
+  "defense": 4,
+  "dyeable": true
+ },
+ {
+  "actor": "Armor_022_Head",
+  "name": "Bokoblin Mask",
+  "category": "armor",
+  "slot": "head",
+  "armorSet": "Bokoblin",
+  "upgradable": false,
+  "defense": 3,
+  "dyeable": false
+ },
+ {
+  "actor": "Armor_024_Head",
+  "name": "Diamond Circlet",
+  "category": "armor",
+  "slot": "head",
+  "armorSet": "Dia",
+  "upgradable": true,
+  "upgrades": [
+   "Armor_117_Head",
+   "Armor_118_Head",
+   "Armor_119_Head",
+   "Armor_120_Head"
+  ],
+  "defense": 4,
+  "dyeable": false
+ },
+ {
+  "actor": "Armor_025_Head",
+  "name": "Ruby Circlet",
+  "category": "armor",
+  "slot": "head",
+  "armorSet": "Ruby",
+  "upgradable": true,
+  "upgrades": [
+   "Armor_121_Head",
+   "Armor_122_Head",
+   "Armor_123_Head",
+   "Armor_124_Head"
+  ],
+  "defense": 3,
+  "dyeable": false
+ },
+ {
+  "actor": "Armor_026_Head",
+  "name": "Sapphire Circlet",
+  "category": "armor",
+  "slot": "head",
+  "armorSet": "Sapphire",
+  "upgradable": true,
+  "upgrades": [
+   "Armor_125_Head",
+   "Armor_126_Head",
+   "Armor_127_Head",
+   "Armor_128_Head"
+  ],
+  "defense": 3,
+  "dyeable": false
+ },
+ {
+  "actor": "Armor_027_Head",
+  "name": "Topaz Earrings",
+  "category": "armor",
+  "slot": "head",
+  "armorSet": "Topaz",
+  "upgradable": true,
+  "upgrades": [
+   "Armor_129_Head",
+   "Armor_130_Head",
+   "Armor_131_Head",
+   "Armor_132_Head"
+  ],
+  "defense": 3,
+  "dyeable": false
+ },
+ {
+  "actor": "Armor_028_Head",
+  "name": "Opal Earrings",
+  "category": "armor",
+  "slot": "head",
+  "armorSet": "Opal",
+  "upgradable": true,
+  "upgrades": [
+   "Armor_133_Head",
+   "Armor_134_Head",
+   "Armor_135_Head",
+   "Armor_136_Head"
+  ],
+  "defense": 3,
+  "dyeable": false
+ },
+ {
+  "actor": "Armor_029_Head",
+  "name": "Amber Earrings",
+  "category": "armor",
+  "slot": "head",
+  "armorSet": "Amber",
+  "upgradable": true,
+  "upgrades": [
+   "Armor_137_Head",
+   "Armor_138_Head",
+   "Armor_139_Head",
+   "Armor_140_Head"
+  ],
+  "defense": 4,
+  "dyeable": false
+ },
+ {
+  "actor": "Armor_043_Lower",
+  "name": "Well-Worn Trousers",
+  "category": "armor",
+  "slot": "lower",
+  "armorSet": "Old",
+  "upgradable": false,
+  "defense": 1,
+  "dyeable": true
+ },
+ {
+  "actor": "Armor_043_Upper",
+  "name": "Old Shirt",
+  "category": "armor",
+  "slot": "upper",
+  "armorSet": "Old",
+  "upgradable": false,
+  "defense": 1,
+  "dyeable": true
+ },
+ {
+  "actor": "Armor_044_Upper",
+  "name": "Warm Doublet",
+  "category": "armor",
+  "slot": "upper",
+  "armorSet": "Winter",
+  "upgradable": false,
+  "defense": 1,
+  "dyeable": true
+ },
+ {
+  "actor": "Armor_045_Head",
+  "name": "Moblin Mask",
+  "category": "armor",
+  "slot": "head",
+  "armorSet": "Moriblin",
+  "upgradable": false,
+  "defense": 3,
+  "dyeable": false
+ },
+ {
+  "actor": "Armor_046_Head",
+  "name": "Rubber Helm",
+  "category": "armor",
+  "slot": "head",
+  "armorSet": "Rubber",
+  "upgradable": true,
+  "upgrades": [
+   "Armor_103_Head",
+   "Armor_104_Head",
+   "Armor_105_Head",
+   "Armor_106_Head"
+  ],
+  "defense": 3,
+  "dyeable": true
+ },
+ {
+  "actor": "Armor_046_Lower",
+  "name": "Rubber Tights",
+  "category": "armor",
+  "slot": "lower",
+  "armorSet": "Rubber",
+  "upgradable": true,
+  "upgrades": [
+   "Armor_103_Lower",
+   "Armor_104_Lower",
+   "Armor_105_Lower",
+   "Armor_106_Lower"
+  ],
+  "defense": 3,
+  "dyeable": true
+ },
+ {
+  "actor": "Armor_046_Upper",
+  "name": "Rubber Armor",
+  "category": "armor",
+  "slot": "upper",
+  "armorSet": "Rubber",
+  "upgradable": true,
+  "upgrades": [
+   "Armor_103_Upper",
+   "Armor_104_Upper",
+   "Armor_105_Upper",
+   "Armor_106_Upper"
+  ],
+  "defense": 3,
+  "dyeable": true
+ },
+ {
+  "actor": "Armor_048_Head",
+  "name": "Barbarian Helm",
+  "category": "armor",
+  "slot": "head",
+  "armorSet": "Power",
+  "upgradable": true,
+  "upgrades": [
+   "Armor_111_Head",
+   "Armor_112_Head",
+   "Armor_113_Head",
+   "Armor_114_Head"
+  ],
+  "defense": 3,
+  "dyeable": true
+ },
+ {
+  "actor": "Armor_048_Lower",
+  "name": "Barbarian Leg Wraps",
+  "category": "armor",
+  "slot": "lower",
+  "armorSet": "Power",
+  "upgradable": true,
+  "upgrades": [
+   "Armor_111_Lower",
+   "Armor_112_Lower",
+   "Armor_113_Lower",
+   "Armor_114_Lower"
+  ],
+  "defense": 3,
+  "dyeable": true
+ },
+ {
+  "actor": "Armor_048_Upper",
+  "name": "Barbarian Armor",
+  "category": "armor",
+  "slot": "upper",
+  "armorSet": "Power",
+  "upgradable": true,
+  "upgrades": [
+   "Armor_111_Upper",
+   "Armor_112_Upper",
+   "Armor_113_Upper",
+   "Armor_114_Upper"
+  ],
+  "defense": 3,
+  "dyeable": true
+ },
+ {
+  "actor": "Armor_049_Lower",
+  "name": "Sand Boots",
+  "category": "armor",
+  "slot": "lower",
+  "armorSet": "Desert",
+  "upgradable": true,
+  "upgrades": [
+   "Armor_152_Lower",
+   "Armor_153_Lower",
+   "Armor_154_Lower",
+   "Armor_155_Lower"
+  ],
+  "defense": 3,
+  "dyeable": true
+ },
+ {
+  "actor": "Armor_053_Head",
+  "name": "Gerudo Veil",
+  "category": "armor",
+  "slot": "head",
+  "armorSet": "GerudoCloth",
+  "upgradable": false,
+  "defense": 1,
+  "dyeable": true
+ },
+ {
+  "actor": "Armor_053_Lower",
+  "name": "Gerudo Sirwal",
+  "category": "armor",
+  "slot": "lower",
+  "armorSet": "GerudoCloth",
+  "upgradable": false,
+  "defense": 1,
+  "dyeable": true
+ },
+ {
+  "actor": "Armor_053_Upper",
+  "name": "Gerudo Top",
+  "category": "armor",
+  "slot": "upper",
+  "armorSet": "GerudoCloth",
+  "upgradable": false,
+  "defense": 1,
+  "dyeable": true
+ },
+ {
+  "actor": "Armor_055_Head",
+  "name": "Lizalfos Mask",
+  "category": "armor",
+  "slot": "head",
+  "armorSet": "Lizalfos",
+  "upgradable": false,
+  "defense": 3,
+  "dyeable": false
+ },
+ {
+  "actor": "Armor_056_Head",
+  "name": "Lynel Mask",
+  "category": "armor",
+  "slot": "head",
+  "armorSet": "Lynel",
+  "upgradable": false,
+  "defense": 3,
+  "dyeable": false
+ },
+ {
+  "actor": "Armor_115_Head",
+  "name": "Thunder Helm",
+  "category": "armor",
+  "slot": "head",
+  "armorSet": "Thunder",
+  "upgradable": false,
+  "defense": 3,
+  "dyeable": false
+ },
+ {
+  "actor": "Armor_116_Upper",
+  "name": "Champion's Tunic",
+  "category": "armor",
+  "slot": "upper",
+  "armorSet": "Hero",
+  "upgradable": true,
+  "upgrades": [
+   "Armor_148_Upper",
+   "Armor_149_Upper",
+   "Armor_150_Upper",
+   "Armor_151_Upper"
+  ],
+  "defense": 5,
+  "dyeable": false
+ },
+ {
+  "actor": "Armor_140_Lower",
+  "name": "Snow Boots",
+  "category": "armor",
+  "slot": "lower",
+  "armorSet": "Snow",
+  "upgradable": false,
+  "defense": 3,
+  "dyeable": false
+ },
+ {
+  "actor": "Armor_141_Lower",
+  "name": "Snow Boots",
+  "category": "armor",
+  "slot": "lower",
+  "armorSet": "Snow",
+  "upgradable": true,
+  "upgrades": [
+   "Armor_156_Lower",
+   "Armor_157_Lower",
+   "Armor_158_Lower",
+   "Armor_159_Lower"
+  ],
+  "defense": 3,
+  "dyeable": true
+ },
+ {
+  "actor": "Armor_160_Head",
+  "name": "Dark Hood",
+  "category": "armor",
+  "slot": "head",
+  "armorSet": "Black",
+  "upgradable": false,
+  "defense": 3,
+  "dyeable": false
+ },
+ {
+  "actor": "Armor_160_Lower",
+  "name": "Dark Trousers",
+  "category": "armor",
+  "slot": "lower",
+  "armorSet": "Black",
+  "upgradable": false,
+  "defense": 3,
+  "dyeable": false
+ },
+ {
+  "actor": "Armor_160_Upper",
+  "name": "Dark Tunic",
+  "category": "armor",
+  "slot": "upper",
+  "armorSet": "Black",
+  "upgradable": false,
+  "defense": 3,
+  "dyeable": false
+ },
+ {
+  "actor": "Armor_170_Upper",
+  "name": "Nintendo Switch Shirt",
+  "category": "armor",
+  "slot": "upper",
+  "upgradable": false,
+  "defense": 1,
+  "dyeable": false,
+  "dlc": 1
+ },
+ {
+  "actor": "Armor_171_Head",
+  "name": "Phantom Helmet",
+  "category": "armor",
+  "slot": "head",
+  "armorSet": "Phantom",
+  "upgradable": false,
+  "defense": 8,
+  "dyeable": false,
+  "dlc": 1
+ },
+ {
+  "actor": "Armor_171_Lower",
+  "name": "Phantom Greaves",
+  "category": "armor",
+  "slot": "lower",
+  "armorSet": "Phantom",
+  "upgradable": false,
+  "defense": 8,
+  "dyeable": false,
+  "dlc": 1
+ },
+ {
+  "actor": "Armor_171_Upper",
+  "name": "Phantom Armor",
+  "category": "armor",
+  "slot": "upper",
+  "armorSet": "Phantom",
+  "upgradable": false,
+  "defense": 8,
+  "dyeable": false,
+  "dlc": 1
+ },
+ {
+  "actor": "Armor_172_Head",
+  "name": "Majora's Mask",
+  "category": "armor",
+  "slot": "head",
+  "armorSet": "Majora",
+  "upgradable": false,
+  "defense": 1,
+  "dyeable": false,
+  "dlc": 1
+ },
+ {
+  "actor": "Armor_173_Head",
+  "name": "Midna's Helmet",
+  "category": "armor",
+  "slot": "head",
+  "armorSet": "Midna",
+  "upgradable": false,
+  "defense": 7,
+  "dyeable": false,
+  "dlc": 1
+ },
+ {
+  "actor": "Armor_174_Head",
+  "name": "Tingle's Hood",
+  "category": "armor",
+  "slot": "head",
+  "armorSet": "Tingle",
+  "upgradable": false,
+  "defense": 2,
+  "dyeable": false,
+  "dlc": 1
+ },
+ {
+  "actor": "Armor_174_Lower",
+  "name": "Tingle's Tights",
+  "category": "armor",
+  "slot": "lower",
+  "armorSet": "Tingle",
+  "upgradable": false,
+  "defense": 2,
+  "dyeable": false,
+  "dlc": 1
+ },
+ {
+  "actor": "Armor_174_Upper",
+  "name": "Tingle's Shirt",
+  "category": "armor",
+  "slot": "upper",
+  "armorSet": "Tingle",
+  "upgradable": false,
+  "defense": 2,
+  "dyeable": false,
+  "dlc": 1
+ },
+ {
+  "actor": "Armor_175_Upper",
+  "name": "Island Lobster Shirt",
+  "category": "armor",
+  "slot": "upper",
+  "armorSet": "WindWaker",
+  "upgradable": false,
+  "defense": 1,
+  "dyeable": false,
+  "dlc": 2
+ },
+ {
+  "actor": "Armor_176_Head",
+  "name": "Korok Mask",
+  "category": "armor",
+  "slot": "head",
+  "upgradable": false,
+  "defense": 1,
+  "dyeable": false,
+  "dlc": 1
+ },
+ {
+  "actor": "Armor_177_Head",
+  "name": "Ravio's Hood",
+  "category": "armor",
+  "slot": "head",
+  "armorSet": "Ravio",
+  "upgradable": false,
+  "defense": 2,
+  "dyeable": false,
+  "dlc": 2
+ },
+ {
+  "actor": "Armor_178_Head",
+  "name": "Zant's Helmet",
+  "category": "armor",
+  "slot": "head",
+  "armorSet": "Zant",
+  "upgradable": false,
+  "defense": 3,
+  "dyeable": false,
+  "dlc": 2
+ },
+ {
+  "actor": "Armor_179_Head",
+  "name": "Royal Guard Cap",
+  "category": "armor",
+  "slot": "head",
+  "armorSet": "RoyalGuard",
+  "upgradable": false,
+  "defense": 4,
+  "dyeable": false,
+  "dlc": 2
+ },
+ {
+  "actor": "Armor_179_Lower",
+  "name": "Royal Guard Boots",
+  "category": "armor",
+  "slot": "lower",
+  "armorSet": "RoyalGuard",
+  "upgradable": false,
+  "defense": 4,
+  "dyeable": false,
+  "dlc": 2
+ },
+ {
+  "actor": "Armor_179_Upper",
+  "name": "Royal Guard Uniform",
+  "category": "armor",
+  "slot": "upper",
+  "armorSet": "RoyalGuard",
+  "upgradable": false,
+  "defense": 4,
+  "dyeable": false,
+  "dlc": 2
+ },
+ {
+  "actor": "Armor_180_Head",
+  "name": "Phantom Ganon Skull",
+  "category": "armor",
+  "slot": "head",
+  "armorSet": "PhantomGanon",
+  "upgradable": false,
+  "defense": 4,
+  "dyeable": false,
+  "dlc": 2
+ },
+ {
+  "actor": "Armor_180_Lower",
+  "name": "Phantom Ganon Greaves",
+  "category": "armor",
+  "slot": "lower",
+  "armorSet": "PhantomGanon",
+  "upgradable": false,
+  "defense": 4,
+  "dyeable": false,
+  "dlc": 2
+ },
+ {
+  "actor": "Armor_180_Upper",
+  "name": "Phantom Ganon Armor",
+  "category": "armor",
+  "slot": "upper",
+  "armorSet": "PhantomGanon",
+  "upgradable": false,
+  "defense": 4,
+  "dyeable": false,
+  "dlc": 2
+ },
+ {
+  "actor": "Armor_181_Head",
+  "name": "Vah Ruta Divine Helm",
+  "category": "armor",
+  "slot": "head",
+  "armorSet": "Ancient",
+  "upgradable": true,
+  "upgrades": [
+   "Armor_186_Head",
+   "Armor_187_Head",
+   "Armor_188_Head",
+   "Armor_189_Head"
+  ],
+  "defense": 4,
+  "dyeable": true
+ },
+ {
+  "actor": "Armor_182_Head",
+  "name": "Vah Medoh Divine Helm",
+  "category": "armor",
+  "slot": "head",
+  "armorSet": "Ancient",
+  "upgradable": true,
+  "upgrades": [
+   "Armor_190_Head",
+   "Armor_191_Head",
+   "Armor_192_Head",
+   "Armor_193_Head"
+  ],
+  "defense": 4,
+  "dyeable": true
+ },
+ {
+  "actor": "Armor_183_Head",
+  "name": "Vah Rudania Divine Helm",
+  "category": "armor",
+  "slot": "head",
+  "armorSet": "Ancient",
+  "upgradable": true,
+  "upgrades": [
+   "Armor_194_Head",
+   "Armor_195_Head",
+   "Armor_196_Head",
+   "Armor_197_Head"
+  ],
+  "defense": 4,
+  "dyeable": true
+ },
+ {
+  "actor": "Armor_184_Head",
+  "name": "Vah Naboris Divine Helm",
+  "category": "armor",
+  "slot": "head",
+  "armorSet": "Ancient",
+  "upgradable": true,
+  "upgrades": [
+   "Armor_198_Head",
+   "Armor_199_Head",
+   "Armor_168_Head",
+   "Armor_169_Head"
+  ],
+  "defense": 4,
+  "dyeable": true
+ },
+ {
+  "actor": "Armor_185_Head",
+  "name": "Salvager Headwear",
+  "category": "armor",
+  "slot": "head",
+  "armorSet": "Collaboration",
+  "upgradable": false,
+  "defense": 5,
+  "dyeable": false
+ },
+ {
+  "actor": "Armor_185_Lower",
+  "name": "Salvager Trousers",
+  "category": "armor",
+  "slot": "lower",
+  "armorSet": "Collaboration",
+  "upgradable": false,
+  "defense": 5,
+  "dyeable": false
+ },
+ {
+  "actor": "Armor_185_Upper",
+  "name": "Salvager Vest",
+  "category": "armor",
+  "slot": "upper",
+  "armorSet": "Collaboration",
+  "upgradable": false,
+  "defense": 5,
+  "dyeable": false
+ },
+ {
+  "actor": "Armor_200_Head",
+  "name": "Cap of Time",
+  "category": "armor",
+  "slot": "head",
+  "armorSet": "AmiiboOcarinaOfTime",
+  "upgradable": true,
+  "upgrades": [
+   "Armor_201_Head",
+   "Armor_202_Head",
+   "Armor_203_Head",
+   "Armor_204_Head"
+  ],
+  "defense": 3,
+  "dyeable": false
+ },
+ {
+  "actor": "Armor_200_Lower",
+  "name": "Trousers of Time",
+  "category": "armor",
+  "slot": "lower",
+  "armorSet": "AmiiboOcarinaOfTime",
+  "upgradable": true,
+  "upgrades": [
+   "Armor_201_Lower",
+   "Armor_202_Lower",
+   "Armor_203_Lower",
+   "Armor_204_Lower"
+  ],
+  "defense": 3,
+  "dyeable": false
+ },
+ {
+  "actor": "Armor_200_Upper",
+  "name": "Tunic of Time",
+  "category": "armor",
+  "slot": "upper",
+  "armorSet": "AmiiboOcarinaOfTime",
+  "upgradable": true,
+  "upgrades": [
+   "Armor_201_Upper",
+   "Armor_202_Upper",
+   "Armor_203_Upper",
+   "Armor_204_Upper"
+  ],
+  "defense": 3,
+  "dyeable": false
+ },
+ {
+  "actor": "Armor_205_Head",
+  "name": "Cap of the Wind",
+  "category": "armor",
+  "slot": "head",
+  "armorSet": "AmiiboWindWaker",
+  "upgradable": true,
+  "upgrades": [
+   "Armor_206_Head",
+   "Armor_207_Head",
+   "Armor_208_Head",
+   "Armor_209_Head"
+  ],
+  "defense": 3,
+  "dyeable": false
+ },
+ {
+  "actor": "Armor_205_Lower",
+  "name": "Trousers of the Wind",
+  "category": "armor",
+  "slot": "lower",
+  "armorSet": "AmiiboWindWaker",
+  "upgradable": true,
+  "upgrades": [
+   "Armor_206_Lower",
+   "Armor_207_Lower",
+   "Armor_208_Lower",
+   "Armor_209_Lower"
+  ],
+  "defense": 3,
+  "dyeable": false
+ },
+ {
+  "actor": "Armor_205_Upper",
+  "name": "Tunic of the Wind",
+  "category": "armor",
+  "slot": "upper",
+  "armorSet": "AmiiboWindWaker",
+  "upgradable": true,
+  "upgrades": [
+   "Armor_206_Upper",
+   "Armor_207_Upper",
+   "Armor_208_Upper",
+   "Armor_209_Upper"
+  ],
+  "defense": 3,
+  "dyeable": false
+ },
+ {
+  "actor": "Armor_210_Head",
+  "name": "Cap of Twilight",
+  "category": "armor",
+  "slot": "head",
+  "armorSet": "AmiiboTwilightPrincess",
+  "upgradable": true,
+  "upgrades": [
+   "Armor_211_Head",
+   "Armor_212_Head",
+   "Armor_213_Head",
+   "Armor_214_Head"
+  ],
+  "defense": 3,
+  "dyeable": false
+ },
+ {
+  "actor": "Armor_210_Lower",
+  "name": "Trousers of Twilight",
+  "category": "armor",
+  "slot": "lower",
+  "armorSet": "AmiiboTwilightPrincess",
+  "upgradable": true,
+  "upgrades": [
+   "Armor_211_Lower",
+   "Armor_212_Lower",
+   "Armor_213_Lower",
+   "Armor_214_Lower"
+  ],
+  "defense": 3,
+  "dyeable": false
+ },
+ {
+  "actor": "Armor_210_Upper",
+  "name": "Tunic of Twilight",
+  "category": "armor",
+  "slot": "upper",
+  "armorSet": "AmiiboTwilightPrincess",
+  "upgradable": true,
+  "upgrades": [
+   "Armor_211_Upper",
+   "Armor_212_Upper",
+   "Armor_213_Upper",
+   "Armor_214_Upper"
+  ],
+  "defense": 3,
+  "dyeable": false
+ },
+ {
+  "actor": "Armor_215_Head",
+  "name": "Cap of the Sky",
+  "category": "armor",
+  "slot": "head",
+  "armorSet": "AmiiboSkywardSword",
+  "upgradable": true,
+  "upgrades": [
+   "Armor_216_Head",
+   "Armor_217_Head",
+   "Armor_218_Head",
+   "Armor_219_Head"
+  ],
+  "defense": 3,
+  "dyeable": false
+ },
+ {
+  "actor": "Armor_215_Lower",
+  "name": "Trousers of the Sky",
+  "category": "armor",
+  "slot": "lower",
+  "armorSet": "AmiiboSkywardSword",
+  "upgradable": true,
+  "upgrades": [
+   "Armor_216_Lower",
+   "Armor_217_Lower",
+   "Armor_218_Lower",
+   "Armor_219_Lower"
+  ],
+  "defense": 3,
+  "dyeable": false
+ },
+ {
+  "actor": "Armor_215_Upper",
+  "name": "Tunic of the Sky",
+  "category": "armor",
+  "slot": "upper",
+  "armorSet": "AmiiboSkywardSword",
+  "upgradable": true,
+  "upgrades": [
+   "Armor_216_Upper",
+   "Armor_217_Upper",
+   "Armor_218_Upper",
+   "Armor_219_Upper"
+  ],
+  "defense": 3,
+  "dyeable": false
+ },
+ {
+  "actor": "Armor_220_Head",
+  "name": "Sheik's Mask",
+  "category": "armor",
+  "slot": "head",
+  "armorSet": "SheikMask",
+  "upgradable": true,
+  "upgrades": [
+   "Armor_221_Head",
+   "Armor_222_Head",
+   "Armor_223_Head",
+   "Armor_224_Head"
+  ],
+  "defense": 2,
+  "dyeable": false
+ },
+ {
+  "actor": "Armor_225_Head",
+  "name": "Fierce Deity Mask",
+  "category": "armor",
+  "slot": "head",
+  "armorSet": "AmiiboMajorasMask",
+  "upgradable": true,
+  "upgrades": [
+   "Armor_226_Head",
+   "Armor_227_Head",
+   "Armor_228_Head",
+   "Armor_229_Head"
+  ],
+  "defense": 3,
+  "dyeable": false
+ },
+ {
+  "actor": "Armor_225_Lower",
+  "name": "Fierce Deity Boots",
+  "category": "armor",
+  "slot": "lower",
+  "armorSet": "AmiiboMajorasMask",
+  "upgradable": true,
+  "upgrades": [
+   "Armor_226_Lower",
+   "Armor_227_Lower",
+   "Armor_228_Lower",
+   "Armor_229_Lower"
+  ],
+  "defense": 3,
+  "dyeable": false
+ },
+ {
+  "actor": "Armor_225_Upper",
+  "name": "Fierce Deity Armor",
+  "category": "armor",
+  "slot": "upper",
+  "armorSet": "AmiiboMajorasMask",
+  "upgradable": true,
+  "upgrades": [
+   "Armor_226_Upper",
+   "Armor_227_Upper",
+   "Armor_228_Upper",
+   "Armor_229_Upper"
+  ],
+  "defense": 3,
+  "dyeable": false
+ },
+ {
+  "actor": "Armor_230_Head",
+  "name": "Cap of the Hero",
+  "category": "armor",
+  "slot": "head",
+  "armorSet": "AmiiboFirstHero",
+  "upgradable": true,
+  "upgrades": [
+   "Armor_231_Head",
+   "Armor_232_Head",
+   "Armor_233_Head",
+   "Armor_234_Head"
+  ],
+  "defense": 3,
+  "dyeable": false
+ },
+ {
+  "actor": "Armor_230_Lower",
+  "name": "Trousers of the Hero",
+  "category": "armor",
+  "slot": "lower",
+  "armorSet": "AmiiboFirstHero",
+  "upgradable": true,
+  "upgrades": [
+   "Armor_231_Lower",
+   "Armor_232_Lower",
+   "Armor_233_Lower",
+   "Armor_234_Lower"
+  ],
+  "defense": 3,
+  "dyeable": false
+ },
+ {
+  "actor": "Armor_230_Upper",
+  "name": "Tunic of the Hero",
+  "category": "armor",
+  "slot": "upper",
+  "armorSet": "AmiiboFirstHero",
+  "upgradable": true,
+  "upgrades": [
+   "Armor_231_Upper",
+   "Armor_232_Upper",
+   "Armor_233_Upper",
+   "Armor_234_Upper"
+  ],
+  "defense": 3,
+  "dyeable": false
+ },
+ {
+  "actor": "Animal_Insect_A",
+  "name": "Hot-Footed Frog",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Animal_Insect_AA",
+  "name": "Energetic Rhino Beetle",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Animal_Insect_AB",
+  "name": "Smotherwing Butterfly",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Animal_Insect_B",
+  "name": "Tireless Frog",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Animal_Insect_C",
+  "name": "Cold Darner",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Animal_Insect_E",
+  "name": "Sunset Firefly",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Animal_Insect_F",
+  "name": "Fairy",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Animal_Insect_G",
+  "name": "Bladed Rhino Beetle",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Animal_Insect_H",
+  "name": "Restless Cricket",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Animal_Insect_I",
+  "name": "Electric Darner",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Animal_Insect_M",
+  "name": "Hearty Lizard",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Animal_Insect_N",
+  "name": "Winterwing Butterfly",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Animal_Insect_P",
+  "name": "Rugged Rhino Beetle",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Animal_Insect_Q",
+  "name": "Summerwing Butterfly",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Animal_Insect_R",
+  "name": "Thunderwing Butterfly",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Animal_Insect_S",
+  "name": "Hightail Lizard",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Animal_Insect_T",
+  "name": "Warm Darner",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Animal_Insect_X",
+  "name": "Fireproof Lizard",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "BeeHome",
+  "name": "Courser Bee Honey",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Enemy_00",
+  "name": "Bokoblin Horn",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Enemy_01",
+  "name": "Bokoblin Fang",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Enemy_02",
+  "name": "Bokoblin Guts",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Enemy_03",
+  "name": "Lizalfos Horn",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Enemy_04",
+  "name": "Lizalfos Talon",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Enemy_05",
+  "name": "Lizalfos Tail",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Enemy_06",
+  "name": "Moblin Horn",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Enemy_07",
+  "name": "Moblin Fang",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Enemy_08",
+  "name": "Moblin Guts",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Enemy_12",
+  "name": "Lynel Horn",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Enemy_13",
+  "name": "Lynel Hoof",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Enemy_14",
+  "name": "Lynel Guts",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Enemy_15",
+  "name": "Red Chuchu Jelly",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Enemy_16",
+  "name": "Yellow Chuchu Jelly",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Enemy_17",
+  "name": "White Chuchu Jelly",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Enemy_18",
+  "name": "Keese Wing",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Enemy_19",
+  "name": "Keese Eyeball",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Enemy_20",
+  "name": "Octorok Tentacle",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Enemy_21",
+  "name": "Octorok Eyeball",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Enemy_24",
+  "name": "Molduga Fin",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Enemy_25",
+  "name": "Molduga Guts",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Enemy_26",
+  "name": "Ancient Gear",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Enemy_27",
+  "name": "Ancient Screw",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Enemy_28",
+  "name": "Ancient Spring",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Enemy_29",
+  "name": "Ancient Shaft",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Enemy_30",
+  "name": "Ancient Core",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Enemy_31",
+  "name": "Giant Ancient Core",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Enemy_32",
+  "name": "Hinox Toenail",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Enemy_33",
+  "name": "Hinox Tooth",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Enemy_34",
+  "name": "Hinox Guts",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Enemy_38",
+  "name": "Dinraal's Scale",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Enemy_39",
+  "name": "Dinraal's Claw",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Enemy_40",
+  "name": "Chuchu Jelly",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Enemy_41",
+  "name": "Red Lizalfos Tail",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Enemy_42",
+  "name": "Icy Lizalfos Tail",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Enemy_43",
+  "name": "Yellow Lizalfos Tail",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Enemy_44",
+  "name": "Fire Keese Wing",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Enemy_45",
+  "name": "Electric Keese Wing",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Enemy_46",
+  "name": "Ice Keese Wing",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Enemy_47",
+  "name": "Shard of Dinraal's Fang",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Enemy_48",
+  "name": "Shard of Dinraal's Horn",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Enemy_49",
+  "name": "Naydra's Scale",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Enemy_50",
+  "name": "Naydra's Claw",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Enemy_51",
+  "name": "Shard of Naydra's Fang",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Enemy_52",
+  "name": "Shard of Naydra's Horn",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Enemy_53",
+  "name": "Farosh's Scale",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Enemy_54",
+  "name": "Farosh's Claw",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Enemy_55",
+  "name": "Shard of Farosh's Fang",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Enemy_56",
+  "name": "Shard of Farosh's Horn",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Enemy_57",
+  "name": "Octo Balloon",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_FishGet_A",
+  "name": "Hyrule Bass",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_FishGet_B",
+  "name": "Hearty Bass",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_FishGet_C",
+  "name": "Chillfin Trout",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_FishGet_D",
+  "name": "Voltfin Trout",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_FishGet_E",
+  "name": "Mighty Carp",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_FishGet_F",
+  "name": "Mighty Porgy",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_FishGet_G",
+  "name": "Armored Porgy",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_FishGet_H",
+  "name": "Armored Carp",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_FishGet_I",
+  "name": "Hearty Salmon",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_FishGet_J",
+  "name": "Sizzlefin Trout",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_FishGet_K",
+  "name": "Hearty Blueshell Snail",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_FishGet_L",
+  "name": "Staminoka Bass",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_FishGet_M",
+  "name": "Sneaky River Snail",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_FishGet_X",
+  "name": "Stealthfin Trout",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_FishGet_Z",
+  "name": "Sanke Carp",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Fruit_A",
+  "name": "Apple",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Fruit_B",
+  "name": "Wildberry",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Fruit_C",
+  "name": "Voltfruit",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Fruit_D",
+  "name": "Hearty Durian",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Fruit_E",
+  "name": "Fleet-Lotus Seeds",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Fruit_F",
+  "name": "Hydromelon",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Fruit_G",
+  "name": "Palm Fruit",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Fruit_H",
+  "name": "Mighty Bananas",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Fruit_I",
+  "name": "Spicy Pepper",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Fruit_J",
+  "name": "Fortified Pumpkin",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Fruit_K",
+  "name": "Acorn",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Fruit_L",
+  "name": "Chickaloo Tree Nut",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_InsectGet_K",
+  "name": "Razorclaw Crab",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_InsectGet_O",
+  "name": "Ironshell Crab",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_InsectGet_Z",
+  "name": "Bright-Eyed Crab",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Material_01",
+  "name": "Cane Sugar",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Material_02",
+  "name": "Goron Spice",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Material_03",
+  "name": "Hylian Rice",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Material_04",
+  "name": "Bird Egg",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Material_05",
+  "name": "Fresh Milk",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Material_06",
+  "name": "Goat Butter",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Material_07",
+  "name": "Tabantha Wheat",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Material_08",
+  "name": "Monster Extract",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Meat_01",
+  "name": "Raw Meat",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Meat_02",
+  "name": "Raw Prime Meat",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Meat_06",
+  "name": "Raw Bird Drumstick",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Meat_07",
+  "name": "Raw Bird Thigh",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Meat_11",
+  "name": "Raw Gourmet Meat",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Meat_12",
+  "name": "Raw Whole Bird",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_MushroomGet_D",
+  "name": "Rushroom",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Mushroom_A",
+  "name": "Stamella Shroom",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Mushroom_B",
+  "name": "Chillshroom",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Mushroom_C",
+  "name": "Sunshroom",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Mushroom_E",
+  "name": "Hylian Shroom",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Mushroom_F",
+  "name": "Hearty Truffle",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Mushroom_H",
+  "name": "Zapshroom",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Mushroom_J",
+  "name": "Silent Shroom",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Mushroom_L",
+  "name": "Razorshroom",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Mushroom_M",
+  "name": "Ironshroom",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Mushroom_N",
+  "name": "Big Hearty Truffle",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Mushroom_O",
+  "name": "Endura Shroom",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Ore_A",
+  "name": "Diamond",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Ore_B",
+  "name": "Ruby",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Ore_C",
+  "name": "Sapphire",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Ore_D",
+  "name": "Topaz",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Ore_E",
+  "name": "Opal",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Ore_F",
+  "name": "Amber",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Ore_G",
+  "name": "Luminous Stone",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Ore_H",
+  "name": "Rock Salt",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Ore_I",
+  "name": "Flint",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Ore_J",
+  "name": "Star Fragment",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_PlantGet_A",
+  "name": "Hyrule Herb",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_PlantGet_B",
+  "name": "Hearty Radish",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_PlantGet_C",
+  "name": "Big Hearty Radish",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_PlantGet_E",
+  "name": "Cool Safflina",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_PlantGet_F",
+  "name": "Warm Safflina",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_PlantGet_G",
+  "name": "Mighty Thistle",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_PlantGet_H",
+  "name": "Armoranth",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_PlantGet_I",
+  "name": "Blue Nightshade",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_PlantGet_J",
+  "name": "Silent Princess",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_PlantGet_L",
+  "name": "Electric Safflina",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_PlantGet_M",
+  "name": "Swift Carrot",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_PlantGet_O",
+  "name": "Swift Violet",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_PlantGet_Q",
+  "name": "Endura Carrot",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Obj_FireWoodBundle",
+  "name": "Wood",
+  "category": "material",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Boiled_01",
+  "name": "Hard-Boiled Egg",
+  "category": "food",
+  "stackable": true
+ },
+ {
+  "actor": "Item_ChilledFish_01",
+  "name": "Frozen Bass",
+  "category": "food",
+  "stackable": true
+ },
+ {
+  "actor": "Item_ChilledFish_02",
+  "name": "Frozen Hearty Salmon",
+  "category": "food",
+  "stackable": true
+ },
+ {
+  "actor": "Item_ChilledFish_03",
+  "name": "Frozen Trout",
+  "category": "food",
+  "stackable": true
+ },
+ {
+  "actor": "Item_ChilledFish_04",
+  "name": "Frozen Carp",
+  "category": "food",
+  "stackable": true
+ },
+ {
+  "actor": "Item_ChilledFish_05",
+  "name": "Frozen Porgy",
+  "category": "food",
+  "stackable": true
+ },
+ {
+  "actor": "Item_ChilledFish_06",
+  "name": "Frozen Hearty Bass",
+  "category": "food",
+  "stackable": true
+ },
+ {
+  "actor": "Item_ChilledFish_07",
+  "name": "Frozen Crab",
+  "category": "food",
+  "stackable": true
+ },
+ {
+  "actor": "Item_ChilledFish_08",
+  "name": "Frozen River Snail",
+  "category": "food",
+  "stackable": true
+ },
+ {
+  "actor": "Item_ChilledFish_09",
+  "name": "Icy Hearty Blueshell Snail",
+  "category": "food",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Chilled_01",
+  "name": "Icy Meat",
+  "category": "food",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Chilled_02",
+  "name": "Icy Prime Meat",
+  "category": "food",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Chilled_03",
+  "name": "Icy Gourmet Meat",
+  "category": "food",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Chilled_04",
+  "name": "Frozen Bird Drumstick",
+  "category": "food",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Chilled_05",
+  "name": "Frozen Bird Thigh",
+  "category": "food",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Chilled_06",
+  "name": "Frozen Whole Bird",
+  "category": "food",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Cook_A_01",
+  "name": "Mushroom Skewer",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_A_02",
+  "name": "Steamed Mushrooms",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_A_03",
+  "name": "Steamed Fruit",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_A_04",
+  "name": "Steamed Fish",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_A_05",
+  "name": "Steamed Meat",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_A_07",
+  "name": "Fruit and Mushroom Mix",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_A_08",
+  "name": "Fish and Mushroom Skewer",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_A_09",
+  "name": "Meat and Mushroom Skewer",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_A_10",
+  "name": "Omelet",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_A_11",
+  "name": "Glazed Mushrooms",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_A_12",
+  "name": "Glazed Meat",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_A_13",
+  "name": "Glazed Seafood",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_A_14",
+  "name": "Glazed Veggies",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_B_01",
+  "name": "Fried Wild Greens",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_B_02",
+  "name": "Simmered Fruit",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_B_05",
+  "name": "Fish Skewer",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_B_06",
+  "name": "Meat Skewer",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_B_11",
+  "name": "Copious Fried Wild Greens",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_B_12",
+  "name": "Copious Simmered Fruit",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_B_13",
+  "name": "Copious Mushroom Skewers",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_B_15",
+  "name": "Copious Seafood Skewers",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_B_16",
+  "name": "Copious Meat Skewers",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_B_17",
+  "name": "Meat and Seafood Fry",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_B_18",
+  "name": "Prime Meat and Seafood Fry",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_B_19",
+  "name": "Gourmet Meat and Seafood Fry",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_B_20",
+  "name": "Meat-Stuffed Pumpkin",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_B_21",
+  "name": "Sautéed Peppers",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_B_22",
+  "name": "Sautéed Nuts",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_B_23",
+  "name": "Seafood Skewer",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_C_16",
+  "name": "Fairy Tonic",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_C_17",
+  "name": "Elixir",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_D_01",
+  "name": "Salt-Grilled Mushrooms",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_D_02",
+  "name": "Salt-Grilled Greens",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_D_03",
+  "name": "Salt-Grilled Fish",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_D_04",
+  "name": "Salt-Grilled Meat",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_D_05",
+  "name": "Salt-Grilled Prime Meat",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_D_06",
+  "name": "Salt-Grilled Gourmet Meat",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_D_07",
+  "name": "Pepper Steak",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_D_08",
+  "name": "Pepper Seafood",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_D_09",
+  "name": "Salt-Grilled Crab",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_D_10",
+  "name": "Crab Stir-Fry",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_E_01",
+  "name": "Poultry Pilaf",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_E_02",
+  "name": "Prime Poultry Pilaf",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_E_03",
+  "name": "Gourmet Poultry Pilaf",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_E_04",
+  "name": "Fried Egg and Rice",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_F_01",
+  "name": "Creamy Meat Soup",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_F_02",
+  "name": "Creamy Seafood Soup",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_F_03",
+  "name": "Veggie Cream Soup",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_F_04",
+  "name": "Creamy Heart Soup",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_G_02",
+  "name": "Seafood Rice Balls",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_G_03",
+  "name": "Veggie Rice Balls",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_G_04",
+  "name": "Mushroom Rice Balls",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_G_05",
+  "name": "Meat and Rice Bowl",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_G_06",
+  "name": "Prime Meat and Rice Bowl",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_G_09",
+  "name": "Gourmet Meat and Rice Bowl",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_G_10",
+  "name": "Seafood Fried Rice",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_G_11",
+  "name": "Curry Pilaf",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_G_12",
+  "name": "Mushroom Risotto",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_G_13",
+  "name": "Vegetable Risotto",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_G_14",
+  "name": "Salmon Risotto",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_G_15",
+  "name": "Meaty Rice Balls",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_G_16",
+  "name": "Crab Omelet with Rice",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_G_17",
+  "name": "Crab Risotto",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_H_01",
+  "name": "Seafood Meunière",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_H_02",
+  "name": "Porgy Meunière",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_H_03",
+  "name": "Salmon Meunière",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_I_01",
+  "name": "Fruit Pie",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_I_02",
+  "name": "Apple Pie",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_I_03",
+  "name": "Egg Tart",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_I_04",
+  "name": "Meat Pie",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_I_05",
+  "name": "Carrot Cake",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_I_06",
+  "name": "Pumpkin Pie",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_I_07",
+  "name": "Hot Buttered Apple",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_I_08",
+  "name": "Honeyed Apple",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_I_09",
+  "name": "Honeyed Fruits",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_I_10",
+  "name": "Plain Crepe",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_I_11",
+  "name": "Wildberry Crepe",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_I_12",
+  "name": "Nutcake",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_I_13",
+  "name": "Fried Bananas",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_I_14",
+  "name": "Egg Pudding",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_I_15",
+  "name": "Fish Pie",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_I_16",
+  "name": "Honey Candy",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_I_17",
+  "name": "Honey Crepe",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_J_01",
+  "name": "Curry Rice",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_J_02",
+  "name": "Vegetable Curry",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_J_03",
+  "name": "Seafood Curry",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_J_04",
+  "name": "Poultry Curry",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_J_05",
+  "name": "Prime Poultry Curry",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_J_06",
+  "name": "Meat Curry",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_J_07",
+  "name": "Prime Meat Curry",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_J_08",
+  "name": "Gourmet Poultry Curry",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_J_09",
+  "name": "Gourmet Meat Curry",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_K_01",
+  "name": "Meat Stew",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_K_02",
+  "name": "Prime Meat Stew",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_K_03",
+  "name": "Pumpkin Stew",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_K_04",
+  "name": "Clam Chowder",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_K_05",
+  "name": "Gourmet Meat Stew",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_K_06",
+  "name": "Cream of Mushroom Soup",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_K_07",
+  "name": "Cream of Vegetable Soup",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_K_08",
+  "name": "Carrot Stew",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_K_09",
+  "name": "Milk",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_L_01",
+  "name": "Monster Stew",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_L_02",
+  "name": "Monster Soup",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_L_03",
+  "name": "Monster Cake",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_L_04",
+  "name": "Monster Rice Balls",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_L_05",
+  "name": "Monster Curry",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_M_01",
+  "name": "Wheat Bread",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_N_01",
+  "name": "Seafood Paella",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_N_02",
+  "name": "Fruitcake",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_N_03",
+  "name": "Vegetable Omelet",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_N_04",
+  "name": "Mushroom Omelet",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_O_01",
+  "name": "Dubious Food",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_O_02",
+  "name": "Rock-Hard Food",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_P_01",
+  "name": "Fragrant Mushroom Sauté",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_P_02",
+  "name": "Herb Sauté",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_P_03",
+  "name": "Spiced Meat Skewer",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_P_04",
+  "name": "Prime Spiced Meat Skewer",
+  "category": "food"
+ },
+ {
+  "actor": "Item_Cook_P_05",
+  "name": "Gourmet Spiced Meat Skewer",
+  "category": "food"
+ },
+ {
+  "actor": "Item_RoastFish_01",
+  "name": "Roasted Bass",
+  "category": "food",
+  "stackable": true
+ },
+ {
+  "actor": "Item_RoastFish_02",
+  "name": "Roasted Hearty Bass",
+  "category": "food",
+  "stackable": true
+ },
+ {
+  "actor": "Item_RoastFish_03",
+  "name": "Roasted Trout",
+  "category": "food",
+  "stackable": true
+ },
+ {
+  "actor": "Item_RoastFish_04",
+  "name": "Roasted Hearty Salmon",
+  "category": "food",
+  "stackable": true
+ },
+ {
+  "actor": "Item_RoastFish_07",
+  "name": "Roasted Carp",
+  "category": "food",
+  "stackable": true
+ },
+ {
+  "actor": "Item_RoastFish_09",
+  "name": "Roasted Porgy",
+  "category": "food",
+  "stackable": true
+ },
+ {
+  "actor": "Item_RoastFish_11",
+  "name": "Blueshell Escargot",
+  "category": "food",
+  "stackable": true
+ },
+ {
+  "actor": "Item_RoastFish_13",
+  "name": "Sneaky River Escargot",
+  "category": "food",
+  "stackable": true
+ },
+ {
+  "actor": "Item_RoastFish_15",
+  "name": "Blackened Crab",
+  "category": "food",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Roast_01",
+  "name": "Seared Steak",
+  "category": "food",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Roast_02",
+  "name": "Roasted Bird Drumstick",
+  "category": "food",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Roast_03",
+  "name": "Baked Apple",
+  "category": "food",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Roast_04",
+  "name": "Toasty Stamella Shroom",
+  "category": "food",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Roast_05",
+  "name": "Toasted Hearty Truffle",
+  "category": "food",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Roast_06",
+  "name": "Toasty Hylian Shroom",
+  "category": "food",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Roast_07",
+  "name": "Roasted Wildberry",
+  "category": "food",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Roast_08",
+  "name": "Roasted Voltfruit",
+  "category": "food",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Roast_09",
+  "name": "Roasted Hearty Durian",
+  "category": "food",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Roast_10",
+  "name": "Baked Palm Fruit",
+  "category": "food",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Roast_11",
+  "name": "Roasted Mighty Bananas",
+  "category": "food",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Roast_12",
+  "name": "Roasted Hydromelon",
+  "category": "food",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Roast_13",
+  "name": "Charred Pepper",
+  "category": "food",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Roast_15",
+  "name": "Baked Fortified Pumpkin",
+  "category": "food",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Roast_16",
+  "name": "Roasted Lotus Seeds",
+  "category": "food",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Roast_18",
+  "name": "Roasted Radish",
+  "category": "food",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Roast_19",
+  "name": "Roasted Big Radish",
+  "category": "food",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Roast_24",
+  "name": "Roasted Swift Carrot",
+  "category": "food",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Roast_27",
+  "name": "Roasted Mighty Thistle",
+  "category": "food",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Roast_28",
+  "name": "Roasted Armoranth",
+  "category": "food",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Roast_31",
+  "name": "Toasty Chillshroom",
+  "category": "food",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Roast_32",
+  "name": "Toasty Sunshroom",
+  "category": "food",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Roast_33",
+  "name": "Toasty Zapshroom",
+  "category": "food",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Roast_36",
+  "name": "Toasty Rushroom",
+  "category": "food",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Roast_37",
+  "name": "Toasty Razorshroom",
+  "category": "food",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Roast_38",
+  "name": "Toasty Ironshroom",
+  "category": "food",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Roast_39",
+  "name": "Toasty Silent Shroom",
+  "category": "food",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Roast_40",
+  "name": "Seared Prime Steak",
+  "category": "food",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Roast_41",
+  "name": "Roasted Bird Thigh",
+  "category": "food",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Roast_45",
+  "name": "Seared Gourmet Steak",
+  "category": "food",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Roast_46",
+  "name": "Roasted Whole Bird",
+  "category": "food",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Roast_48",
+  "name": "Roasted Acorn",
+  "category": "food",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Roast_49",
+  "name": "Toasted Big Hearty Truffle",
+  "category": "food",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Roast_50",
+  "name": "Roasted Endura Carrot",
+  "category": "food",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Roast_51",
+  "name": "Campfire Egg",
+  "category": "food",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Roast_52",
+  "name": "Roasted Tree Nut",
+  "category": "food",
+  "stackable": true
+ },
+ {
+  "actor": "Item_Roast_53",
+  "name": "Toasty Endura Shroom",
+  "category": "food",
+  "stackable": true
+ },
+ {
+  "actor": "GameRomHorseReins_01",
+  "name": "Traveler's Bridle",
+  "category": "key",
+  "horseGear": true
+ },
+ {
+  "actor": "GameRomHorseReins_02",
+  "name": "Royal Bridle",
+  "category": "key",
+  "horseGear": true
+ },
+ {
+  "actor": "GameRomHorseReins_03",
+  "name": "Knight's Bridle",
+  "category": "key",
+  "horseGear": true
+ },
+ {
+  "actor": "GameRomHorseReins_04",
+  "name": "Monster Bridle",
+  "category": "key",
+  "horseGear": true
+ },
+ {
+  "actor": "GameRomHorseReins_05",
+  "name": "Extravagant Bridle",
+  "category": "key",
+  "horseGear": true
+ },
+ {
+  "actor": "GameRomHorseReins_10",
+  "name": "Ancient Bridle",
+  "category": "key",
+  "dlc": 2,
+  "horseGear": true
+ },
+ {
+  "actor": "GameRomHorseSaddle_01",
+  "name": "Traveler's Saddle",
+  "category": "key",
+  "horseGear": true
+ },
+ {
+  "actor": "GameRomHorseSaddle_02",
+  "name": "Royal Saddle",
+  "category": "key",
+  "horseGear": true
+ },
+ {
+  "actor": "GameRomHorseSaddle_03",
+  "name": "Knight's Saddle",
+  "category": "key",
+  "horseGear": true
+ },
+ {
+  "actor": "GameRomHorseSaddle_04",
+  "name": "Monster Saddle",
+  "category": "key",
+  "horseGear": true
+ },
+ {
+  "actor": "GameRomHorseSaddle_05",
+  "name": "Extravagant Saddle",
+  "category": "key",
+  "horseGear": true
+ },
+ {
+  "actor": "GameRomHorseSaddle_10",
+  "name": "Ancient Saddle",
+  "category": "key",
+  "dlc": 2,
+  "horseGear": true
+ },
+ {
+  "actor": "Get_TwnObj_DLC_MemorialPicture_A_01",
+  "name": "Picture of the Champions",
+  "category": "key",
+  "dlc": 2
+ },
+ {
+  "actor": "Obj_Armor_115_Head",
+  "name": "Thunder Helm",
+  "category": "key"
+ },
+ {
+  "actor": "Obj_DLC_HeroSeal_Gerudo",
+  "name": "Naboris's Emblem",
+  "category": "key",
+  "dlc": 2,
+  "stackable": true
+ },
+ {
+  "actor": "Obj_DLC_HeroSeal_Goron",
+  "name": "Rudania's Emblem",
+  "category": "key",
+  "dlc": 2,
+  "stackable": true
+ },
+ {
+  "actor": "Obj_DLC_HeroSeal_Rito",
+  "name": "Medoh's Emblem",
+  "category": "key",
+  "dlc": 2,
+  "stackable": true
+ },
+ {
+  "actor": "Obj_DLC_HeroSeal_Zora",
+  "name": "Ruta's Emblem",
+  "category": "key",
+  "dlc": 2,
+  "stackable": true
+ },
+ {
+  "actor": "Obj_DLC_HeroSoul_Gerudo",
+  "name": "Urbosa's Fury +",
+  "category": "key",
+  "dlc": 2
+ },
+ {
+  "actor": "Obj_DLC_HeroSoul_Goron",
+  "name": "Daruk's Protection +",
+  "category": "key",
+  "dlc": 2
+ },
+ {
+  "actor": "Obj_DLC_HeroSoul_Rito",
+  "name": "Revali's Gale +",
+  "category": "key",
+  "dlc": 2
+ },
+ {
+  "actor": "Obj_DLC_HeroSoul_Zora",
+  "name": "Mipha's Grace +",
+  "category": "key",
+  "dlc": 2
+ },
+ {
+  "actor": "Obj_DRStone_Get",
+  "name": "Sheikah Slate",
+  "category": "key"
+ },
+ {
+  "actor": "Obj_DungeonClearSeal",
+  "name": "Spirit Orb",
+  "category": "key",
+  "stackable": true
+ },
+ {
+  "actor": "Obj_HeroSoul_Gerudo",
+  "name": "Urbosa's Fury",
+  "category": "key"
+ },
+ {
+  "actor": "Obj_HeroSoul_Goron",
+  "name": "Daruk's Protection",
+  "category": "key"
+ },
+ {
+  "actor": "Obj_HeroSoul_Rito",
+  "name": "Revali's Gale",
+  "category": "key"
+ },
+ {
+  "actor": "Obj_HeroSoul_Zora",
+  "name": "Mipha's Grace",
+  "category": "key"
+ },
+ {
+  "actor": "Obj_KorokNuts",
+  "name": "Korok Seed",
+  "category": "key",
+  "stackable": true
+ },
+ {
+  "actor": "Obj_Maracas",
+  "name": "Hestu's Maracas",
+  "category": "key"
+ },
+ {
+  "actor": "Obj_ProofBook",
+  "name": "Classified Envelope",
+  "category": "key"
+ },
+ {
+  "actor": "Obj_ProofGiantKiller",
+  "name": "Medal of Honor: Hinox",
+  "category": "key"
+ },
+ {
+  "actor": "Obj_ProofGolemKiller",
+  "name": "Medal of Honor: Talus",
+  "category": "key"
+ },
+ {
+  "actor": "Obj_ProofKorok",
+  "name": "Hestu's Gift",
+  "category": "key"
+ },
+ {
+  "actor": "Obj_ProofSandwormKiller",
+  "name": "Medal of Honor: Molduga",
+  "category": "key"
+ },
+ {
+  "actor": "Obj_WarpDLC",
+  "name": "Travel Medallion",
+  "category": "key",
+  "dlc": 1
+ },
+ {
+  "actor": "PlayerStole2",
+  "name": "Paraglider",
+  "category": "key"
+ },
+ {
+  "actor": "Obj_AmiiboItem",
+  "name": "amiibo",
+  "category": "rune",
+  "pouch": false
+ },
+ {
+  "actor": "Obj_Camera",
+  "name": "Camera",
+  "category": "rune",
+  "pouch": false
+ },
+ {
+  "actor": "Obj_IceMaker",
+  "name": "Cryonis",
+  "category": "rune",
+  "pouch": false
+ },
+ {
+  "actor": "Obj_Magnetglove",
+  "name": "Magnesis",
+  "category": "rune",
+  "pouch": false
+ },
+ {
+  "actor": "Obj_Motorcycle",
+  "name": "Master Cycle Zero",
+  "category": "rune",
+  "dlc": 2,
+  "pouch": false
+ },
+ {
+  "actor": "Obj_RemoteBomb",
+  "name": "Remote Bomb",
+  "category": "rune",
+  "pouch": false
+ },
+ {
+  "actor": "Obj_RemoteBombLv2",
+  "name": "Remote Bomb +",
+  "category": "rune",
+  "pouch": false
+ },
+ {
+  "actor": "Obj_SheikSensor",
+  "name": "Sheikah Sensor",
+  "category": "rune",
+  "pouch": false
+ },
+ {
+  "actor": "Obj_SheikSensorLv2",
+  "name": "Sheikah Sensor +",
+  "category": "rune",
+  "pouch": false
+ },
+ {
+  "actor": "Obj_StopTimer",
+  "name": "Stasis",
+  "category": "rune",
+  "pouch": false
+ },
+ {
+  "actor": "Obj_StopTimerLv2",
+  "name": "Stasis +",
+  "category": "rune",
+  "pouch": false
+ },
+ {
+  "actor": "Obj_Album",
+  "name": "Album",
+  "category": "other",
+  "pouch": false
+ },
+ {
+  "actor": "Obj_PictureBook",
+  "name": "Hyrule Compendium",
+  "category": "other",
+  "pouch": false
+ },
+ {
+  "actor": "Obj_SheikPadLv2",
+  "name": "Sheikah Slate",
+  "category": "other",
+  "pouch": false
+ }
+]

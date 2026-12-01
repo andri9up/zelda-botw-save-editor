@@ -1,0 +1,137 @@
+[
+ {
+  "flag": "MapTower_01",
+  "locationFlag": "Location_MapTower01",
+  "name": "Hebra Tower",
+  "region": "Hebra",
+  "x": -2173.0,
+  "y": 550.0,
+  "z": -2034.0
+ },
+ {
+  "flag": "MapTower_02",
+  "locationFlag": "Location_MapTower02",
+  "name": "Tabantha Tower",
+  "region": "Tabantha",
+  "x": -3613.75,
+  "y": 465.86,
+  "z": -990.16
+ },
+ {
+  "flag": "MapTower_03",
+  "locationFlag": "Location_MapTower03",
+  "name": "Gerudo Tower",
+  "region": "Gerudo",
+  "x": -3666.0,
+  "y": 490.19,
+  "z": 1828.6
+ },
+ {
+  "flag": "MapTower_04",
+  "locationFlag": "Location_MapTower04",
+  "name": "Wasteland Tower",
+  "region": "Wasteland",
+  "x": -2306.84,
+  "y": 551.0,
+  "z": 2437.32
+ },
+ {
+  "flag": "MapTower_05",
+  "locationFlag": "Location_MapTower05",
+  "name": "Woodland Tower",
+  "region": "Woodland",
+  "x": 883.88,
+  "y": 371.03,
+  "z": -1605.71
+ },
+ {
+  "flag": "MapTower_06",
+  "locationFlag": "Location_MapTower06",
+  "name": "Central Tower",
+  "region": "Central",
+  "x": -788.64,
+  "y": 218.46,
+  "z": 442.03
+ },
+ {
+  "flag": "MapTower_07",
+  "locationFlag": "Location_MapTower07",
+  "name": "Great Plateau Tower",
+  "region": "Great Plateau",
+  "x": -560.04,
+  "y": 267.24,
+  "z": 1694.86
+ },
+ {
+  "flag": "MapTower_08",
+  "locationFlag": "Location_MapTower08",
+  "name": "Dueling Peaks Tower",
+  "region": "Dueling Peaks",
+  "x": 1016.78,
+  "y": 204.83,
+  "z": 1714.08
+ },
+ {
+  "flag": "MapTower_09",
+  "locationFlag": "Location_MapTower09",
+  "name": "Lake Tower",
+  "region": "Lake",
+  "x": -31.82,
+  "y": 301.3,
+  "z": 2961.6
+ },
+ {
+  "flag": "MapTower_10",
+  "locationFlag": "Location_MapTower10",
+  "name": "Eldin Tower",
+  "region": "Eldin",
+  "x": 2174.15,
+  "y": 529.55,
+  "z": -1556.78
+ },
+ {
+  "flag": "MapTower_11",
+  "locationFlag": "Location_MapTower11",
+  "name": "Akkala Tower",
+  "region": "Akkala",
+  "x": 3308.0,
+  "y": 614.6,
+  "z": -1500.1
+ },
+ {
+  "flag": "MapTower_12",
+  "locationFlag": "Location_MapTower12",
+  "name": "Lanayru Tower",
+  "region": "Lanayru",
+  "x": 2258.0,
+  "y": 331.74,
+  "z": -109.0
+ },
+ {
+  "flag": "MapTower_13",
+  "locationFlag": "Location_MapTower13",
+  "name": "Hateno Tower",
+  "region": "Hateno",
+  "x": 2735.5,
+  "y": 357.0,
+  "z": 2133.5
+ },
+ {
+  "flag": "MapTower_14",
+  "locationFlag": "Location_MapTower14",
+  "name": "Faron Tower",
+  "region": "Faron",
+  "x": 1331.2,
+  "y": 290.75,
+  "z": 3273.72
+ },
+ {
+  "flag": "MapTower_15",
+  "locationFlag": "Location_MapTower15",
+  "name": "Ridgeland Tower",
+  "region": "Ridgeland",
+  "x": -1755.3,
+  "y": 349.4,
+  "z": -774.3
+ }
+]

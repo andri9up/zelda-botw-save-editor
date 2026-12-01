@@ -1,0 +1,119 @@
+{
+ "beasts": [
+  {
+   "id": "RemainsWater",
+   "name": "Divine Beast Vah Ruta",
+   "champion": "Mipha",
+   "flag": "Clear_RemainsWater",
+   "blightFlag": "Die_PGanonWater",
+   "questFlag": "Water_Relic_Finished",
+   "questName": "Divine Beast Vah Ruta",
+   "enterFlag": "Enter_RemainsWater",
+   "locationFlag": "Location_RemainsWater",
+   "x": 3662.41,
+   "y": 682.79,
+   "z": -174.88,
+   "clearedPos": {
+    "x": 2971.08,
+    "y": 502.22,
+    "z": 233.38
+   },
+   "region": "Lanayru"
+  },
+  {
+   "id": "RemainsFire",
+   "name": "Divine Beast Vah Rudania",
+   "champion": "Daruk",
+   "flag": "Clear_RemainsFire",
+   "blightFlag": "Die_PGanonFire",
+   "questFlag": "Fire_Relic_Finished",
+   "questName": "Divine Beast Vah Rudania",
+   "enterFlag": "Enter_RemainsFire",
+   "locationFlag": "Location_RemainsFire",
+   "x": 2537.27,
+   "y": 1000.0,
+   "z": -2615.65,
+   "clearedPos": {
+    "x": 2453.59,
+    "y": 1057.11,
+    "z": -2561.35
+   },
+   "region": "Eldin"
+  },
+  {
+   "id": "RemainsWind",
+   "name": "Divine Beast Vah Medoh",
+   "champion": "Revali",
+   "flag": "Clear_RemainsWind",
+   "blightFlag": "Die_PGanonWind",
+   "questFlag": "Wind_Relic_Finished",
+   "questName": "Divine Beast Vah Medoh",
+   "enterFlag": "Enter_RemainsWind",
+   "locationFlag": "Location_RemainsWind",
+   "x": -3620.0,
+   "y": 752.03,
+   "z": -2110.0,
+   "clearedPos": {
+    "x": -3614.1,
+    "y": 656.47,
+    "z": -1862.06
+   },
+   "region": "Tabantha"
+  },
+  {
+   "id": "RemainsElectric",
+   "name": "Divine Beast Vah Naboris",
+   "champion": "Urbosa",
+   "flag": "Clear_RemainsElectric",
+   "blightFlag": "Die_PGanonElectric",
+   "questFlag": "Electric_Relic_Finished",
+   "questName": "Divine Beast Vah Naboris",
+   "enterFlag": "Enter_RemainsElectric",
+   "locationFlag": "Location_RemainsElectric",
+   "x": -2760.33,
+   "y": 186.45,
+   "z": 3750.69,
+   "clearedPos": {
+    "x": -2111.13,
+    "y": 603.45,
+    "z": 2627.18
+   },
+   "region": "Wasteland"
+  }
+ ],
+ "final": [
+  {
+   "id": "MasterSword",
+   "name": "Master Sword",
+   "flag": "Get_MasterSword_Finish",
+   "related": [
+    "IsGet_Weapon_Sword_070",
+    "IsPlayed_Demo109_1"
+   ],
+   "note": "Quest \"The Hero's Sword\" complete = sword drawn",
+   "x": 427.99,
+   "y": 365.94,
+   "z": -2137.47,
+   "region": "Woodland"
+  },
+  {
+   "id": "MasterSwordAwakened",
+   "name": "Master Sword awakened (EX Trial of the Sword)",
+   "flag": "Open_MasterSword_FullPower",
+   "dlc": true,
+   "related": [
+    "100enemy_Finish"
+   ]
+  },
+  {
+   "id": "CalamityGanon",
+   "name": "Calamity Ganon",
+   "flag": "GanonQuest_Finished",
+   "related": [
+    "Defeated_Priest_Boss_Normal_Num",
+    "Defeated_Enemy_GanonBeast_Num"
+   ],
+   "note": "Destroy Ganon quest flag. Not value-verified: none of the fixture slots has beaten the game."
+  }
+ ]
+}

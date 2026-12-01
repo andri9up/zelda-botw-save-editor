@@ -1,4 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#16a34a"/>
-  <text x="32" y="32" dy="0.35em" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="26" font-weight="600" fill="#ffffff">ZB</text>
+  <rect width="64" height="64" rx="14" fill="#0b1620"/>
+  <rect x="17" y="9" width="30" height="46" rx="6" fill="none" stroke="#4fd8f0" stroke-width="3.5"/>
+  <circle cx="32" cy="32" r="8" fill="none" stroke="#4fd8f0" stroke-width="3.5"/>
+  <circle cx="32" cy="32" r="2.5" fill="#4fd8f0"/>
 </svg>

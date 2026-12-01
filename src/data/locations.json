@@ -1,0 +1,1713 @@
+[
+ {
+  "flag": "Location_FlamingoSpa",
+  "name": "Goflam's Secret Hot Spring",
+  "x": -3443.5,
+  "y": 473.5,
+  "z": -3574.5,
+  "region": "Hebra",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_HeburaFossil",
+  "name": "Hebra Great Skeleton",
+  "x": -4016.7,
+  "y": 303.8,
+  "z": -3684.5,
+  "region": "Hebra",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_MapTower01",
+  "name": "Hebra Tower",
+  "x": -2173.0,
+  "y": 550.0,
+  "z": -2034.0,
+  "region": "Hebra",
+  "source": "marker:Tower"
+ },
+ {
+  "flag": "Location_SaihokuCastle",
+  "name": "North Lomei Labyrinth",
+  "x": -825.1,
+  "y": 99.3,
+  "z": -3411.8,
+  "region": "Hebra",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_GameBalling",
+  "name": "Pondo's Lodge",
+  "x": -2076.6,
+  "y": 366.6,
+  "z": -2080.6,
+  "region": "Hebra",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_GameShiledSurf",
+  "name": "Selmie's Spot",
+  "x": -2963.9,
+  "y": 709.0,
+  "z": -3140.4,
+  "region": "Hebra",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_KingfisherSpa",
+  "name": "Sherfin's Secret Hot Spring",
+  "x": -4308.0,
+  "y": 473.0,
+  "z": -3494.0,
+  "region": "Hebra",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_TabantaHatago",
+  "name": "Snowfield Stable",
+  "x": -1654.88,
+  "y": 382.02,
+  "z": -2572.16,
+  "region": "Hebra",
+  "source": "marker:Hatago"
+ },
+ {
+  "flag": "Location_KumSpa",
+  "name": "Sturnida Secret Hot Spring",
+  "x": -4090.5,
+  "y": 129.26,
+  "z": -2753.0,
+  "region": "Hebra",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_TabantaVillage",
+  "name": "Tabantha Village Ruins",
+  "x": -2319.5,
+  "y": 503.0,
+  "z": -1918.0,
+  "region": "Hebra",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_StonePillers",
+  "name": "Ancient Columns",
+  "x": -3573.11,
+  "y": 434.0,
+  "z": -431.7,
+  "region": "Tabantha",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_RemainsWind",
+  "name": "Divine Beast Vah Medoh",
+  "x": -3620.0,
+  "y": 752.03,
+  "z": -2110.0,
+  "region": "Tabantha",
+  "source": "marker:RemainsWind",
+  "note": "Divine Beast: x/y/z = position before it is freed; clearedPos = perch after Clear_Remains* is set",
+  "clearedPos": {
+   "x": -3614.1,
+   "y": 656.47,
+   "z": -1862.06
+  }
+ },
+ {
+  "flag": "Location_DragonMarsh",
+  "name": "Dragon Bone Mire",
+  "x": -4174.5,
+  "y": 290.08,
+  "z": -1714.87,
+  "region": "Tabantha",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_ValleyVillage",
+  "name": "Flight Range",
+  "x": -3851.94,
+  "y": 363.28,
+  "z": -2288.81,
+  "region": "Tabantha",
+  "source": "marker:CheckPoint"
+ },
+ {
+  "flag": "Location_TabantaCrater",
+  "name": "Gisa Crater",
+  "x": -3931.32,
+  "y": 277.03,
+  "z": -1089.51,
+  "region": "Tabantha",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_WeaponCureSpring_03",
+  "name": "Great Fairy Fountain",
+  "x": -3539.7,
+  "y": 353.79,
+  "z": -747.28,
+  "region": "Tabantha",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_HeburaLodge",
+  "name": "Hebra Trailhead Lodge",
+  "x": -3572.41,
+  "y": 269.36,
+  "z": -2275.66,
+  "region": "Tabantha",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_RitoHatago",
+  "name": "Rito Stable",
+  "x": -3255.57,
+  "y": 268.54,
+  "z": -1757.63,
+  "region": "Tabantha",
+  "source": "marker:Hatago"
+ },
+ {
+  "flag": "Location_Rito",
+  "name": "Rito Village",
+  "x": -3618.11,
+  "y": 531.74,
+  "z": -1807.61,
+  "region": "Tabantha",
+  "source": "marker:Village"
+ },
+ {
+  "flag": "Location_MapTower02",
+  "name": "Tabantha Tower",
+  "x": -3613.75,
+  "y": 465.86,
+  "z": -990.16,
+  "region": "Tabantha",
+  "source": "marker:Tower"
+ },
+ {
+  "flag": "Location_BrosRock",
+  "name": "Warbler's Nest",
+  "x": -3986.73,
+  "y": 311.51,
+  "z": -1751.56,
+  "region": "Tabantha",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_MapTower03",
+  "name": "Gerudo Tower",
+  "x": -3666.0,
+  "y": 490.19,
+  "z": 1828.6,
+  "region": "Gerudo",
+  "source": "marker:Tower"
+ },
+ {
+  "flag": "Location_SnowStatue",
+  "name": "Statue of the Eighth Heroine",
+  "x": -4355.1,
+  "y": 506.14,
+  "z": 499.02,
+  "region": "Gerudo",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_SouthGerudoLegacy",
+  "name": "Arbiter's Grounds",
+  "x": -4150.89,
+  "y": 122.31,
+  "z": 3817.6,
+  "region": "Wasteland",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_RemainsElectric",
+  "name": "Divine Beast Vah Naboris",
+  "x": -2760.33,
+  "y": 186.45,
+  "z": 3750.69,
+  "region": "Wasteland",
+  "source": "marker:RemainsElectric",
+  "note": "Divine Beast: x/y/z = position before it is freed; clearedPos = perch after Clear_Remains* is set",
+  "clearedPos": {
+   "x": -2111.13,
+   "y": 603.45,
+   "z": 2627.18
+  }
+ },
+ {
+  "flag": "Location_EastGerudoRuins",
+  "name": "East Gerudo Ruins",
+  "x": -2691.0,
+  "y": 106.0,
+  "z": 2889.6,
+  "region": "Wasteland",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_GerudoCanyon_Entrance",
+  "name": "Gerudo Canyon Pass",
+  "x": -1654.0,
+  "y": 110.0,
+  "z": 2017.0,
+  "region": "Wasteland",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_GerudoHatago",
+  "name": "Gerudo Canyon Stable",
+  "x": -2803.81,
+  "y": 178.59,
+  "z": 2225.77,
+  "region": "Wasteland",
+  "source": "marker:Hatago"
+ },
+ {
+  "flag": "Location_GerudoDesert_Entrance",
+  "name": "Gerudo Desert Gateway",
+  "x": -2918.18,
+  "y": 142.22,
+  "z": 2322.4,
+  "region": "Wasteland",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_GerudoFossil",
+  "name": "Gerudo Great Skeleton",
+  "x": -4824.15,
+  "y": 186.97,
+  "z": 3715.87,
+  "region": "Wasteland",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_Gerudo",
+  "name": "Gerudo Town",
+  "x": -3835.0,
+  "y": 149.58,
+  "z": 2915.0,
+  "region": "Wasteland",
+  "source": "marker:Village"
+ },
+ {
+  "flag": "Location_WeaponCureSpring_04",
+  "name": "Great Fairy Fountain",
+  "x": -4870.5,
+  "y": 163.6,
+  "z": 3824.5,
+  "region": "Wasteland",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_Oasis",
+  "name": "Kara Kara Bazaar",
+  "x": -3237.72,
+  "y": 128.88,
+  "z": 2558.08,
+  "region": "Wasteland",
+  "source": "marker:CheckPoint"
+ },
+ {
+  "flag": "Location_IceHouse",
+  "name": "Northern Icehouse",
+  "x": -3748.86,
+  "y": 187.77,
+  "z": 2288.7,
+  "region": "Wasteland",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_GameZarashiRace",
+  "name": "Sand-Seal Rally",
+  "x": -3773.02,
+  "y": 198.6,
+  "z": 3198.0,
+  "region": "Wasteland",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_NantanCastle",
+  "name": "South Lomei Labyrinth",
+  "x": -1795.0,
+  "y": 177.05,
+  "z": 3534.8,
+  "region": "Wasteland",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_MapTower04",
+  "name": "Wasteland Tower",
+  "x": -2306.84,
+  "y": 551.0,
+  "z": 2437.32,
+  "region": "Wasteland",
+  "source": "marker:Tower"
+ },
+ {
+  "flag": "Location_Assassin",
+  "name": "Yiga Clan Hideout",
+  "x": -3592.5,
+  "y": 453.5,
+  "z": 1380.5,
+  "region": "Wasteland",
+  "source": "marker:CheckPoint"
+ },
+ {
+  "flag": "Location_KingValley",
+  "name": "Forgotten Temple",
+  "x": -1388.52,
+  "y": 167.75,
+  "z": -2307.99,
+  "region": "Woodland",
+  "source": "marker:CheckPoint"
+ },
+ {
+  "flag": "Location_OsanjoBridge",
+  "name": "Helmhead Bridge",
+  "x": 398.02,
+  "y": 123.53,
+  "z": -1167.64,
+  "region": "Woodland",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_Cokiri",
+  "name": "Korok Forest",
+  "x": 427.99,
+  "y": 365.94,
+  "z": -2137.47,
+  "region": "Woodland",
+  "source": "marker:Village"
+ },
+ {
+  "flag": "Location_LostForest",
+  "name": "Lost Woods",
+  "x": 741.5,
+  "y": 368.5,
+  "z": -1912.5,
+  "region": "Woodland",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_MarritaExchange",
+  "name": "Maritta Exchange Ruins",
+  "x": -1805.0,
+  "y": 250.0,
+  "z": -1625.0,
+  "region": "Woodland",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_HyrulePlace",
+  "name": "Military Training Camp",
+  "x": 824.0,
+  "y": 305.5,
+  "z": -1474.5,
+  "region": "Woodland",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_ShinyarkiVillage",
+  "name": "Rauru Settlement Ruins",
+  "x": 704.0,
+  "y": 202.5,
+  "z": -1256.5,
+  "region": "Woodland",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_HyruleWestHatago",
+  "name": "Serenne Stable",
+  "x": -1559.37,
+  "y": 254.05,
+  "z": -1799.05,
+  "region": "Woodland",
+  "source": "marker:Hatago"
+ },
+ {
+  "flag": "Location_TaserakaBridge",
+  "name": "Thims Bridge",
+  "x": 1285.5,
+  "y": 150.0,
+  "z": -691.5,
+  "region": "Woodland",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_ForestHatago",
+  "name": "Woodland Stable",
+  "x": 1065.67,
+  "y": 171.96,
+  "z": -1141.58,
+  "region": "Woodland",
+  "source": "marker:Hatago"
+ },
+ {
+  "flag": "Location_MapTower05",
+  "name": "Woodland Tower",
+  "x": 883.88,
+  "y": 371.03,
+  "z": -1605.71,
+  "region": "Woodland",
+  "source": "marker:Tower"
+ },
+ {
+  "flag": "Location_BigTree",
+  "name": "Ancient Tree Stump",
+  "x": -1106.98,
+  "y": 170.68,
+  "z": 444.27,
+  "region": "Central",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_KunaiBridge",
+  "name": "Aquame Bridge",
+  "x": -1128.81,
+  "y": 172.45,
+  "z": 1017.05,
+  "region": "Central",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_ToriaBridge",
+  "name": "Boneyard Bridge",
+  "x": 278.36,
+  "y": 130.42,
+  "z": -714.25,
+  "region": "Central",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_TotsugeBridge",
+  "name": "Carok Bridge",
+  "x": -1087.79,
+  "y": 160.0,
+  "z": -474.61,
+  "region": "Central",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_Execution",
+  "name": "Castle Town Prison",
+  "x": -681.7,
+  "y": 124.27,
+  "z": -841.03,
+  "region": "Central",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_HyruleTower",
+  "name": "Castle Town Watchtower",
+  "x": 80.79,
+  "y": 145.94,
+  "z": -408.24,
+  "region": "Central",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_HyruleCentralPlace",
+  "name": "Central Square",
+  "x": -253.94,
+  "y": 126.98,
+  "z": -385.5,
+  "region": "Central",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_MapTower06",
+  "name": "Central Tower",
+  "x": -788.64,
+  "y": 218.46,
+  "z": 442.03,
+  "region": "Central",
+  "source": "marker:Tower"
+ },
+ {
+  "flag": "Location_Corosseo",
+  "name": "Coliseum Ruins",
+  "x": -1151.0,
+  "y": 300.0,
+  "z": 1262.5,
+  "region": "Central",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_XekuBridge",
+  "name": "Digdogg Suspension Bridge",
+  "x": -1665.0,
+  "y": 220.0,
+  "z": 1542.0,
+  "region": "Central",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_HyruleCastle_Room_1",
+  "name": "Dining Hall",
+  "x": -116.09,
+  "y": 211.28,
+  "z": -837.36,
+  "region": "Central",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_HyruleCastle_Room_7",
+  "name": "Docks",
+  "x": -255.02,
+  "y": 126.45,
+  "z": -1188.63,
+  "region": "Central",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_HyruleCastle_Room_10",
+  "name": "East Passage",
+  "x": -111.5,
+  "y": 134.78,
+  "z": -977.87,
+  "region": "Central",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_EastPostTownRuin",
+  "name": "East Post Ruins",
+  "x": 30.83,
+  "y": 168.51,
+  "z": 1565.39,
+  "region": "Central",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_CentralExchange",
+  "name": "Exchange Ruins",
+  "x": -744.0,
+  "y": 168.5,
+  "z": 868.0,
+  "region": "Central",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_HyruleCastle_Hall_2",
+  "name": "First Gatehouse",
+  "x": -363.16,
+  "y": 215.15,
+  "z": -813.32,
+  "region": "Central",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_FrontGatePosttown",
+  "name": "Gatepost Town Ruins",
+  "x": -545.0,
+  "y": 200.0,
+  "z": 1455.0,
+  "region": "Central",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_NishojiBridge",
+  "name": "Gleeok Bridge",
+  "x": -1305.0,
+  "y": 126.74,
+  "z": 810.0,
+  "region": "Central",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_HyruleCastle_Room_2",
+  "name": "Guards' Chamber",
+  "x": -368.7,
+  "y": 180.88,
+  "z": -846.57,
+  "region": "Central",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_HyruleCastle",
+  "name": "Hyrule Castle",
+  "x": -254.0,
+  "y": 169.78,
+  "z": -611.37,
+  "region": "Central",
+  "source": "marker:Castle"
+ },
+ {
+  "flag": "Location_HyruleCastleTown",
+  "name": "Hyrule Castle Town Ruins",
+  "x": -255.0,
+  "y": 130.0,
+  "z": -306.01,
+  "region": "Central",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_HyruleTemple",
+  "name": "Hyrule Cathedral",
+  "x": 80.09,
+  "y": 147.56,
+  "z": -620.36,
+  "region": "Central",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_HyrulePark",
+  "name": "Hyrule Forest Park",
+  "x": 192.71,
+  "y": 145.28,
+  "z": -931.55,
+  "region": "Central",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_HyruleGarrison",
+  "name": "Hyrule Garrison Ruins",
+  "x": -588.0,
+  "y": 153.0,
+  "z": 574.0,
+  "region": "Central",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_HyruleCastle_Room_9",
+  "name": "King's Study",
+  "x": -171.74,
+  "y": 170.46,
+  "z": -1120.71,
+  "region": "Central",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_GatakaraGarrison",
+  "name": "Kolomo Garrison Ruins",
+  "x": -465.01,
+  "y": 154.01,
+  "z": 1272.36,
+  "region": "Central",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_HyruleCastle_Room_3",
+  "name": "Library",
+  "x": -157.92,
+  "y": 170.36,
+  "z": -1067.45,
+  "region": "Central",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_HyruleCastle_Room_5",
+  "name": "Lockup",
+  "x": -443.9,
+  "y": 127.88,
+  "z": -1062.27,
+  "region": "Central",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_RonronCity",
+  "name": "Mabe Village Ruins",
+  "x": -57.5,
+  "y": 129.0,
+  "z": 174.5,
+  "region": "Central",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_SotonkaBridge",
+  "name": "Manhala Bridge",
+  "x": -1605.0,
+  "y": 148.57,
+  "z": 1040.0,
+  "region": "Central",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_MasazuBridge",
+  "name": "Moat Bridge",
+  "x": -614.23,
+  "y": 126.55,
+  "z": -658.56,
+  "region": "Central",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_HyruleCastle_Room_0",
+  "name": "Observation Room",
+  "x": -254.0,
+  "y": 205.28,
+  "z": -769.37,
+  "region": "Central",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_ShijoBridge",
+  "name": "Orsedd Bridge",
+  "x": 530.52,
+  "y": 130.42,
+  "z": -494.13,
+  "region": "Central",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_HyruleDepthHatago",
+  "name": "Outskirt Stable",
+  "x": -1449.49,
+  "y": 181.42,
+  "z": 1269.01,
+  "region": "Central",
+  "source": "marker:Hatago"
+ },
+ {
+  "flag": "Location_HyruleCastle_Room_6",
+  "name": "Princess Zelda's Room",
+  "x": -320.5,
+  "y": 257.78,
+  "z": -995.87,
+  "region": "Central",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_HyruleCastle_Room_8",
+  "name": "Princess Zelda's Study",
+  "x": -384.0,
+  "y": 269.78,
+  "z": -983.47,
+  "region": "Central",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_RiverSideHatago",
+  "name": "Riverside Stable",
+  "x": 339.23,
+  "y": 145.31,
+  "z": 1095.3,
+  "region": "Central",
+  "source": "marker:Hatago"
+ },
+ {
+  "flag": "Location_CelebrationPark",
+  "name": "Sacred Ground Ruins",
+  "x": -254.0,
+  "y": 125.19,
+  "z": -76.5,
+  "region": "Central",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_KaturaCastle",
+  "name": "Sage Temple Ruins",
+  "x": -1355.0,
+  "y": 200.0,
+  "z": 233.0,
+  "region": "Central",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_HyruleCastle_Hall_0",
+  "name": "Sanctum",
+  "x": -254.0,
+  "y": 294.84,
+  "z": -1063.06,
+  "region": "Central",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_HyruleCastle_Hall_1",
+  "name": "Second Gatehouse",
+  "x": -170.23,
+  "y": 237.93,
+  "z": -850.12,
+  "region": "Central",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_HyruleWater",
+  "name": "Water Reservoir",
+  "x": -596.63,
+  "y": 129.07,
+  "z": -516.67,
+  "region": "Central",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_HyruleCastle_Room_11",
+  "name": "West Passage",
+  "x": -469.5,
+  "y": 134.78,
+  "z": -851.37,
+  "region": "Central",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_HopesPlateau",
+  "name": "Great Plateau",
+  "x": -930.5,
+  "y": 270.0,
+  "z": 1909.5,
+  "region": "Great Plateau",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_MapTower07",
+  "name": "Great Plateau Tower",
+  "x": -560.04,
+  "y": 267.24,
+  "z": 1694.86,
+  "region": "Great Plateau",
+  "source": "marker:Tower"
+ },
+ {
+  "flag": "Location_HyruleGround",
+  "name": "Hyrule Kingdom",
+  "x": -1387.74,
+  "y": 346.78,
+  "z": 1538.58,
+  "region": "Great Plateau",
+  "source": "marker"
+ },
+ {
+  "flag": "Location_StartPoint",
+  "name": "Shrine of Resurrection",
+  "x": -1102.23,
+  "y": 276.32,
+  "z": 1880.13,
+  "region": "Great Plateau",
+  "source": "marker:StartPoint"
+ },
+ {
+  "flag": "Location_TimesShrine",
+  "name": "Temple of Time",
+  "x": -818.75,
+  "y": 258.6,
+  "z": 2005.45,
+  "region": "Great Plateau",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_BigBrotherBridge",
+  "name": "Big Twin Bridge",
+  "x": 1671.92,
+  "y": 147.35,
+  "z": 2033.64,
+  "region": "Dueling Peaks",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_FaronHatago000",
+  "name": "Dueling Peaks Stable",
+  "x": 1761.31,
+  "y": 158.81,
+  "z": 1926.24,
+  "region": "Dueling Peaks",
+  "source": "marker:Hatago"
+ },
+ {
+  "flag": "Location_MapTower08",
+  "name": "Dueling Peaks Tower",
+  "x": 1016.78,
+  "y": 204.83,
+  "z": 1714.08,
+  "region": "Dueling Peaks",
+  "source": "marker:Tower"
+ },
+ {
+  "flag": "Location_EzzuBridge",
+  "name": "Eagus Bridge",
+  "x": 970.62,
+  "y": 176.33,
+  "z": 941.18,
+  "region": "Dueling Peaks",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_FlowerSandbank",
+  "name": "Floret Sandbar",
+  "x": 864.4,
+  "y": 142.47,
+  "z": 879.8,
+  "region": "Dueling Peaks",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_WeaponCureSpring",
+  "name": "Great Fairy Fountain",
+  "x": 1976.15,
+  "y": 308.84,
+  "z": 846.0,
+  "region": "Dueling Peaks",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_ShichijoBridge",
+  "name": "Horwell Bridge",
+  "x": 680.95,
+  "y": 149.82,
+  "z": 977.4,
+  "region": "Dueling Peaks",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_KochuBridge",
+  "name": "Kakariko Bridge",
+  "x": 1785.41,
+  "y": 161.82,
+  "z": 1533.15,
+  "region": "Dueling Peaks",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_Kakariko",
+  "name": "Kakariko Village",
+  "x": 1806.0,
+  "y": -18.45,
+  "z": 984.76,
+  "region": "Dueling Peaks",
+  "source": "marker:Village"
+ },
+ {
+  "flag": "Location_LittleBrotherBridge",
+  "name": "Little Twin Bridge",
+  "x": 1715.92,
+  "y": 147.35,
+  "z": 2149.55,
+  "region": "Dueling Peaks",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_PostTownRuin",
+  "name": "Outpost Ruins",
+  "x": -246.69,
+  "y": 115.47,
+  "z": 1675.39,
+  "region": "Dueling Peaks",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_HachijoBridge",
+  "name": "Owlan Bridge",
+  "x": 326.24,
+  "y": 126.5,
+  "z": 1272.94,
+  "region": "Dueling Peaks",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_JokuBridge",
+  "name": "Proxim Bridge",
+  "x": 206.99,
+  "y": 126.5,
+  "z": 1603.55,
+  "region": "Dueling Peaks",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_HyralBridge",
+  "name": "Bridge of Hylia",
+  "x": -40.35,
+  "y": 195.57,
+  "z": 2508.66,
+  "region": "Lake",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_AdeyaVillage",
+  "name": "Deya Village Ruins",
+  "x": 353.03,
+  "y": 186.67,
+  "z": 1953.3,
+  "region": "Lake",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_FironeForestEntrance",
+  "name": "Faron Woods",
+  "x": 395.13,
+  "y": 118.06,
+  "z": 3037.61,
+  "region": "Lake",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_GutinizaPlainTomb",
+  "name": "Guchini Plain Barrows",
+  "x": 1065.01,
+  "y": 132.19,
+  "z": 3376.51,
+  "region": "Lake",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_FaronHatago002",
+  "name": "Highland Stable",
+  "x": 529.6,
+  "y": 200.56,
+  "z": 3450.88,
+  "region": "Lake",
+  "source": "marker:Hatago"
+ },
+ {
+  "flag": "Location_TurasuBridge",
+  "name": "Horse God Bridge",
+  "x": 590.08,
+  "y": 168.33,
+  "z": 3739.17,
+  "region": "Lake",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_MapTower09",
+  "name": "Lake Tower",
+  "x": -31.82,
+  "y": 301.3,
+  "z": 2961.6,
+  "region": "Lake",
+  "source": "marker:Tower"
+ },
+ {
+  "flag": "Location_MaronSpring",
+  "name": "Malanya Spring",
+  "x": 801.38,
+  "y": 223.53,
+  "z": 3704.17,
+  "region": "Lake",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_GameYabusame",
+  "name": "Mounted Archery Camp",
+  "x": -162.57,
+  "y": 139.26,
+  "z": 3514.37,
+  "region": "Lake",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_BraveFountain",
+  "name": "Spring of Courage",
+  "x": 876.95,
+  "y": 122.82,
+  "z": 2371.38,
+  "region": "Lake",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_ZonauLegacy",
+  "name": "Zonai Ruins",
+  "x": 842.52,
+  "y": 135.35,
+  "z": 2965.02,
+  "region": "Lake",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_Mine",
+  "name": "Abandoned North Mine",
+  "x": 1644.04,
+  "y": 689.42,
+  "z": -2797.46,
+  "region": "Eldin",
+  "source": "marker:CheckPoint"
+ },
+ {
+  "flag": "Location_OrdinBridge",
+  "name": "Bridge of Eldin",
+  "x": 2210.35,
+  "y": 688.72,
+  "z": -2349.67,
+  "region": "Eldin",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_RemainsFire",
+  "name": "Divine Beast Vah Rudania",
+  "x": 2537.27,
+  "y": 1000.0,
+  "z": -2615.65,
+  "region": "Eldin",
+  "source": "marker:RemainsFire",
+  "note": "Divine Beast: x/y/z = position before it is freed; clearedPos = perch after Clear_Remains* is set",
+  "clearedPos": {
+   "x": 2453.59,
+   "y": 1057.11,
+   "z": -2561.35
+  }
+ },
+ {
+  "flag": "Location_OrdinFossil",
+  "name": "Eldin Great Skeleton",
+  "x": 1547.49,
+  "y": 271.19,
+  "z": -3697.47,
+  "region": "Eldin",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_MapTower10",
+  "name": "Eldin Tower",
+  "x": 2174.15,
+  "y": 529.55,
+  "z": -1556.78,
+  "region": "Eldin",
+  "source": "marker:Tower"
+ },
+ {
+  "flag": "Location_DeathMountainHatago",
+  "name": "Foothill Stable",
+  "x": 2613.33,
+  "y": 296.19,
+  "z": -1143.51,
+  "region": "Eldin",
+  "source": "marker:Hatago"
+ },
+ {
+  "flag": "Location_Goron",
+  "name": "Goron City",
+  "x": 1685.15,
+  "y": 621.87,
+  "z": -2467.49,
+  "region": "Eldin",
+  "source": "marker:Village"
+ },
+ {
+  "flag": "Location_GameGutsCriff",
+  "name": "Gut Check Rock",
+  "x": 2674.0,
+  "y": 601.5,
+  "z": -3511.5,
+  "region": "Eldin",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_DeathMountain_Entrance",
+  "name": "Maw of Death Mountain",
+  "x": 2402.58,
+  "y": 329.55,
+  "z": -1320.01,
+  "region": "Eldin",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_SouthMine",
+  "name": "Southern Mine",
+  "x": 1657.89,
+  "y": 507.41,
+  "z": -1973.85,
+  "region": "Eldin",
+  "source": "marker:CheckPoint"
+ },
+ {
+  "flag": "Location_GoronBridge",
+  "name": "Stolock Bridge",
+  "x": 1645.28,
+  "y": 583.29,
+  "z": -2441.39,
+  "region": "Eldin",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_AncientLabo",
+  "name": "Akkala Ancient Tech Lab",
+  "x": 4515.63,
+  "y": 452.61,
+  "z": -3164.53,
+  "region": "Akkala",
+  "source": "marker:Labo"
+ },
+ {
+  "flag": "Location_AkkareZhaiBridge",
+  "name": "Akkala Bridge Ruins",
+  "x": 3150.1,
+  "y": 370.2,
+  "z": -1389.4,
+  "region": "Akkala",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_AkkareZhai",
+  "name": "Akkala Citadel Ruins",
+  "x": 3335.9,
+  "y": 540.5,
+  "z": -1452.6,
+  "region": "Akkala",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_AkkareGarrison",
+  "name": "Akkala Parade Ground Ruins",
+  "x": 3309.33,
+  "y": 337.51,
+  "z": -1201.96,
+  "region": "Akkala",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_AkkareBigBridge",
+  "name": "Akkala Span",
+  "x": 3008.48,
+  "y": 483.22,
+  "z": -1242.92,
+  "region": "Akkala",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_MapTower11",
+  "name": "Akkala Tower",
+  "x": 3308.0,
+  "y": 614.6,
+  "z": -1500.1,
+  "region": "Akkala",
+  "source": "marker:Tower"
+ },
+ {
+  "flag": "Location_TamourHatago",
+  "name": "East Akkala Stable",
+  "x": 4227.82,
+  "y": 275.29,
+  "z": -2747.77,
+  "region": "Akkala",
+  "source": "marker:Hatago"
+ },
+ {
+  "flag": "Location_MinakkareBridgeEast",
+  "name": "East Sokkala Bridge",
+  "x": 3860.8,
+  "y": 389.26,
+  "z": -1095.11,
+  "region": "Akkala",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_WeaponCureSpring_02",
+  "name": "Great Fairy Fountain",
+  "x": 4111.81,
+  "y": 305.44,
+  "z": -1378.36,
+  "region": "Akkala",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_LomeiIslands",
+  "name": "Lomei Labyrinth Island",
+  "x": 4654.3,
+  "y": -110.3,
+  "z": -3649.9,
+  "region": "Akkala",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_GarakishiVillage",
+  "name": "Shadow Hamlet Ruins",
+  "x": 3053.78,
+  "y": 480.98,
+  "z": -2299.47,
+  "region": "Akkala",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_MinakkareBridge",
+  "name": "Sokkala Bridge",
+  "x": 3686.56,
+  "y": 368.12,
+  "z": -1003.56,
+  "region": "Akkala",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_TamourHatago2",
+  "name": "South Akkala Stable",
+  "x": 3149.83,
+  "y": 350.49,
+  "z": -1692.65,
+  "region": "Akkala",
+  "source": "marker:Hatago"
+ },
+ {
+  "flag": "Location_PowerFountain",
+  "name": "Spring of Power",
+  "x": 3754.28,
+  "y": 282.58,
+  "z": -2672.1,
+  "region": "Akkala",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_UMiiVillage",
+  "name": "Tarrey Town",
+  "x": 3964.9,
+  "y": 278.9,
+  "z": -1615.02,
+  "region": "Akkala",
+  "source": "marker:Village"
+ },
+ {
+  "flag": "Location_UMiiVillageShopBougu",
+  "name": "Tarrey Town Armor Shop",
+  "x": 3958.93,
+  "y": 243.58,
+  "z": -1636.3,
+  "region": "Akkala",
+  "source": "marker:ShopBougu",
+  "nameSynthesized": true
+ },
+ {
+  "flag": "Location_UMiiVillageShopYorozu",
+  "name": "Tarrey Town General Store",
+  "x": 3951.2,
+  "y": 235.45,
+  "z": -1593.14,
+  "region": "Akkala",
+  "source": "marker:ShopYorozu",
+  "nameSynthesized": true
+ },
+ {
+  "flag": "Location_UMiiVillageShopYadoya",
+  "name": "Tarrey Town Inn",
+  "x": 3999.58,
+  "y": 249.01,
+  "z": -1595.97,
+  "region": "Akkala",
+  "source": "marker:ShopYadoya",
+  "nameSynthesized": true
+ },
+ {
+  "flag": "Location_UMiiVillageShopJewel",
+  "name": "Tarrey Town Jewelry Shop",
+  "x": 3951.27,
+  "y": 235.69,
+  "z": -1627.05,
+  "region": "Akkala",
+  "source": "marker:ShopJewel",
+  "nameSynthesized": true
+ },
+ {
+  "flag": "Location_MinakkareBridgeWest",
+  "name": "West Sokkala Bridge",
+  "x": 3591.37,
+  "y": 373.65,
+  "z": -1020.18,
+  "region": "Akkala",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_RemainsWater",
+  "name": "Divine Beast Vah Ruta",
+  "x": 3662.41,
+  "y": 682.79,
+  "z": -174.88,
+  "region": "Lanayru",
+  "source": "marker:RemainsWater",
+  "note": "Divine Beast: x/y/z = position before it is freed; clearedPos = perch after Clear_Remains* is set",
+  "clearedPos": {
+   "x": 2971.08,
+   "y": 502.22,
+   "z": 233.38
+  }
+ },
+ {
+  "flag": "Location_EastDam",
+  "name": "East Reservoir Lake",
+  "x": 3645.85,
+  "y": 524.12,
+  "z": -119.71,
+  "region": "Lanayru",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_ChirakaVillage",
+  "name": "Goponga Village Ruins",
+  "x": 1616.68,
+  "y": 115.68,
+  "z": 263.22,
+  "region": "Lanayru",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_SusukadiBridge",
+  "name": "Inogo Bridge",
+  "x": 2344.5,
+  "y": 132.0,
+  "z": -248.0,
+  "region": "Lanayru",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_MapTower12",
+  "name": "Lanayru Tower",
+  "x": 2258.0,
+  "y": 331.74,
+  "z": -109.0,
+  "region": "Lanayru",
+  "source": "marker:Tower"
+ },
+ {
+  "flag": "Location_DodoraBridge",
+  "name": "Luto's Crossing",
+  "x": 3075.68,
+  "y": 283.64,
+  "z": 3.84,
+  "region": "Lanayru",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_WetGarrison",
+  "name": "Moor Garrison Ruins",
+  "x": 1520.26,
+  "y": 115.68,
+  "z": -169.85,
+  "region": "Lanayru",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_RirikendoBridge",
+  "name": "Oren Bridge",
+  "x": 2875.5,
+  "y": 201.0,
+  "z": 32.5,
+  "region": "Lanayru",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_JogoBridge",
+  "name": "Rebonae Bridge",
+  "x": 822.51,
+  "y": 130.49,
+  "z": 33.94,
+  "region": "Lanayru",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_NorthHatelHatago",
+  "name": "Wetland Stable",
+  "x": 888.06,
+  "y": 175.97,
+  "z": 173.67,
+  "region": "Lanayru",
+  "source": "marker:Hatago"
+ },
+ {
+  "flag": "Location_WhiteZora",
+  "name": "Zora's Domain",
+  "x": 3271.87,
+  "y": 425.91,
+  "z": -401.49,
+  "region": "Lanayru",
+  "source": "marker:Village"
+ },
+ {
+  "flag": "Location_HatenoGate",
+  "name": "Fort Hateno",
+  "x": 2323.72,
+  "y": 140.96,
+  "z": 1837.07,
+  "region": "Hateno",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_HatenoLabo",
+  "name": "Hateno Ancient Tech Lab",
+  "x": 3778.63,
+  "y": 412.54,
+  "z": 2125.7,
+  "region": "Hateno",
+  "source": "marker:Labo"
+ },
+ {
+  "flag": "Location_MapTower13",
+  "name": "Hateno Tower",
+  "x": 2735.5,
+  "y": 357.0,
+  "z": 2133.5,
+  "region": "Hateno",
+  "source": "marker:Tower"
+ },
+ {
+  "flag": "Location_Hateno",
+  "name": "Hateno Village",
+  "x": 3592.74,
+  "y": 362.61,
+  "z": 2121.85,
+  "region": "Hateno",
+  "source": "marker:Village"
+ },
+ {
+  "flag": "Location_ShigonDam",
+  "name": "Lanayru Promenade",
+  "x": 2709.45,
+  "y": 262.82,
+  "z": 1163.67,
+  "region": "Hateno",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_LanayruEastEntrance",
+  "name": "Lanayru Road - East Gate",
+  "x": 3188.85,
+  "y": 263.12,
+  "z": 1155.55,
+  "region": "Hateno",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_LanayruWestEntrance",
+  "name": "Lanayru Road - West Gate",
+  "x": 2304.88,
+  "y": 231.72,
+  "z": 706.58,
+  "region": "Hateno",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_WisdomFountain",
+  "name": "Spring of Wisdom",
+  "x": 3945.6,
+  "y": 570.68,
+  "z": 1343.22,
+  "region": "Hateno",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_Cohorint",
+  "name": "Eventide Island",
+  "x": 4605.01,
+  "y": 112.22,
+  "z": 3646.79,
+  "region": "Faron",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_MapTower14",
+  "name": "Faron Tower",
+  "x": 1331.2,
+  "y": 290.75,
+  "z": 3273.72,
+  "region": "Faron",
+  "source": "marker:Tower"
+ },
+ {
+  "flag": "Location_FloriaBridge",
+  "name": "Floria Bridge",
+  "x": 1737.9,
+  "y": 165.11,
+  "z": 3467.94,
+  "region": "Faron",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_FaronHatago001",
+  "name": "Lakeside Stable",
+  "x": 1552.02,
+  "y": 210.56,
+  "z": 3537.84,
+  "region": "Faron",
+  "source": "marker:Hatago"
+ },
+ {
+  "flag": "Location_Taura",
+  "name": "Lurelin Village",
+  "x": 3009.47,
+  "y": 368.07,
+  "z": 3477.87,
+  "region": "Faron",
+  "source": "marker:Village"
+ },
+ {
+  "flag": "Location_YashinoLegacy",
+  "name": "Palmorae Ruins",
+  "x": 3446.99,
+  "y": 115.06,
+  "z": 3339.0,
+  "region": "Faron",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_SarjonBridge",
+  "name": "Sarjon Bridge",
+  "x": 1025.63,
+  "y": 126.41,
+  "z": 3236.29,
+  "region": "Faron",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_GameMarathon",
+  "name": "Footrace Check-In",
+  "x": -2642.31,
+  "y": 327.92,
+  "z": -1168.92,
+  "region": "Ridgeland",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_LeMarbeBridge",
+  "name": "Jeddo Bridge",
+  "x": -1689.86,
+  "y": 220.0,
+  "z": 130.84,
+  "region": "Ridgeland",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_MapTower15",
+  "name": "Ridgeland Tower",
+  "x": -1755.3,
+  "y": 349.4,
+  "z": -774.3,
+  "region": "Ridgeland",
+  "source": "marker:Tower"
+ },
+ {
+  "flag": "Location_HyruleLabo",
+  "name": "Royal Ancient Lab Ruins",
+  "x": -1265.0,
+  "y": 240.0,
+  "z": -1030.0,
+  "region": "Ridgeland",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_SojijiPark",
+  "name": "Sanidin Park Ruins",
+  "x": -1629.73,
+  "y": 300.0,
+  "z": 688.02,
+  "region": "Ridgeland",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_TabantaBridgeHatago",
+  "name": "Tabantha Bridge Stable",
+  "x": -2931.57,
+  "y": 319.16,
+  "z": -547.6,
+  "region": "Ridgeland",
+  "source": "marker:Hatago"
+ },
+ {
+  "flag": "Location_TabantaBridge",
+  "name": "Tabantha Great Bridge",
+  "x": -3116.12,
+  "y": 300.52,
+  "z": -581.27,
+  "region": "Ridgeland",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_GameBitalockGolf",
+  "name": "Tanagar Canyon Course",
+  "x": -3119.2,
+  "y": 299.53,
+  "z": -627.77,
+  "region": "Ridgeland",
+  "source": "pointer"
+ },
+ {
+  "flag": "Location_LightningPlateau",
+  "name": "Thundra Plateau",
+  "x": -2229.2,
+  "y": 997.0,
+  "z": -960.0,
+  "region": "Ridgeland",
+  "source": "pointer"
+ }
+]
