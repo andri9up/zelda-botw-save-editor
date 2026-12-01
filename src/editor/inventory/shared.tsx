@@ -1,4 +1,4 @@
-import { useEffect, useId, useState, type ReactNode } from 'react'
+import { createContext, useEffect, useId, useState, type ReactNode } from 'react'
 import { Modal, Notice } from '../../ui/controls'
 import { readPouch, writePouch, YELLOW_BIT, type Pouch, type PouchItem } from '../../lib/save/inventory'
 import { resolveItem, type PouchType } from '../../lib/data/items'
@@ -106,7 +106,14 @@ export function formatHearts(quarters: number): string {
 }
 
 /** Text input for values the game stores ×1000 (shown as a multiplier, e.g. 1527 → ×1.527). */
-export function MultiplierField({ label, value, onChange }: { label: string; value: number; onChange: (v: number) => void }) {
+/**
+ * "Unlock limits" mode (off by default): weapon durability and bonus values may go up to what the
+ * save format holds (65,535), like other BotW editors allow. Normal mode keeps game-like limits.
+ */
+export const UnlockLimitsContext = createContext(false)
+export const UNLOCKED_MAX = 65535
+
+export function MultiplierField({ label, value, onChange, max = 10 }: { label: string; value: number; onChange: (v: number) => void; max?: number }) {
   const id = useId()
   const show = (v: number) => String(v / 1000)
   const [text, setText] = useState(show(value))
@@ -114,7 +121,7 @@ export function MultiplierField({ label, value, onChange }: { label: string; val
   useEffect(() => setText(show(value)), [value])
   const commit = (raw: string) => {
     const n = Number(raw.replace(/[×x\s]/gi, '').replace(',', '.'))
-    if (!Number.isFinite(n) || n < 0.1 || n > 10) {
+    if (!Number.isFinite(n) || n < 0.1 || n > max) {
       setBad(true)
       return
     }
@@ -140,7 +147,7 @@ export function MultiplierField({ label, value, onChange }: { label: string; val
         onKeyDown={(e) => e.key === 'Enter' && commit((e.target as HTMLInputElement).value)}
       />
       <span className="field-hint" id={`${id}-hint`}>
-        {bad ? 'Enter a number between 0.1 and 10' : `×${value / 1000}`}
+        {bad ? `Enter a number between 0.1 and ${max}` : `×${value / 1000}`}
       </span>
     </div>
   )

@@ -12,11 +12,15 @@ import {
   PROTECTED,
   SINGULAR,
   SLOT_FLAGS,
+  UNLOCKED_MAX,
+  UnlockLimitsContext,
   editPouch,
   isStackable,
   matches,
   maxCount,
 } from './inventory/shared'
+
+const UNLOCK_KEY = 'botw-editor-unlock-limits'
 
 type Dialog = { kind: 'add' } | { kind: 'fill' } | { kind: 'remove'; index: number; item: PouchItem } | null
 
@@ -26,6 +30,21 @@ export function InventoryTab({ gd, edit }: TabProps) {
   const [query, setQuery] = useState('')
   const [dialog, setDialog] = useState<Dialog>(null)
   const close = useCallback(() => setDialog(null), [])
+  const [unlocked, setUnlocked] = useState(() => {
+    try {
+      return localStorage.getItem(UNLOCK_KEY) === '1'
+    } catch {
+      return false
+    }
+  })
+  const toggleUnlocked = (on: boolean) => {
+    setUnlocked(on)
+    try {
+      localStorage.setItem(UNLOCK_KEY, on ? '1' : '0')
+    } catch {
+      /* private mode */
+    }
+  }
 
   const items = useMemo(() => readPouch(gd).items, [gd])
   const counts = countByType(items)
@@ -166,6 +185,26 @@ export function InventoryTab({ gd, edit }: TabProps) {
         </div>
       )}
 
+      {(type === 'sword' || type === 'bow' || type === 'shield') && (
+        <div className="stack-s">
+          <label className="check">
+            <input type="checkbox" checked={unlocked} onChange={(e) => toggleUnlocked(e.target.checked)} />
+            <span>
+              <strong>Unlock limits</strong>{' '}
+              <span className="muted small">
+                Durability and bonus values up to {UNLOCKED_MAX.toLocaleString()}, like other BotW save editors allow.
+              </span>
+            </span>
+          </label>
+          {unlocked && (
+            <Notice kind="warn">
+              Above the normal maximum is beyond what the game itself gives. Saves with such weapons load fine (yours already has one), but keep your backup and
+              expect odd behaviour, for example repairs or Durability Up bonuses resetting the value.
+            </Notice>
+          )}
+        </div>
+      )}
+
       {inSection.length === 0 ? (
         <div className="empty">{EMPTY_TEXT[type]}</div>
       ) : rows.length === 0 ? (
@@ -176,11 +215,13 @@ export function InventoryTab({ gd, edit }: TabProps) {
           </button>
         </div>
       ) : (
-        <div className="list">
-          {rows.map(({ item, index }) => (
-            <ItemRow key={`${index}:${resolveItem(item.actor).base?.actor ?? item.actor}`} item={item} index={index} edit={edit} onRemove={remove} />
-          ))}
-        </div>
+        <UnlockLimitsContext.Provider value={unlocked}>
+          <div className="list">
+            {rows.map(({ item, index }) => (
+              <ItemRow key={`${index}:${resolveItem(item.actor).base?.actor ?? item.actor}`} item={item} index={index} edit={edit} onRemove={remove} />
+            ))}
+          </div>
+        </UnlockLimitsContext.Provider>
       )}
 
       {dialog?.kind === 'add' && <AddItemDialog type={type} gd={gd} edit={edit} onClose={close} />}

@@ -212,3 +212,21 @@ describe.skipIf(!hasFixtures)('InventoryTab (real save)', () => {
 function resolveActor(_h: Harness, name: string): string {
   return CATALOG.find((c) => c.name === name)!.actor
 }
+
+describe.skipIf(!hasFixtures)('InventoryTab unlock limits', () => {
+  it('lets durability go past the normal maximum only when unlocked', async () => {
+    localStorage.removeItem('botw-editor-unlock-limits')
+    const h = setup()
+    const field = screen.getAllByLabelText('Durability')[2] // Scimitar of the Seven, full 60
+    await userEvent.clear(field)
+    await userEvent.type(field, '500{Enter}')
+    expect(Number((field as HTMLInputElement).value)).toBe(60)
+    await userEvent.click(screen.getByLabelText(/Unlock limits/))
+    const field2 = screen.getAllByLabelText('Durability')[2]
+    await userEvent.clear(field2)
+    await userEvent.type(field2, '500{Enter}')
+    expect(readPouch(h.gd()).items.find((i) => i.actor === 'Weapon_Sword_052')!.value).toBe(50000)
+    await userEvent.click(screen.getByRole('button', { name: /Set Scimitar of the Seven durability to 65,535/ }))
+    expect(readPouch(h.gd()).items.find((i) => i.actor === 'Weapon_Sword_052')!.value).toBe(6553500)
+  })
+})

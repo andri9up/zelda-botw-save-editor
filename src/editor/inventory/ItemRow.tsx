@@ -1,4 +1,4 @@
-import { memo, useId } from 'react'
+import { memo, useContext, useId } from 'react'
 import { NumberField } from '../../ui/controls'
 import { Icon } from '../../ui/Icon'
 import {
@@ -18,6 +18,8 @@ import {
   DurationField,
   MASTER_SWORD,
   MultiplierField,
+  UNLOCKED_MAX,
+  UnlockLimitsContext,
   editItem,
   formatDuration,
   formatHearts,
@@ -146,6 +148,7 @@ const MULTIPLIER_LABEL: Record<number, string> = { 0x008: 'Throw distance', 0x04
 const PLUS_LABEL: Record<string, string> = { attack: 'Extra attack', durability: 'Extra durability', guard: 'Extra guard' }
 
 function WeaponControls({ item, name, change }: ControlProps) {
+  const unlocked = useContext(UnlockLimitsContext)
   const max = maxDurability(item)
   const cur = Math.round(item.value / 100)
   const minDur = Math.min(item.actor === MASTER_SWORD ? 0 : 1, cur)
@@ -167,7 +170,7 @@ function WeaponControls({ item, name, change }: ControlProps) {
           label="Durability"
           value={cur}
           min={minDur}
-          max={Math.max(max ?? 65535, cur)}
+          max={unlocked ? UNLOCKED_MAX : Math.max(max ?? UNLOCKED_MAX, cur)}
           suffix={max !== undefined ? `Full is ${max}` : undefined}
           hint={over ? 'Above the normal maximum' : item.actor === MASTER_SWORD && cur === 0 ? 'Recharging' : undefined}
           onChange={(v) => change(`Set ${name} durability to ${v}`, (it) => void (it.value = v * 100))}
@@ -183,6 +186,18 @@ function WeaponControls({ item, name, change }: ControlProps) {
       >
         Repair
       </button>
+      {unlocked && (
+        <button
+          type="button"
+          className="btn btn-s"
+          style={{ marginTop: 26 }}
+          aria-label={`Set ${name} durability to ${UNLOCKED_MAX.toLocaleString()}`}
+          disabled={cur >= UNLOCKED_MAX}
+          onClick={() => change(`Set ${name} durability to ${UNLOCKED_MAX.toLocaleString()}`, (it) => void (it.value = UNLOCKED_MAX * 100))}
+        >
+          Max {UNLOCKED_MAX.toLocaleString()}
+        </button>
+      )}
       <BonusSelect
         bits={bits}
         options={options}
@@ -201,6 +216,7 @@ function WeaponControls({ item, name, change }: ControlProps) {
             <MultiplierField
               label={MULTIPLIER_LABEL[info.bit] ?? 'Multiplier'}
               value={bonusValue}
+              max={unlocked ? UNLOCKED_MAX / 1000 : 10}
               onChange={(v) => setBonusValue(v, `×${v / 1000}`)}
             />
           ) : info.unit === 'arrows' ? (
@@ -216,7 +232,7 @@ function WeaponControls({ item, name, change }: ControlProps) {
               label={PLUS_LABEL[info.unit] ?? 'Bonus'}
               value={bonusValue}
               min={Math.min(0, bonusValue)}
-              max={Math.max(999, bonusValue)}
+              max={unlocked ? Math.max(UNLOCKED_MAX, bonusValue) : Math.max(999, bonusValue)}
               suffix={`+${bonusValue}`}
               onChange={(v) => setBonusValue(v, `+${v}`)}
             />
