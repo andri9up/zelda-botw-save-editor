@@ -17,6 +17,7 @@ import { Modal, Notice, Progress } from '../ui/controls'
 import type { TabProps } from './types'
 import { NoStampsNotice, StampGlyph, StampPlacer } from './tracker/StampPlacer'
 import { fmtPos, noun, plural, sortByRegion } from './tracker/plan'
+import { mapHash } from '../lib/map/route'
 
 const PAGE = 200
 
@@ -351,6 +352,11 @@ function Row({ t, canMark, onMark }: { t: Target; canMark: boolean; onMark: () =
         </div>
       )}
       <StatusBadge t={t} />
+      {pos && (
+        <a className="btn btn-s btn-ghost" href={mapHash({ focus: t.id })} aria-label={`Show ${t.name} on the map`}>
+          <Icon name="map" size={15} /> Show on map
+        </a>
+      )}
       {canMark && (
         <div style={{ minWidth: 112, textAlign: 'right' }}>
           {!t.done && !t.untracked && (

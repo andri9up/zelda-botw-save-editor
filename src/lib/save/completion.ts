@@ -76,7 +76,13 @@ export function categoryInfo(id: CategoryId): CategoryInfo {
 type Pos = { x: number; y: number; z: number }
 const pos = (e: Partial<Pos>) => (e.x === undefined ? {} : { x: e.x, y: e.y ?? 0, z: e.z ?? 0 })
 
-const flagOn = (gd: GameData, flag: string | undefined) => !!flag && gd.has(flag) && gd.getU32(flag) !== 0
+/** The part of GameData that `getTargets` reads. */
+export type FlagReader = Pick<GameData, 'has' | 'getU32' | 'tryS32'>
+
+const flagOn = (gd: FlagReader, flag: string | undefined) => !!flag && gd.has(flag) && gd.getU32(flag) !== 0
+
+/** A save where nothing is done yet: used to list targets without any save loaded. */
+const NO_SAVE: FlagReader = { has: () => false, getU32: () => 0, tryS32: () => 0 }
 
 interface KorokRow extends Pos { flag: string; kind: string; region: string; puzzle: string; near: string; nearDist: number }
 interface ShrineRow extends Pos { index: number; name: string; subtitle: string; clearFlag: string; enterFlag: string; discoverFlag: string; region: string; dlc: boolean; shrineQuest?: string }
@@ -108,7 +114,7 @@ const COMPENDIUM_LABEL: Record<string, string> = {
   treasure: 'Treasure',
 }
 
-export function getTargets(gd: GameData, category: CategoryId): Target[] {
+export function getTargets(gd: FlagReader, category: CategoryId): Target[] {
   switch (category) {
     case 'koroks':
       return DATA.koroks.map((k) => ({
@@ -192,6 +198,11 @@ export function getTargets(gd: GameData, category: CategoryId): Target[] {
         dlc: c.dlc,
       }))
   }
+}
+
+/** Every target of a category with `done: false` (same ids, names and positions as `getTargets`). */
+export function noSaveTargets(category: CategoryId): Target[] {
+  return getTargets(NO_SAVE, category)
 }
 
 export interface Progress {

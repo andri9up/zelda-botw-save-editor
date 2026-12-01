@@ -37,10 +37,21 @@ const PATHS: Record<string, string> = {
   restore: 'M4 12a8 8 0 1 0 2.3-5.6M4 4v4h4',
   external: 'M14 4h6v6M20 4l-9 9M18 14v5H5V6h5',
   eye: 'M2.5 12S6 5 12 5s9.5 7 9.5 7-3.5 7-9.5 7-9.5-7-9.5-7zm9.5 3a3 3 0 1 0 0-6 3 3 0 0 0 0 6z',
+  tower: 'M9 21l1-12h4l1 12M8 9h8l-1-4H9zM12 5V3M7 21h10',
+  scroll: 'M7 4h11v13a3 3 0 0 1-3 3H6a2 2 0 0 1-2-2v-1h11M7 4a2 2 0 0 0-2 2v11M10 8h5M10 12h5',
+  flag: 'M5 21V4M5 4h11l-2 4 2 4H5',
+  crown: 'M4 18h16M4 18 3 8l5 4 4-7 4 7 5-4-1 10',
+  camera: 'M4 8h4l2-3h4l2 3h4v11H4zm8 8.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7z',
+  beast: 'M12 3l9 9-9 9-9-9zm0 12a3 3 0 1 0 0-6 3 3 0 0 0 0 6z',
+  target: 'M12 21a9 9 0 1 1 0-18 9 9 0 0 1 0 18zm0-5a4 4 0 1 0 0-8 4 4 0 0 0 0 8zm0-14v3m0 14v3M2 12h3m14 0h3',
+  expand: 'M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5',
   slate: 'M7 3h10a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zm5 5.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7z',
 }
 
 export type IconName = keyof typeof PATHS
+
+/** Raw path data, for places that need an SVG string (Leaflet map markers). */
+export const iconPath = (name: IconName) => PATHS[name]
 
 export function Icon({ name, size = 18, title }: { name: IconName; size?: number; title?: string }) {
   return (

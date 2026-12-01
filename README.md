@@ -13,6 +13,7 @@ A free save editor and 100% completion helper for **The Legend of Zelda: Breath 
 - **Edits** rupees, Mons, hearts, stamina, inventory slots, runes, the whole inventory (weapon durability and bonuses, armor upgrades and dye, materials, food and arrows), and horses.
 - **Shows what each item does.** Items have their in-game picture, and stats such as attack, durability, defense per upgrade level, armor effects, hearts restored and cooking effects, plus the in-game description when you add items.
 - **Tracks 100%:** all 900 Koroks, 120 shrines, 187 locations, 15 towers, Hinox / Talus / Molduga, side, shrine and main quests, memories, Divine Beasts and the Hyrule Compendium. It lists what is missing, by region and nearest to where you saved.
+- **Interactive map, no save needed.** A zoomable map of Hyrule with every Korok, shrine, location, tower, boss, quest, memory and Divine Beast. Use it on a phone or tablet next to your Switch: tick things off as you find them (stored in your browser, with export / import), or load your save to see your real progress and where Link saved. Filters by category, status and region, a search, and links from the 100% tracker ("Show on map").
 - **Stamps your in-game map.** Pick a category and a region and the editor places map stamps on the things you haven't found yet, then you go find them yourself. Your own stamps and pins are never touched. Once you've found the stamped places, one click removes those stamps and adds the next ones.
 - **Mark as done** (optional cheat) for Koroks, shrines, locations, bosses and Compendium entries. It replays the same changes the game makes, such as adding the Korok Seed and the Spirit Orb.
 - **Keeps you safe.** Backup first, undo for everything, and a check that stops you from overwriting a save the game wrote after you opened it.
@@ -50,8 +51,10 @@ npm run build      # static site in dist/
 
 Game facts come from community research: [leoetlino/botw](https://github.com/leoetlino/botw), [zeldaret/botw](https://github.com/zeldaret/botw), [zeldamods radar / objmap](https://github.com/zeldamods/radar), [MrCheeze/botw-tools](https://github.com/MrCheeze/botw-tools), [Marc Robledo's savegame editors](https://github.com/marcrobledo/savegame-editors) and the [ZeldaMods wiki](https://zeldamods.org/wiki/Save_Files).
 
+Map pictures (`public/map/`) are the game's map, from the tile set that [objmap.zeldamods.org](https://objmap.zeldamods.org) serves (only the images are used, no objmap code). Rebuild them with `node scripts/build-map-tiles.mjs`; `docs/research/map-tiles.md` explains the zoom range, the size budget and how map positions are computed and checked. The map itself uses [Leaflet](https://leafletjs.com) and [Leaflet.markercluster](https://github.com/Leaflet/Leaflet.markercluster) (BSD-2-Clause / MIT).
+
 Item icons via [Marc Robledo's savegame-editors](https://github.com/marcrobledo/savegame-editors) (sprite sheets in `zelda-botw/assets`); the artwork is Nintendo's. Item stats and descriptions come from leoetlino/botw. Both are rebuilt with `node scripts/build-icons.mjs` and `node scripts/build-item-stats.mjs` (outputs are committed; the build does not run them).
 
 ## Legal
 
-This is an unofficial fan-made tool. It is not affiliated with, endorsed by or sponsored by Nintendo. The Legend of Zelda and Breath of the Wild are trademarks of Nintendo. The source code is MIT licensed and provided as-is; game data and item artwork belong to Nintendo and are not covered by that license (see `LICENSE`). Always keep backups.
+This is an unofficial fan-made tool. It is not affiliated with, endorsed by or sponsored by Nintendo. The Legend of Zelda and Breath of the Wild are trademarks of Nintendo. The source code is MIT licensed and provided as-is; game data, item artwork and map pictures belong to Nintendo and are not covered by that license (see `LICENSE`). Always keep backups.

@@ -12,6 +12,9 @@ Agreed with the project owner on 2026-11-29. This is the source of truth for wha
 - "Not affiliated with Nintendo" disclaimer. Community data sources credited on an About page.
 - Desktop browsers only.
 
+- **Revised 2026-12-01 (owner decision):** the game's map is bundled as tiles in `public/map/` (WebP, zoom 0–6, ~11 MB) for the Map page, from the objmap.zeldamods.org tile set (`scripts/build-map-tiles.mjs`). Credited and excluded from the MIT grant like the item icons.
+- **Revised 2026-12-01:** the Map page must also work on phones and tablets (it is used next to the Switch while playing). The rest of the site stays desktop-first.
+
 ## Opening saves
 
 - First visit only: a "Where do you play?" guide. The choice is remembered. A header button ("Find my save folder") reopens it any time.
@@ -60,3 +63,16 @@ Koroks (900), Shrines (120, DLC separate), Locations (/187), side quests (76), s
 ### Mark as done (cheat)
 
 Per item and bulk, behind confirmation + backup. Only where the game's full change is known (derived by diffing real saves): Koroks (flag + `HiddenKorok_Number` + Korok Seed), shrines (Clear/Enter/Open/Location + `DungeonClearCounter` + Spirit Orb), locations, Hinox/Talus/Molduga (+ defeat counters), Compendium. Quests, memories, Divine Beasts and towers stay guide-only.
+
+## Map (play companion)
+
+Added 2026-12-01. Route `#/map`, header button "Map". Works without a save.
+
+- Leaflet map over the bundled tiles. Every positioned 100% target (all tracker categories except the Compendium) as a marker; one glyph per category; missing vs done differ by shape and opacity, not only colour. Markers are clustered so 1,500 of them stay smooth and Koroks are not a blob at low zoom.
+- Panel (bottom sheet under 760 px): progress source, category toggles with done/total (same counting as the tracker), Missing / Done / All, region, search (Enter jumps to the first match), and a list of what is on screen. The list carries the same information as the markers and is the keyboard / screen reader route.
+- Progress source:
+  1. **My save:** done states from the open editor slot, or any loaded slot (newest by default). Link's saved position is shown. With the slot open in the editor, "Mark as done in save" (where the tracker allows it, behind the same cheat confirmation), "Stamp on my in-game map" (one item) and "Stamp these missing places" (the filtered set, nearest to Link first) go through the editor's edit / undo history; the player still saves in the editor.
+  2. **Track by hand:** ticks stored in localStorage (`botw-map-progress-v1`), with import from a loaded save, export / import as JSON, and reset (confirmed). Lynels can't be ticked (no per-instance flag).
+- Deep link `#/map?focus=<target id>` turns on the item's category, switches to All, and flies to it. The tracker's rows have "Show on map".
+- Projection and tile details: `docs/research/map-tiles.md`.
+

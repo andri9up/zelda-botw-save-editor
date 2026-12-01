@@ -25,8 +25,9 @@ SOFTWARE.
 Scope: the MIT license above covers the source code of this project.
 
 Game data (item, place and quest names, item stats and descriptions, map
-coordinates, flag names in src/data/) and the item artwork in public/items/
-(via Marc Robledo's savegame-editors sprite sheets) are facts and assets from The Legend of
-Zelda: Breath of the Wild, (c) Nintendo, gathered by community projects
-credited in README.md. They are not covered by the MIT license and are
+coordinates, flag names in src/data/), the item artwork in public/items/
+(via Marc Robledo's savegame-editors sprite sheets) and the map tiles in
+public/map/ (the game's map, via the objmap.zeldamods.org tile set) are facts
+and assets from The Legend of Zelda: Breath of the Wild, (c) Nintendo,
+gathered by community projects credited in README.md. They are not covered by the MIT license and are
 included for interoperability with the player's own save files.

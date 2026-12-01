@@ -792,3 +792,54 @@ input[type='checkbox'] {
     animation: none !important;
   }
 }
+
+/* ---------- small screens (the map is used on phones next to the Switch) ---------- */
+
+@media (max-width: 760px) {
+  .topbar {
+    padding: var(--s2) var(--s3);
+    gap: var(--s2);
+  }
+
+  .brand-sub {
+    display: none;
+  }
+
+  .brand-name {
+    font-size: 16px;
+    white-space: nowrap;
+  }
+
+  .topbar nav {
+    gap: 2px;
+    flex-wrap: nowrap;
+  }
+
+  .topbar nav .btn {
+    min-height: 40px;
+    min-width: 40px;
+    padding: 0 var(--s2);
+  }
+
+  /* Icon-only nav; the text stays as the accessible name. */
+  .nav-label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 480px) {
+  /* Phones: logo only, so the nav fits on one line (the name stays readable by screen readers). */
+  .brand-name {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+}

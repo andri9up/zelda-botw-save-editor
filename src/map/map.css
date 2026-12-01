@@ -1,0 +1,593 @@
+/* Map page. Uses the design tokens from styles.css only. Loaded with the lazy map chunk. */
+
+.app-full {
+  height: 100vh;
+  height: 100dvh;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.app-full > main {
+  display: flex;
+  min-height: 0;
+}
+
+.map-page {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: minmax(320px, 380px) 1fr;
+  /* Leaflet panes use z-index up to 1000; keep them below the top bar, modals and toasts. */
+  isolation: isolate;
+}
+
+.map-panel {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  border-right: 1px solid var(--line);
+  background: var(--bg);
+}
+
+.map-panel-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s3);
+  padding: var(--s4) var(--s4) var(--s3);
+  border-bottom: 1px solid var(--line);
+}
+
+.map-title {
+  font-size: 22px;
+}
+
+.map-drawer-toggle {
+  display: none;
+}
+
+.map-panel-body {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding: var(--s4);
+  display: flex;
+  flex-direction: column;
+  gap: var(--s5);
+}
+
+.map-page .linkish {
+  background: none;
+  border: 0;
+  padding: 0;
+  color: var(--accent);
+  font: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+/* Two-way switch: My save / Track by hand. */
+.seg {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-m);
+  overflow: hidden;
+}
+
+.seg button {
+  min-height: 40px;
+  border: 0;
+  background: transparent;
+  color: var(--text-2);
+  font: 600 14px var(--font-ui);
+  cursor: pointer;
+}
+
+.seg button + button {
+  border-left: 1px solid var(--line-strong);
+}
+
+.seg button[aria-checked='true'] {
+  background: var(--accent-soft);
+  color: var(--text);
+  box-shadow: inset 0 -2px 0 var(--accent);
+}
+
+.seg button:disabled {
+  color: var(--text-3);
+  cursor: not-allowed;
+}
+
+.map-page .btn-s {
+  min-height: 40px;
+}
+
+/* Category toggles */
+.map-cats {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--s2);
+}
+
+.map-cats .progress {
+  height: 3px;
+  margin-left: 30px;
+}
+
+.map-cat {
+  display: flex;
+  align-items: center;
+  gap: var(--s2);
+  min-height: 40px;
+  cursor: pointer;
+}
+
+.map-cat input {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--accent);
+  margin: 0;
+}
+
+.map-cat-label {
+  flex: 1;
+}
+
+/* Category glyph chip (list rows, toggles, popup). Same shapes as the markers. */
+.map-glyph {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: 2px solid var(--accent);
+  background: var(--surface-3);
+  color: var(--text);
+}
+
+.map-glyph-done {
+  border-style: dashed;
+  border-color: var(--done);
+  background: transparent;
+  color: var(--done);
+  opacity: 0.8;
+}
+
+.map-glyph-found {
+  border-style: dashed;
+  border-color: var(--warn);
+}
+
+.map-glyph-untracked {
+  border-style: dotted;
+  border-color: var(--text-3);
+  color: var(--text-3);
+}
+
+/* Item list */
+.map-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
+  overflow: hidden;
+}
+
+.map-list:empty {
+  display: none;
+}
+
+.map-row {
+  display: flex;
+  align-items: stretch;
+  border-top: 1px solid var(--line);
+  background: var(--surface);
+}
+
+.map-row:first-child {
+  border-top: 0;
+}
+
+.map-row.is-selected {
+  background: var(--surface-3);
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+}
+
+.map-row-main {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  gap: var(--s3);
+  align-items: flex-start;
+  padding: var(--s2) var(--s3);
+  min-height: 48px;
+  background: none;
+  border: 0;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.map-row-main:hover {
+  background: var(--surface-2);
+}
+
+.map-row-text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.map-row-name {
+  display: flex;
+  gap: var(--s2);
+  align-items: center;
+  font-weight: 600;
+}
+
+.map-done-text {
+  color: var(--done);
+}
+
+.map-tick {
+  flex: none;
+  width: 48px;
+  border: 0;
+  border-left: 1px solid var(--line);
+  background: transparent;
+  color: var(--text-3);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.map-tick:hover {
+  color: var(--text);
+  background: var(--surface-2);
+}
+
+.map-tick.is-on {
+  color: var(--accent-ink);
+  background: var(--done);
+}
+
+/* Map area */
+.map-stage {
+  position: relative;
+  min-height: 0;
+  min-width: 0;
+}
+
+.map-canvas {
+  position: absolute;
+  inset: 0;
+}
+
+.map-page .leaflet-container {
+  background: var(--bg-deep);
+  font: 14px/1.4 var(--font-ui);
+  outline-offset: -2px;
+}
+
+.map-page .leaflet-control-zoom {
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-m);
+  overflow: hidden;
+}
+
+.map-page .leaflet-control-zoom a {
+  width: 40px;
+  height: 40px;
+  line-height: 38px;
+  font-size: 20px;
+  background: var(--surface-2);
+  color: var(--text);
+  border-color: var(--line-strong);
+}
+
+.map-page .leaflet-control-zoom a:hover {
+  background: var(--surface-3);
+}
+
+.map-page .leaflet-control-zoom a.leaflet-disabled {
+  background: var(--surface);
+  color: var(--text-3);
+}
+
+.map-tools {
+  position: absolute;
+  top: var(--s3);
+  right: var(--s3);
+  z-index: 1001;
+  display: flex;
+  gap: var(--s2);
+}
+
+.map-tools .btn {
+  min-height: 40px;
+  min-width: 40px;
+  padding: 0 var(--s3);
+  background: var(--surface-2);
+}
+
+.map-status {
+  position: absolute;
+  left: 50%;
+  bottom: var(--s4);
+  transform: translateX(-50%);
+  z-index: 1001;
+  max-width: calc(100% - 32px);
+  padding: var(--s2) var(--s4);
+  border-radius: var(--radius-m);
+  background: var(--surface-2);
+  border: 1px solid var(--line-strong);
+  font-size: 14px;
+}
+
+.map-status-error {
+  background: var(--surface-2);
+  border-color: var(--warn);
+  color: var(--text);
+}
+
+/* Markers */
+.mk-box {
+  background: none;
+  border: 0;
+}
+
+.mk {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid var(--accent);
+  background: var(--bg-deep);
+  color: var(--text);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.6);
+}
+
+.mk-done {
+  width: 22px;
+  height: 22px;
+  border: 2px dashed var(--done);
+  background: var(--bg-deep);
+  color: var(--done);
+  opacity: 0.85;
+}
+
+.mk-check {
+  position: absolute;
+  right: -6px;
+  bottom: -6px;
+  width: 14px;
+  height: 14px;
+  padding: 1px;
+  border-radius: 50%;
+  background: var(--done);
+  color: var(--accent-ink);
+}
+
+.mk-found {
+  border-style: dashed;
+  border-color: var(--warn);
+}
+
+.mk-untracked {
+  border: 2px dotted var(--text-3);
+  color: var(--text-2);
+  opacity: 0.7;
+}
+
+.mk-cluster {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  border-radius: 999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  min-width: 30px;
+  height: 30px;
+  padding: 0 6px;
+  width: max-content;
+  border: 2px solid var(--accent);
+  background: var(--surface-3);
+  color: var(--text);
+  font: 700 13px var(--font-ui);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.6);
+}
+
+.mk-link {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mk-link-dot {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--accent);
+  border: 3px solid var(--bg-deep);
+  outline: 2px solid var(--accent);
+}
+
+.mk-link-label {
+  position: absolute;
+  top: 34px;
+  padding: 1px 6px;
+  border-radius: var(--radius-s);
+  background: var(--bg-deep);
+  color: var(--accent);
+  font: 700 12px var(--font-ui);
+  white-space: nowrap;
+}
+
+/* The selected item: larger, filled with the accent, drawn above clusters. */
+.mk-selected .mk {
+  width: 34px;
+  height: 34px;
+  border-width: 3px;
+  border-style: solid;
+  background: var(--accent);
+  color: var(--accent-ink);
+  opacity: 1;
+}
+
+/* Popup */
+.map-popup .leaflet-popup-content-wrapper {
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-m);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.5);
+}
+
+.map-popup .leaflet-popup-content {
+  margin: var(--s4);
+  font: 14px/1.45 var(--font-ui);
+}
+
+.map-popup .leaflet-popup-tip {
+  background: var(--surface);
+  border: 1px solid var(--line-strong);
+}
+
+.map-page .map-popup a.leaflet-popup-close-button {
+  width: 40px;
+  height: 40px;
+  font: 22px/40px var(--font-ui);
+  color: var(--text-2);
+}
+
+.map-card p {
+  margin: 0;
+}
+
+.map-card-head {
+  display: flex;
+  gap: var(--s3);
+  align-items: flex-start;
+  padding-right: 28px;
+}
+
+.map-facts {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 2px var(--s3);
+  margin: 0;
+}
+
+.map-facts dt {
+  color: var(--text-3);
+}
+
+.map-facts dd {
+  margin: 0;
+}
+
+.map-card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s2);
+  padding-top: var(--s1);
+}
+
+.map-card-actions .btn-s {
+  min-height: 40px;
+}
+
+/* Phone / small tablet: the panel becomes a bottom sheet over the map. */
+@media (max-width: 760px) {
+  .map-page {
+    display: block;
+    position: relative;
+  }
+
+  .map-stage {
+    position: absolute;
+    inset: 0;
+  }
+
+  .map-panel {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 1002;
+    max-height: 78%;
+    border-right: 0;
+    border-top: 1px solid var(--line-strong);
+    border-radius: var(--radius-l) var(--radius-l) 0 0;
+    box-shadow: 0 -6px 20px rgba(0, 0, 0, 0.45);
+  }
+
+  .map-panel-head {
+    padding: var(--s3) var(--s4);
+    border-bottom: 0;
+  }
+
+  .map-title {
+    font-size: 18px;
+  }
+
+  .map-drawer-toggle {
+    display: inline-flex;
+    min-height: 44px;
+  }
+
+  .map-panel:not(.is-open) .map-panel-body {
+    display: none;
+  }
+
+  .map-panel.is-open .map-panel-head {
+    border-bottom: 1px solid var(--line);
+  }
+
+  .map-tools {
+    top: var(--s2);
+    right: var(--s2);
+  }
+
+  /* Pinch to zoom on phones; the +/- buttons would sit under popups. */
+  .map-page .leaflet-control-zoom {
+    display: none;
+  }
+
+  .map-status {
+    bottom: 92px;
+  }
+
+  .map-tick {
+    width: 52px;
+  }
+
+  .map-page .chip {
+    min-height: 40px;
+    padding: 0 14px;
+  }
+
+  .map-page .input {
+    min-height: 40px;
+  }
+}

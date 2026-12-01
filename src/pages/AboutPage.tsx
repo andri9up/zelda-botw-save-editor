@@ -13,7 +13,7 @@ export function AboutPage() {
         <h3>Your files stay on your computer</h3>
         <p className="muted">
           This page is a static website. Save files are read and changed by your browser only. Nothing is uploaded, there are no accounts and no analytics. The
-          only thing remembered is your choice in "Find my save folder", stored in this browser.
+          only things remembered are your choice in "Find my save folder" and the items you tick by hand on the Map, both stored in this browser.
         </p>
       </section>
 
@@ -67,10 +67,22 @@ export function AboutPage() {
             </a>{' '}
             — save file documentation
           </li>
+          <li>
+            <a href="https://objmap.zeldamods.org" target="_blank" rel="noreferrer">
+              objmap.zeldamods.org
+            </a>{' '}
+            — the map pictures on the Map page (its tile set; no objmap code is used)
+          </li>
+          <li>
+            <a href="https://leafletjs.com" target="_blank" rel="noreferrer">
+              Leaflet
+            </a>{' '}
+            and Leaflet.markercluster (BSD-2-Clause, MIT) — the map viewer
+          </li>
         </ul>
         <p className="faint small">
-          Item icons are Nintendo's artwork from the game, via Marc Robledo's savegame-editors. They are not covered by this project's MIT
-          license. Save thumbnails you see come from your own save files.
+          Item icons are Nintendo's artwork from the game, via Marc Robledo's savegame-editors. The map pictures are the game's map, via the
+          objmap.zeldamods.org tile set. Neither is covered by this project's MIT license. Save thumbnails you see come from your own save files.
         </p>
       </section>
 
